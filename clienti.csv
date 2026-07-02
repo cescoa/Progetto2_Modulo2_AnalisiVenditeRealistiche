@@ -1,0 +1,5001 @@
+ClienteID,Regione,Segmento
+CLI-1000,Veneto,Consumer
+CLI-1001,Lombardia,Corporate
+CLI-1002,Sicilia,Small Business
+CLI-1003,Puglia,Home Office
+CLI-1004,Puglia,Home Office
+CLI-1005,Emilia-Romagna,Small Business
+CLI-1006,Veneto,Home Office
+CLI-1007,Basilicata,Home Office
+CLI-1008,Campania,Small Business
+CLI-1009,Molise,Corporate
+CLI-1010,Trentino-Alto Adige,Small Business
+CLI-1011,Lazio,Small Business
+CLI-1012,Lombardia,Corporate
+CLI-1013,Campania,Home Office
+CLI-1014,Toscana,Small Business
+CLI-1015,Puglia,Home Office
+CLI-1016,Calabria,Home Office
+CLI-1017,Valle d'Aosta,Home Office
+CLI-1018,Lombardia,Small Business
+CLI-1019,Basilicata,Corporate
+CLI-1020,Toscana,Consumer
+CLI-1021,Basilicata,Corporate
+CLI-1022,Trentino-Alto Adige,Small Business
+CLI-1023,Puglia,Corporate
+CLI-1024,Umbria,Consumer
+CLI-1025,Molise,Corporate
+CLI-1026,Sicilia,Small Business
+CLI-1027,Lombardia,Home Office
+CLI-1028,Piemonte,Consumer
+CLI-1029,Trentino-Alto Adige,Corporate
+CLI-1030,Marche,Small Business
+CLI-1031,Sicilia,Consumer
+CLI-1032,Emilia-Romagna,Consumer
+CLI-1033,Toscana,Corporate
+CLI-1034,Marche,Small Business
+CLI-1035,Veneto,Small Business
+CLI-1036,Campania,Consumer
+CLI-1037,Friuli-Venezia Giulia,Consumer
+CLI-1038,Veneto,Home Office
+CLI-1039,Abruzzo,Corporate
+CLI-1040,Abruzzo,Home Office
+CLI-1041,Valle d'Aosta,Consumer
+CLI-1042,Sicilia,Consumer
+CLI-1043,Lazio,Small Business
+CLI-1044,Umbria,Small Business
+CLI-1045,Basilicata,Home Office
+CLI-1046,Veneto,Consumer
+CLI-1047,Friuli-Venezia Giulia,Corporate
+CLI-1048,Campania,Small Business
+CLI-1049,Basilicata,Small Business
+CLI-1050,Liguria,Consumer
+CLI-1051,Valle d'Aosta,Corporate
+CLI-1052,Abruzzo,Home Office
+CLI-1053,Molise,Corporate
+CLI-1054,Toscana,Consumer
+CLI-1055,Campania,Corporate
+CLI-1056,Lazio,Corporate
+CLI-1057,Puglia,Consumer
+CLI-1058,Liguria,Home Office
+CLI-1059,Campania,Corporate
+CLI-1060,Puglia,Consumer
+CLI-1061,Veneto,Corporate
+CLI-1062,Friuli-Venezia Giulia,Consumer
+CLI-1063,Sicilia,Home Office
+CLI-1064,Umbria,Small Business
+CLI-1065,Abruzzo,Home Office
+CLI-1066,Piemonte,Small Business
+CLI-1067,Abruzzo,Small Business
+CLI-1068,Abruzzo,Corporate
+CLI-1069,Toscana,Consumer
+CLI-1070,Sicilia,Consumer
+CLI-1071,Campania,Consumer
+CLI-1072,Valle d'Aosta,Home Office
+CLI-1073,Piemonte,Home Office
+CLI-1074,Basilicata,Home Office
+CLI-1075,Puglia,Home Office
+CLI-1076,Piemonte,Corporate
+CLI-1077,Umbria,Corporate
+CLI-1078,Friuli-Venezia Giulia,Small Business
+CLI-1079,Sicilia,Small Business
+CLI-1080,Basilicata,Consumer
+CLI-1081,Puglia,Home Office
+CLI-1082,Marche,Corporate
+CLI-1083,Lazio,Small Business
+CLI-1084,Puglia,Consumer
+CLI-1085,Lazio,Consumer
+CLI-1086,Marche,Home Office
+CLI-1087,Friuli-Venezia Giulia,Home Office
+CLI-1088,Sicilia,Consumer
+CLI-1089,Campania,Home Office
+CLI-1090,Toscana,Home Office
+CLI-1091,Molise,Small Business
+CLI-1092,Marche,Small Business
+CLI-1093,Toscana,Small Business
+CLI-1094,Sardegna,Corporate
+CLI-1095,Friuli-Venezia Giulia,Home Office
+CLI-1096,Umbria,Small Business
+CLI-1097,Emilia-Romagna,Small Business
+CLI-1098,Sicilia,Consumer
+CLI-1099,Emilia-Romagna,Small Business
+CLI-1100,Puglia,Consumer
+CLI-1101,Basilicata,Home Office
+CLI-1102,Basilicata,Consumer
+CLI-1103,Sicilia,Small Business
+CLI-1104,Molise,Corporate
+CLI-1105,Trentino-Alto Adige,Corporate
+CLI-1106,Molise,Home Office
+CLI-1107,Friuli-Venezia Giulia,Small Business
+CLI-1108,Abruzzo,Home Office
+CLI-1109,Puglia,Consumer
+CLI-1110,Emilia-Romagna,Home Office
+CLI-1111,Calabria,Corporate
+CLI-1112,Sardegna,Home Office
+CLI-1113,Campania,Consumer
+CLI-1114,Lazio,Small Business
+CLI-1115,Veneto,Home Office
+CLI-1116,Emilia-Romagna,Consumer
+CLI-1117,Piemonte,Corporate
+CLI-1118,Trentino-Alto Adige,Small Business
+CLI-1119,Valle d'Aosta,Home Office
+CLI-1120,Campania,Home Office
+CLI-1121,Friuli-Venezia Giulia,Corporate
+CLI-1122,Friuli-Venezia Giulia,Home Office
+CLI-1123,Valle d'Aosta,Corporate
+CLI-1124,Umbria,Corporate
+CLI-1125,Calabria,Small Business
+CLI-1126,Sicilia,Corporate
+CLI-1127,Basilicata,Corporate
+CLI-1128,Lombardia,Corporate
+CLI-1129,Veneto,Home Office
+CLI-1130,Basilicata,Corporate
+CLI-1131,Sicilia,Corporate
+CLI-1132,Marche,Corporate
+CLI-1133,Veneto,Corporate
+CLI-1134,Liguria,Home Office
+CLI-1135,Trentino-Alto Adige,Corporate
+CLI-1136,Piemonte,Consumer
+CLI-1137,Umbria,Consumer
+CLI-1138,Lombardia,Consumer
+CLI-1139,Sicilia,Small Business
+CLI-1140,Calabria,Consumer
+CLI-1141,Piemonte,Consumer
+CLI-1142,Calabria,Small Business
+CLI-1143,Veneto,Home Office
+CLI-1144,Liguria,Home Office
+CLI-1145,Calabria,Small Business
+CLI-1146,Valle d'Aosta,Home Office
+CLI-1147,Toscana,Small Business
+CLI-1148,Emilia-Romagna,Corporate
+CLI-1149,Abruzzo,Home Office
+CLI-1150,Piemonte,Small Business
+CLI-1151,Basilicata,Corporate
+CLI-1152,Calabria,Corporate
+CLI-1153,Lombardia,Consumer
+CLI-1154,Valle d'Aosta,Small Business
+CLI-1155,Marche,Small Business
+CLI-1156,Sardegna,Consumer
+CLI-1157,Lombardia,Home Office
+CLI-1158,Veneto,Small Business
+CLI-1159,Abruzzo,Corporate
+CLI-1160,Liguria,Small Business
+CLI-1161,Puglia,Consumer
+CLI-1162,Lazio,Small Business
+CLI-1163,Puglia,Home Office
+CLI-1164,Molise,Consumer
+CLI-1165,Campania,Consumer
+CLI-1166,Campania,Corporate
+CLI-1167,Sardegna,Small Business
+CLI-1168,Campania,Consumer
+CLI-1169,Basilicata,Home Office
+CLI-1170,Emilia-Romagna,Home Office
+CLI-1171,Emilia-Romagna,Home Office
+CLI-1172,Sardegna,Corporate
+CLI-1173,Basilicata,Home Office
+CLI-1174,Piemonte,Corporate
+CLI-1175,Sicilia,Home Office
+CLI-1176,Calabria,Small Business
+CLI-1177,Valle d'Aosta,Home Office
+CLI-1178,Trentino-Alto Adige,Home Office
+CLI-1179,Toscana,Corporate
+CLI-1180,Basilicata,Small Business
+CLI-1181,Toscana,Small Business
+CLI-1182,Liguria,Corporate
+CLI-1183,Friuli-Venezia Giulia,Small Business
+CLI-1184,Abruzzo,Home Office
+CLI-1185,Umbria,Home Office
+CLI-1186,Calabria,Small Business
+CLI-1187,Umbria,Home Office
+CLI-1188,Veneto,Small Business
+CLI-1189,Puglia,Corporate
+CLI-1190,Puglia,Corporate
+CLI-1191,Campania,Corporate
+CLI-1192,Marche,Consumer
+CLI-1193,Lombardia,Home Office
+CLI-1194,Molise,Corporate
+CLI-1195,Basilicata,Small Business
+CLI-1196,Puglia,Small Business
+CLI-1197,Molise,Corporate
+CLI-1198,Puglia,Corporate
+CLI-1199,Lombardia,Corporate
+CLI-1200,Campania,Small Business
+CLI-1201,Lazio,Consumer
+CLI-1202,Puglia,Corporate
+CLI-1203,Campania,Small Business
+CLI-1204,Lazio,Small Business
+CLI-1205,Marche,Corporate
+CLI-1206,Campania,Home Office
+CLI-1207,Calabria,Small Business
+CLI-1208,Puglia,Home Office
+CLI-1209,Sicilia,Home Office
+CLI-1210,Sardegna,Consumer
+CLI-1211,Toscana,Small Business
+CLI-1212,Basilicata,Consumer
+CLI-1213,Emilia-Romagna,Corporate
+CLI-1214,Molise,Consumer
+CLI-1215,Molise,Corporate
+CLI-1216,Sardegna,Home Office
+CLI-1217,Puglia,Small Business
+CLI-1218,Sardegna,Consumer
+CLI-1219,Trentino-Alto Adige,Small Business
+CLI-1220,Toscana,Home Office
+CLI-1221,Veneto,Home Office
+CLI-1222,Veneto,Home Office
+CLI-1223,Trentino-Alto Adige,Home Office
+CLI-1224,Abruzzo,Home Office
+CLI-1225,Trentino-Alto Adige,Home Office
+CLI-1226,Trentino-Alto Adige,Consumer
+CLI-1227,Umbria,Small Business
+CLI-1228,Lazio,Consumer
+CLI-1229,Veneto,Home Office
+CLI-1230,Lazio,Corporate
+CLI-1231,Friuli-Venezia Giulia,Corporate
+CLI-1232,Marche,Home Office
+CLI-1233,Veneto,Home Office
+CLI-1234,Puglia,Home Office
+CLI-1235,Toscana,Small Business
+CLI-1236,Toscana,Small Business
+CLI-1237,Basilicata,Consumer
+CLI-1238,Umbria,Small Business
+CLI-1239,Emilia-Romagna,Home Office
+CLI-1240,Trentino-Alto Adige,Small Business
+CLI-1241,Piemonte,Corporate
+CLI-1242,Sicilia,Corporate
+CLI-1243,Umbria,Home Office
+CLI-1244,Puglia,Small Business
+CLI-1245,Campania,Small Business
+CLI-1246,Umbria,Consumer
+CLI-1247,Basilicata,Consumer
+CLI-1248,Veneto,Corporate
+CLI-1249,Lazio,Home Office
+CLI-1250,Basilicata,Corporate
+CLI-1251,Lombardia,Home Office
+CLI-1252,Campania,Home Office
+CLI-1253,Puglia,Home Office
+CLI-1254,Piemonte,Home Office
+CLI-1255,Trentino-Alto Adige,Small Business
+CLI-1256,Sardegna,Home Office
+CLI-1257,Sardegna,Small Business
+CLI-1258,Toscana,Home Office
+CLI-1259,Friuli-Venezia Giulia,Small Business
+CLI-1260,Lazio,Small Business
+CLI-1261,Piemonte,Corporate
+CLI-1262,Friuli-Venezia Giulia,Corporate
+CLI-1263,Lombardia,Consumer
+CLI-1264,Friuli-Venezia Giulia,Corporate
+CLI-1265,Sicilia,Corporate
+CLI-1266,Umbria,Home Office
+CLI-1267,Liguria,Consumer
+CLI-1268,Trentino-Alto Adige,Corporate
+CLI-1269,Basilicata,Corporate
+CLI-1270,Sardegna,Small Business
+CLI-1271,Emilia-Romagna,Consumer
+CLI-1272,Toscana,Consumer
+CLI-1273,Liguria,Consumer
+CLI-1274,Toscana,Small Business
+CLI-1275,Lazio,Consumer
+CLI-1276,Molise,Consumer
+CLI-1277,Basilicata,Small Business
+CLI-1278,Lazio,Consumer
+CLI-1279,Marche,Consumer
+CLI-1280,Lazio,Home Office
+CLI-1281,Lazio,Corporate
+CLI-1282,Molise,Consumer
+CLI-1283,Sardegna,Small Business
+CLI-1284,Calabria,Home Office
+CLI-1285,Calabria,Corporate
+CLI-1286,Piemonte,Corporate
+CLI-1287,Lazio,Home Office
+CLI-1288,Calabria,Small Business
+CLI-1289,Campania,Corporate
+CLI-1290,Piemonte,Corporate
+CLI-1291,Campania,Corporate
+CLI-1292,Valle d'Aosta,Consumer
+CLI-1293,Campania,Consumer
+CLI-1294,Puglia,Home Office
+CLI-1295,Friuli-Venezia Giulia,Home Office
+CLI-1296,Veneto,Small Business
+CLI-1297,Molise,Small Business
+CLI-1298,Puglia,Home Office
+CLI-1299,Molise,Small Business
+CLI-1300,Valle d'Aosta,Corporate
+CLI-1301,Lazio,Corporate
+CLI-1302,Valle d'Aosta,Small Business
+CLI-1303,Campania,Small Business
+CLI-1304,Trentino-Alto Adige,Home Office
+CLI-1305,Molise,Home Office
+CLI-1306,Molise,Small Business
+CLI-1307,Calabria,Corporate
+CLI-1308,Marche,Consumer
+CLI-1309,Sicilia,Small Business
+CLI-1310,Toscana,Home Office
+CLI-1311,Marche,Home Office
+CLI-1312,Puglia,Small Business
+CLI-1313,Sicilia,Home Office
+CLI-1314,Friuli-Venezia Giulia,Corporate
+CLI-1315,Emilia-Romagna,Home Office
+CLI-1316,Liguria,Consumer
+CLI-1317,Umbria,Consumer
+CLI-1318,Marche,Corporate
+CLI-1319,Campania,Home Office
+CLI-1320,Lombardia,Home Office
+CLI-1321,Umbria,Small Business
+CLI-1322,Valle d'Aosta,Consumer
+CLI-1323,Molise,Small Business
+CLI-1324,Veneto,Small Business
+CLI-1325,Campania,Home Office
+CLI-1326,Basilicata,Consumer
+CLI-1327,Toscana,Small Business
+CLI-1328,Calabria,Home Office
+CLI-1329,Sicilia,Corporate
+CLI-1330,Emilia-Romagna,Consumer
+CLI-1331,Abruzzo,Home Office
+CLI-1332,Campania,Corporate
+CLI-1333,Puglia,Small Business
+CLI-1334,Abruzzo,Small Business
+CLI-1335,Liguria,Small Business
+CLI-1336,Piemonte,Corporate
+CLI-1337,Umbria,Corporate
+CLI-1338,Basilicata,Small Business
+CLI-1339,Liguria,Small Business
+CLI-1340,Valle d'Aosta,Corporate
+CLI-1341,Calabria,Home Office
+CLI-1342,Lombardia,Consumer
+CLI-1343,Basilicata,Small Business
+CLI-1344,Liguria,Corporate
+CLI-1345,Veneto,Home Office
+CLI-1346,Emilia-Romagna,Home Office
+CLI-1347,Sicilia,Home Office
+CLI-1348,Veneto,Small Business
+CLI-1349,Veneto,Corporate
+CLI-1350,Basilicata,Consumer
+CLI-1351,Emilia-Romagna,Corporate
+CLI-1352,Sicilia,Corporate
+CLI-1353,Liguria,Home Office
+CLI-1354,Valle d'Aosta,Consumer
+CLI-1355,Toscana,Small Business
+CLI-1356,Marche,Small Business
+CLI-1357,Toscana,Home Office
+CLI-1358,Sicilia,Small Business
+CLI-1359,Calabria,Corporate
+CLI-1360,Sardegna,Home Office
+CLI-1361,Sicilia,Consumer
+CLI-1362,Lazio,Corporate
+CLI-1363,Campania,Consumer
+CLI-1364,Trentino-Alto Adige,Consumer
+CLI-1365,Sicilia,Corporate
+CLI-1366,Lazio,Consumer
+CLI-1367,Lombardia,Home Office
+CLI-1368,Marche,Home Office
+CLI-1369,Emilia-Romagna,Corporate
+CLI-1370,Sicilia,Small Business
+CLI-1371,Piemonte,Consumer
+CLI-1372,Umbria,Corporate
+CLI-1373,Basilicata,Consumer
+CLI-1374,Trentino-Alto Adige,Corporate
+CLI-1375,Basilicata,Consumer
+CLI-1376,Lombardia,Small Business
+CLI-1377,Veneto,Corporate
+CLI-1378,Campania,Home Office
+CLI-1379,Emilia-Romagna,Small Business
+CLI-1380,Basilicata,Home Office
+CLI-1381,Lazio,Small Business
+CLI-1382,Abruzzo,Home Office
+CLI-1383,Molise,Small Business
+CLI-1384,Basilicata,Consumer
+CLI-1385,Emilia-Romagna,Home Office
+CLI-1386,Trentino-Alto Adige,Consumer
+CLI-1387,Emilia-Romagna,Corporate
+CLI-1388,Lazio,Consumer
+CLI-1389,Liguria,Home Office
+CLI-1390,Abruzzo,Small Business
+CLI-1391,Lazio,Consumer
+CLI-1392,Abruzzo,Small Business
+CLI-1393,Toscana,Corporate
+CLI-1394,Puglia,Corporate
+CLI-1395,Veneto,Home Office
+CLI-1396,Abruzzo,Small Business
+CLI-1397,Basilicata,Consumer
+CLI-1398,Trentino-Alto Adige,Consumer
+CLI-1399,Valle d'Aosta,Corporate
+CLI-1400,Emilia-Romagna,Small Business
+CLI-1401,Puglia,Small Business
+CLI-1402,Piemonte,Corporate
+CLI-1403,Piemonte,Consumer
+CLI-1404,Trentino-Alto Adige,Corporate
+CLI-1405,Lombardia,Small Business
+CLI-1406,Piemonte,Consumer
+CLI-1407,Marche,Corporate
+CLI-1408,Trentino-Alto Adige,Small Business
+CLI-1409,Puglia,Small Business
+CLI-1410,Sicilia,Home Office
+CLI-1411,Piemonte,Home Office
+CLI-1412,Veneto,Corporate
+CLI-1413,Friuli-Venezia Giulia,Consumer
+CLI-1414,Lazio,Consumer
+CLI-1415,Sardegna,Home Office
+CLI-1416,Puglia,Small Business
+CLI-1417,Toscana,Home Office
+CLI-1418,Umbria,Corporate
+CLI-1419,Abruzzo,Home Office
+CLI-1420,Liguria,Consumer
+CLI-1421,Puglia,Corporate
+CLI-1422,Puglia,Consumer
+CLI-1423,Lombardia,Corporate
+CLI-1424,Toscana,Small Business
+CLI-1425,Friuli-Venezia Giulia,Home Office
+CLI-1426,Marche,Consumer
+CLI-1427,Sicilia,Corporate
+CLI-1428,Campania,Home Office
+CLI-1429,Sicilia,Consumer
+CLI-1430,Abruzzo,Small Business
+CLI-1431,Calabria,Corporate
+CLI-1432,Friuli-Venezia Giulia,Consumer
+CLI-1433,Basilicata,Consumer
+CLI-1434,Marche,Small Business
+CLI-1435,Lombardia,Corporate
+CLI-1436,Veneto,Home Office
+CLI-1437,Sicilia,Consumer
+CLI-1438,Piemonte,Corporate
+CLI-1439,Molise,Corporate
+CLI-1440,Sicilia,Small Business
+CLI-1441,Lazio,Consumer
+CLI-1442,Veneto,Home Office
+CLI-1443,Valle d'Aosta,Consumer
+CLI-1444,Trentino-Alto Adige,Consumer
+CLI-1445,Abruzzo,Home Office
+CLI-1446,Marche,Corporate
+CLI-1447,Trentino-Alto Adige,Consumer
+CLI-1448,Valle d'Aosta,Corporate
+CLI-1449,Calabria,Small Business
+CLI-1450,Veneto,Corporate
+CLI-1451,Friuli-Venezia Giulia,Home Office
+CLI-1452,Molise,Home Office
+CLI-1453,Toscana,Small Business
+CLI-1454,Sicilia,Corporate
+CLI-1455,Lazio,Consumer
+CLI-1456,Trentino-Alto Adige,Small Business
+CLI-1457,Lombardia,Home Office
+CLI-1458,Calabria,Corporate
+CLI-1459,Basilicata,Home Office
+CLI-1460,Toscana,Consumer
+CLI-1461,Abruzzo,Small Business
+CLI-1462,Trentino-Alto Adige,Small Business
+CLI-1463,Campania,Home Office
+CLI-1464,Marche,Small Business
+CLI-1465,Valle d'Aosta,Corporate
+CLI-1466,Marche,Corporate
+CLI-1467,Veneto,Home Office
+CLI-1468,Liguria,Home Office
+CLI-1469,Calabria,Small Business
+CLI-1470,Liguria,Home Office
+CLI-1471,Trentino-Alto Adige,Corporate
+CLI-1472,Marche,Consumer
+CLI-1473,Friuli-Venezia Giulia,Corporate
+CLI-1474,Liguria,Small Business
+CLI-1475,Basilicata,Home Office
+CLI-1476,Emilia-Romagna,Home Office
+CLI-1477,Toscana,Home Office
+CLI-1478,Trentino-Alto Adige,Small Business
+CLI-1479,Friuli-Venezia Giulia,Consumer
+CLI-1480,Piemonte,Small Business
+CLI-1481,Valle d'Aosta,Corporate
+CLI-1482,Molise,Consumer
+CLI-1483,Liguria,Home Office
+CLI-1484,Friuli-Venezia Giulia,Corporate
+CLI-1485,Basilicata,Home Office
+CLI-1486,Lombardia,Consumer
+CLI-1487,Liguria,Small Business
+CLI-1488,Liguria,Corporate
+CLI-1489,Toscana,Small Business
+CLI-1490,Trentino-Alto Adige,Corporate
+CLI-1491,Molise,Home Office
+CLI-1492,Valle d'Aosta,Home Office
+CLI-1493,Marche,Small Business
+CLI-1494,Umbria,Home Office
+CLI-1495,Umbria,Consumer
+CLI-1496,Umbria,Consumer
+CLI-1497,Toscana,Consumer
+CLI-1498,Calabria,Consumer
+CLI-1499,Sardegna,Corporate
+CLI-1500,Piemonte,Corporate
+CLI-1501,Campania,Consumer
+CLI-1502,Liguria,Corporate
+CLI-1503,Calabria,Consumer
+CLI-1504,Valle d'Aosta,Small Business
+CLI-1505,Marche,Corporate
+CLI-1506,Campania,Consumer
+CLI-1507,Puglia,Consumer
+CLI-1508,Liguria,Small Business
+CLI-1509,Puglia,Small Business
+CLI-1510,Toscana,Home Office
+CLI-1511,Emilia-Romagna,Consumer
+CLI-1512,Lombardia,Home Office
+CLI-1513,Lazio,Corporate
+CLI-1514,Puglia,Consumer
+CLI-1515,Sardegna,Consumer
+CLI-1516,Valle d'Aosta,Corporate
+CLI-1517,Campania,Small Business
+CLI-1518,Umbria,Consumer
+CLI-1519,Trentino-Alto Adige,Small Business
+CLI-1520,Molise,Consumer
+CLI-1521,Toscana,Home Office
+CLI-1522,Friuli-Venezia Giulia,Small Business
+CLI-1523,Sardegna,Home Office
+CLI-1524,Friuli-Venezia Giulia,Consumer
+CLI-1525,Puglia,Home Office
+CLI-1526,Emilia-Romagna,Consumer
+CLI-1527,Lombardia,Consumer
+CLI-1528,Veneto,Home Office
+CLI-1529,Trentino-Alto Adige,Consumer
+CLI-1530,Puglia,Corporate
+CLI-1531,Piemonte,Consumer
+CLI-1532,Calabria,Consumer
+CLI-1533,Umbria,Corporate
+CLI-1534,Lazio,Small Business
+CLI-1535,Basilicata,Corporate
+CLI-1536,Puglia,Corporate
+CLI-1537,Veneto,Corporate
+CLI-1538,Umbria,Corporate
+CLI-1539,Emilia-Romagna,Small Business
+CLI-1540,Umbria,Consumer
+CLI-1541,Calabria,Home Office
+CLI-1542,Basilicata,Small Business
+CLI-1543,Valle d'Aosta,Small Business
+CLI-1544,Marche,Consumer
+CLI-1545,Umbria,Corporate
+CLI-1546,Valle d'Aosta,Corporate
+CLI-1547,Calabria,Small Business
+CLI-1548,Trentino-Alto Adige,Home Office
+CLI-1549,Basilicata,Corporate
+CLI-1550,Umbria,Small Business
+CLI-1551,Piemonte,Home Office
+CLI-1552,Sardegna,Home Office
+CLI-1553,Umbria,Home Office
+CLI-1554,Sicilia,Home Office
+CLI-1555,Puglia,Small Business
+CLI-1556,Sicilia,Small Business
+CLI-1557,Calabria,Home Office
+CLI-1558,Sardegna,Corporate
+CLI-1559,Puglia,Corporate
+CLI-1560,Sicilia,Small Business
+CLI-1561,Umbria,Home Office
+CLI-1562,Campania,Home Office
+CLI-1563,Liguria,Small Business
+CLI-1564,Puglia,Small Business
+CLI-1565,Sicilia,Small Business
+CLI-1566,Marche,Consumer
+CLI-1567,Marche,Consumer
+CLI-1568,Basilicata,Home Office
+CLI-1569,Campania,Consumer
+CLI-1570,Emilia-Romagna,Corporate
+CLI-1571,Emilia-Romagna,Home Office
+CLI-1572,Puglia,Consumer
+CLI-1573,Friuli-Venezia Giulia,Home Office
+CLI-1574,Emilia-Romagna,Corporate
+CLI-1575,Toscana,Corporate
+CLI-1576,Campania,Home Office
+CLI-1577,Trentino-Alto Adige,Consumer
+CLI-1578,Trentino-Alto Adige,Home Office
+CLI-1579,Marche,Corporate
+CLI-1580,Basilicata,Consumer
+CLI-1581,Umbria,Consumer
+CLI-1582,Trentino-Alto Adige,Small Business
+CLI-1583,Lazio,Home Office
+CLI-1584,Toscana,Corporate
+CLI-1585,Trentino-Alto Adige,Corporate
+CLI-1586,Friuli-Venezia Giulia,Home Office
+CLI-1587,Molise,Home Office
+CLI-1588,Lombardia,Corporate
+CLI-1589,Molise,Corporate
+CLI-1590,Friuli-Venezia Giulia,Home Office
+CLI-1591,Sardegna,Home Office
+CLI-1592,Lombardia,Consumer
+CLI-1593,Abruzzo,Small Business
+CLI-1594,Liguria,Corporate
+CLI-1595,Friuli-Venezia Giulia,Consumer
+CLI-1596,Trentino-Alto Adige,Home Office
+CLI-1597,Basilicata,Small Business
+CLI-1598,Basilicata,Corporate
+CLI-1599,Valle d'Aosta,Small Business
+CLI-1600,Puglia,Consumer
+CLI-1601,Sardegna,Home Office
+CLI-1602,Puglia,Consumer
+CLI-1603,Sicilia,Small Business
+CLI-1604,Trentino-Alto Adige,Consumer
+CLI-1605,Sardegna,Consumer
+CLI-1606,Lombardia,Home Office
+CLI-1607,Friuli-Venezia Giulia,Home Office
+CLI-1608,Marche,Small Business
+CLI-1609,Friuli-Venezia Giulia,Small Business
+CLI-1610,Piemonte,Consumer
+CLI-1611,Umbria,Corporate
+CLI-1612,Emilia-Romagna,Consumer
+CLI-1613,Valle d'Aosta,Small Business
+CLI-1614,Basilicata,Consumer
+CLI-1615,Lombardia,Home Office
+CLI-1616,Friuli-Venezia Giulia,Consumer
+CLI-1617,Molise,Home Office
+CLI-1618,Molise,Corporate
+CLI-1619,Lombardia,Home Office
+CLI-1620,Campania,Corporate
+CLI-1621,Trentino-Alto Adige,Corporate
+CLI-1622,Emilia-Romagna,Consumer
+CLI-1623,Umbria,Small Business
+CLI-1624,Piemonte,Small Business
+CLI-1625,Lazio,Consumer
+CLI-1626,Sicilia,Corporate
+CLI-1627,Friuli-Venezia Giulia,Small Business
+CLI-1628,Marche,Home Office
+CLI-1629,Toscana,Small Business
+CLI-1630,Umbria,Corporate
+CLI-1631,Marche,Corporate
+CLI-1632,Marche,Home Office
+CLI-1633,Friuli-Venezia Giulia,Consumer
+CLI-1634,Sicilia,Small Business
+CLI-1635,Trentino-Alto Adige,Consumer
+CLI-1636,Sicilia,Small Business
+CLI-1637,Campania,Home Office
+CLI-1638,Sardegna,Consumer
+CLI-1639,Lombardia,Small Business
+CLI-1640,Basilicata,Small Business
+CLI-1641,Lazio,Corporate
+CLI-1642,Abruzzo,Corporate
+CLI-1643,Puglia,Small Business
+CLI-1644,Campania,Corporate
+CLI-1645,Lazio,Small Business
+CLI-1646,Lombardia,Small Business
+CLI-1647,Puglia,Corporate
+CLI-1648,Toscana,Corporate
+CLI-1649,Lombardia,Corporate
+CLI-1650,Valle d'Aosta,Consumer
+CLI-1651,Emilia-Romagna,Home Office
+CLI-1652,Puglia,Small Business
+CLI-1653,Emilia-Romagna,Home Office
+CLI-1654,Sardegna,Consumer
+CLI-1655,Veneto,Consumer
+CLI-1656,Molise,Small Business
+CLI-1657,Toscana,Small Business
+CLI-1658,Umbria,Home Office
+CLI-1659,Sicilia,Home Office
+CLI-1660,Abruzzo,Corporate
+CLI-1661,Piemonte,Home Office
+CLI-1662,Valle d'Aosta,Home Office
+CLI-1663,Valle d'Aosta,Consumer
+CLI-1664,Veneto,Home Office
+CLI-1665,Piemonte,Corporate
+CLI-1666,Liguria,Home Office
+CLI-1667,Veneto,Small Business
+CLI-1668,Molise,Corporate
+CLI-1669,Lombardia,Small Business
+CLI-1670,Liguria,Consumer
+CLI-1671,Molise,Corporate
+CLI-1672,Friuli-Venezia Giulia,Corporate
+CLI-1673,Friuli-Venezia Giulia,Home Office
+CLI-1674,Toscana,Corporate
+CLI-1675,Campania,Consumer
+CLI-1676,Molise,Consumer
+CLI-1677,Puglia,Consumer
+CLI-1678,Veneto,Corporate
+CLI-1679,Liguria,Corporate
+CLI-1680,Valle d'Aosta,Home Office
+CLI-1681,Veneto,Consumer
+CLI-1682,Molise,Home Office
+CLI-1683,Lazio,Consumer
+CLI-1684,Abruzzo,Home Office
+CLI-1685,Basilicata,Small Business
+CLI-1686,Trentino-Alto Adige,Small Business
+CLI-1687,Abruzzo,Consumer
+CLI-1688,Campania,Home Office
+CLI-1689,Calabria,Corporate
+CLI-1690,Marche,Corporate
+CLI-1691,Lombardia,Corporate
+CLI-1692,Trentino-Alto Adige,Home Office
+CLI-1693,Sardegna,Small Business
+CLI-1694,Veneto,Corporate
+CLI-1695,Trentino-Alto Adige,Consumer
+CLI-1696,Abruzzo,Small Business
+CLI-1697,Umbria,Consumer
+CLI-1698,Emilia-Romagna,Home Office
+CLI-1699,Trentino-Alto Adige,Corporate
+CLI-1700,Piemonte,Consumer
+CLI-1701,Calabria,Home Office
+CLI-1702,Sicilia,Corporate
+CLI-1703,Valle d'Aosta,Home Office
+CLI-1704,Basilicata,Consumer
+CLI-1705,Sardegna,Small Business
+CLI-1706,Umbria,Consumer
+CLI-1707,Trentino-Alto Adige,Consumer
+CLI-1708,Molise,Small Business
+CLI-1709,Sicilia,Home Office
+CLI-1710,Marche,Home Office
+CLI-1711,Puglia,Consumer
+CLI-1712,Campania,Consumer
+CLI-1713,Sicilia,Home Office
+CLI-1714,Umbria,Small Business
+CLI-1715,Puglia,Corporate
+CLI-1716,Umbria,Small Business
+CLI-1717,Molise,Consumer
+CLI-1718,Valle d'Aosta,Home Office
+CLI-1719,Friuli-Venezia Giulia,Small Business
+CLI-1720,Marche,Consumer
+CLI-1721,Lombardia,Corporate
+CLI-1722,Sardegna,Corporate
+CLI-1723,Marche,Small Business
+CLI-1724,Piemonte,Consumer
+CLI-1725,Sardegna,Consumer
+CLI-1726,Toscana,Corporate
+CLI-1727,Abruzzo,Home Office
+CLI-1728,Sicilia,Home Office
+CLI-1729,Marche,Small Business
+CLI-1730,Sicilia,Small Business
+CLI-1731,Valle d'Aosta,Corporate
+CLI-1732,Sicilia,Consumer
+CLI-1733,Basilicata,Home Office
+CLI-1734,Lombardia,Home Office
+CLI-1735,Calabria,Home Office
+CLI-1736,Toscana,Home Office
+CLI-1737,Campania,Corporate
+CLI-1738,Puglia,Home Office
+CLI-1739,Trentino-Alto Adige,Consumer
+CLI-1740,Sardegna,Home Office
+CLI-1741,Basilicata,Small Business
+CLI-1742,Puglia,Consumer
+CLI-1743,Sardegna,Home Office
+CLI-1744,Sardegna,Corporate
+CLI-1745,Umbria,Corporate
+CLI-1746,Lombardia,Home Office
+CLI-1747,Campania,Small Business
+CLI-1748,Liguria,Corporate
+CLI-1749,Puglia,Consumer
+CLI-1750,Friuli-Venezia Giulia,Small Business
+CLI-1751,Puglia,Corporate
+CLI-1752,Liguria,Small Business
+CLI-1753,Molise,Corporate
+CLI-1754,Abruzzo,Corporate
+CLI-1755,Sardegna,Small Business
+CLI-1756,Basilicata,Home Office
+CLI-1757,Calabria,Home Office
+CLI-1758,Abruzzo,Small Business
+CLI-1759,Trentino-Alto Adige,Corporate
+CLI-1760,Basilicata,Corporate
+CLI-1761,Marche,Corporate
+CLI-1762,Abruzzo,Corporate
+CLI-1763,Umbria,Corporate
+CLI-1764,Sicilia,Home Office
+CLI-1765,Liguria,Corporate
+CLI-1766,Sicilia,Small Business
+CLI-1767,Puglia,Corporate
+CLI-1768,Veneto,Corporate
+CLI-1769,Toscana,Home Office
+CLI-1770,Marche,Consumer
+CLI-1771,Veneto,Consumer
+CLI-1772,Basilicata,Corporate
+CLI-1773,Piemonte,Home Office
+CLI-1774,Toscana,Corporate
+CLI-1775,Toscana,Consumer
+CLI-1776,Sardegna,Home Office
+CLI-1777,Sicilia,Small Business
+CLI-1778,Molise,Small Business
+CLI-1779,Calabria,Home Office
+CLI-1780,Valle d'Aosta,Small Business
+CLI-1781,Liguria,Home Office
+CLI-1782,Veneto,Corporate
+CLI-1783,Toscana,Corporate
+CLI-1784,Liguria,Consumer
+CLI-1785,Puglia,Corporate
+CLI-1786,Abruzzo,Corporate
+CLI-1787,Piemonte,Consumer
+CLI-1788,Liguria,Home Office
+CLI-1789,Lombardia,Corporate
+CLI-1790,Basilicata,Corporate
+CLI-1791,Emilia-Romagna,Corporate
+CLI-1792,Sicilia,Consumer
+CLI-1793,Lazio,Home Office
+CLI-1794,Lazio,Consumer
+CLI-1795,Basilicata,Small Business
+CLI-1796,Liguria,Corporate
+CLI-1797,Emilia-Romagna,Small Business
+CLI-1798,Sardegna,Home Office
+CLI-1799,Veneto,Corporate
+CLI-1800,Lombardia,Small Business
+CLI-1801,Molise,Small Business
+CLI-1802,Liguria,Small Business
+CLI-1803,Sardegna,Corporate
+CLI-1804,Sardegna,Corporate
+CLI-1805,Umbria,Corporate
+CLI-1806,Marche,Corporate
+CLI-1807,Piemonte,Consumer
+CLI-1808,Lazio,Small Business
+CLI-1809,Sicilia,Consumer
+CLI-1810,Sardegna,Home Office
+CLI-1811,Veneto,Small Business
+CLI-1812,Campania,Corporate
+CLI-1813,Friuli-Venezia Giulia,Corporate
+CLI-1814,Sardegna,Corporate
+CLI-1815,Campania,Consumer
+CLI-1816,Molise,Corporate
+CLI-1817,Lazio,Small Business
+CLI-1818,Emilia-Romagna,Small Business
+CLI-1819,Emilia-Romagna,Home Office
+CLI-1820,Molise,Small Business
+CLI-1821,Liguria,Corporate
+CLI-1822,Campania,Small Business
+CLI-1823,Puglia,Small Business
+CLI-1824,Veneto,Consumer
+CLI-1825,Basilicata,Small Business
+CLI-1826,Trentino-Alto Adige,Home Office
+CLI-1827,Valle d'Aosta,Small Business
+CLI-1828,Valle d'Aosta,Consumer
+CLI-1829,Valle d'Aosta,Consumer
+CLI-1830,Puglia,Small Business
+CLI-1831,Calabria,Small Business
+CLI-1832,Friuli-Venezia Giulia,Consumer
+CLI-1833,Umbria,Corporate
+CLI-1834,Umbria,Small Business
+CLI-1835,Liguria,Consumer
+CLI-1836,Molise,Small Business
+CLI-1837,Trentino-Alto Adige,Consumer
+CLI-1838,Liguria,Corporate
+CLI-1839,Molise,Home Office
+CLI-1840,Valle d'Aosta,Small Business
+CLI-1841,Lazio,Small Business
+CLI-1842,Valle d'Aosta,Home Office
+CLI-1843,Veneto,Home Office
+CLI-1844,Toscana,Small Business
+CLI-1845,Toscana,Corporate
+CLI-1846,Sicilia,Small Business
+CLI-1847,Campania,Home Office
+CLI-1848,Piemonte,Consumer
+CLI-1849,Puglia,Corporate
+CLI-1850,Piemonte,Small Business
+CLI-1851,Basilicata,Small Business
+CLI-1852,Campania,Consumer
+CLI-1853,Piemonte,Consumer
+CLI-1854,Lombardia,Corporate
+CLI-1855,Trentino-Alto Adige,Corporate
+CLI-1856,Umbria,Small Business
+CLI-1857,Valle d'Aosta,Small Business
+CLI-1858,Sardegna,Home Office
+CLI-1859,Liguria,Small Business
+CLI-1860,Lazio,Consumer
+CLI-1861,Puglia,Corporate
+CLI-1862,Liguria,Small Business
+CLI-1863,Liguria,Corporate
+CLI-1864,Umbria,Small Business
+CLI-1865,Campania,Consumer
+CLI-1866,Puglia,Home Office
+CLI-1867,Sicilia,Home Office
+CLI-1868,Molise,Corporate
+CLI-1869,Toscana,Consumer
+CLI-1870,Trentino-Alto Adige,Consumer
+CLI-1871,Veneto,Consumer
+CLI-1872,Basilicata,Small Business
+CLI-1873,Puglia,Home Office
+CLI-1874,Emilia-Romagna,Consumer
+CLI-1875,Sicilia,Small Business
+CLI-1876,Emilia-Romagna,Corporate
+CLI-1877,Campania,Small Business
+CLI-1878,Lazio,Small Business
+CLI-1879,Piemonte,Consumer
+CLI-1880,Liguria,Corporate
+CLI-1881,Valle d'Aosta,Home Office
+CLI-1882,Molise,Corporate
+CLI-1883,Liguria,Corporate
+CLI-1884,Umbria,Corporate
+CLI-1885,Veneto,Corporate
+CLI-1886,Umbria,Consumer
+CLI-1887,Liguria,Small Business
+CLI-1888,Friuli-Venezia Giulia,Home Office
+CLI-1889,Sicilia,Home Office
+CLI-1890,Calabria,Small Business
+CLI-1891,Basilicata,Home Office
+CLI-1892,Sardegna,Corporate
+CLI-1893,Umbria,Consumer
+CLI-1894,Campania,Corporate
+CLI-1895,Valle d'Aosta,Corporate
+CLI-1896,Lazio,Consumer
+CLI-1897,Trentino-Alto Adige,Home Office
+CLI-1898,Marche,Consumer
+CLI-1899,Valle d'Aosta,Small Business
+CLI-1900,Sicilia,Small Business
+CLI-1901,Lombardia,Small Business
+CLI-1902,Campania,Consumer
+CLI-1903,Puglia,Small Business
+CLI-1904,Molise,Corporate
+CLI-1905,Molise,Corporate
+CLI-1906,Lombardia,Small Business
+CLI-1907,Sicilia,Small Business
+CLI-1908,Molise,Small Business
+CLI-1909,Lazio,Small Business
+CLI-1910,Piemonte,Consumer
+CLI-1911,Sardegna,Consumer
+CLI-1912,Calabria,Corporate
+CLI-1913,Umbria,Home Office
+CLI-1914,Sicilia,Corporate
+CLI-1915,Piemonte,Consumer
+CLI-1916,Molise,Corporate
+CLI-1917,Trentino-Alto Adige,Corporate
+CLI-1918,Sardegna,Consumer
+CLI-1919,Campania,Home Office
+CLI-1920,Sardegna,Consumer
+CLI-1921,Abruzzo,Corporate
+CLI-1922,Trentino-Alto Adige,Consumer
+CLI-1923,Marche,Home Office
+CLI-1924,Marche,Home Office
+CLI-1925,Veneto,Consumer
+CLI-1926,Piemonte,Consumer
+CLI-1927,Marche,Consumer
+CLI-1928,Trentino-Alto Adige,Small Business
+CLI-1929,Sardegna,Corporate
+CLI-1930,Liguria,Corporate
+CLI-1931,Friuli-Venezia Giulia,Home Office
+CLI-1932,Basilicata,Corporate
+CLI-1933,Lazio,Small Business
+CLI-1934,Umbria,Home Office
+CLI-1935,Campania,Consumer
+CLI-1936,Marche,Consumer
+CLI-1937,Sicilia,Home Office
+CLI-1938,Marche,Home Office
+CLI-1939,Veneto,Home Office
+CLI-1940,Friuli-Venezia Giulia,Small Business
+CLI-1941,Calabria,Consumer
+CLI-1942,Lombardia,Small Business
+CLI-1943,Basilicata,Consumer
+CLI-1944,Umbria,Home Office
+CLI-1945,Trentino-Alto Adige,Small Business
+CLI-1946,Lazio,Corporate
+CLI-1947,Toscana,Consumer
+CLI-1948,Calabria,Home Office
+CLI-1949,Abruzzo,Home Office
+CLI-1950,Valle d'Aosta,Small Business
+CLI-1951,Sardegna,Corporate
+CLI-1952,Umbria,Corporate
+CLI-1953,Lazio,Consumer
+CLI-1954,Toscana,Consumer
+CLI-1955,Sicilia,Consumer
+CLI-1956,Basilicata,Small Business
+CLI-1957,Emilia-Romagna,Home Office
+CLI-1958,Liguria,Small Business
+CLI-1959,Umbria,Home Office
+CLI-1960,Sardegna,Home Office
+CLI-1961,Veneto,Home Office
+CLI-1962,Lombardia,Corporate
+CLI-1963,Valle d'Aosta,Small Business
+CLI-1964,Puglia,Small Business
+CLI-1965,Piemonte,Small Business
+CLI-1966,Liguria,Corporate
+CLI-1967,Basilicata,Corporate
+CLI-1968,Lombardia,Home Office
+CLI-1969,Basilicata,Corporate
+CLI-1970,Trentino-Alto Adige,Consumer
+CLI-1971,Campania,Consumer
+CLI-1972,Puglia,Consumer
+CLI-1973,Veneto,Small Business
+CLI-1974,Umbria,Consumer
+CLI-1975,Veneto,Corporate
+CLI-1976,Emilia-Romagna,Small Business
+CLI-1977,Sardegna,Small Business
+CLI-1978,Liguria,Consumer
+CLI-1979,Calabria,Home Office
+CLI-1980,Sicilia,Home Office
+CLI-1981,Trentino-Alto Adige,Corporate
+CLI-1982,Sardegna,Consumer
+CLI-1983,Sardegna,Corporate
+CLI-1984,Puglia,Home Office
+CLI-1985,Umbria,Home Office
+CLI-1986,Basilicata,Consumer
+CLI-1987,Emilia-Romagna,Home Office
+CLI-1988,Friuli-Venezia Giulia,Home Office
+CLI-1989,Toscana,Home Office
+CLI-1990,Valle d'Aosta,Consumer
+CLI-1991,Calabria,Consumer
+CLI-1992,Emilia-Romagna,Home Office
+CLI-1993,Campania,Home Office
+CLI-1994,Sicilia,Small Business
+CLI-1995,Trentino-Alto Adige,Consumer
+CLI-1996,Marche,Corporate
+CLI-1997,Calabria,Corporate
+CLI-1998,Sicilia,Home Office
+CLI-1999,Lombardia,Home Office
+CLI-2000,Liguria,Small Business
+CLI-2001,Liguria,Small Business
+CLI-2002,Molise,Consumer
+CLI-2003,Molise,Corporate
+CLI-2004,Sardegna,Small Business
+CLI-2005,Emilia-Romagna,Corporate
+CLI-2006,Umbria,Small Business
+CLI-2007,Basilicata,Home Office
+CLI-2008,Sardegna,Small Business
+CLI-2009,Abruzzo,Small Business
+CLI-2010,Marche,Consumer
+CLI-2011,Basilicata,Home Office
+CLI-2012,Basilicata,Home Office
+CLI-2013,Friuli-Venezia Giulia,Consumer
+CLI-2014,Umbria,Corporate
+CLI-2015,Marche,Home Office
+CLI-2016,Toscana,Home Office
+CLI-2017,Puglia,Consumer
+CLI-2018,Molise,Corporate
+CLI-2019,Friuli-Venezia Giulia,Home Office
+CLI-2020,Puglia,Consumer
+CLI-2021,Trentino-Alto Adige,Home Office
+CLI-2022,Lazio,Small Business
+CLI-2023,Marche,Corporate
+CLI-2024,Sardegna,Small Business
+CLI-2025,Friuli-Venezia Giulia,Corporate
+CLI-2026,Friuli-Venezia Giulia,Consumer
+CLI-2027,Emilia-Romagna,Home Office
+CLI-2028,Sardegna,Home Office
+CLI-2029,Lazio,Consumer
+CLI-2030,Emilia-Romagna,Home Office
+CLI-2031,Calabria,Small Business
+CLI-2032,Molise,Consumer
+CLI-2033,Marche,Small Business
+CLI-2034,Veneto,Corporate
+CLI-2035,Umbria,Home Office
+CLI-2036,Veneto,Small Business
+CLI-2037,Calabria,Home Office
+CLI-2038,Umbria,Corporate
+CLI-2039,Lombardia,Home Office
+CLI-2040,Emilia-Romagna,Corporate
+CLI-2041,Trentino-Alto Adige,Consumer
+CLI-2042,Emilia-Romagna,Home Office
+CLI-2043,Campania,Consumer
+CLI-2044,Sardegna,Corporate
+CLI-2045,Sicilia,Consumer
+CLI-2046,Marche,Small Business
+CLI-2047,Valle d'Aosta,Consumer
+CLI-2048,Friuli-Venezia Giulia,Small Business
+CLI-2049,Campania,Corporate
+CLI-2050,Marche,Corporate
+CLI-2051,Basilicata,Home Office
+CLI-2052,Friuli-Venezia Giulia,Small Business
+CLI-2053,Marche,Home Office
+CLI-2054,Sardegna,Home Office
+CLI-2055,Basilicata,Corporate
+CLI-2056,Lazio,Consumer
+CLI-2057,Valle d'Aosta,Corporate
+CLI-2058,Campania,Corporate
+CLI-2059,Puglia,Consumer
+CLI-2060,Liguria,Small Business
+CLI-2061,Puglia,Small Business
+CLI-2062,Campania,Consumer
+CLI-2063,Trentino-Alto Adige,Consumer
+CLI-2064,Veneto,Home Office
+CLI-2065,Veneto,Consumer
+CLI-2066,Umbria,Consumer
+CLI-2067,Piemonte,Home Office
+CLI-2068,Liguria,Small Business
+CLI-2069,Lombardia,Consumer
+CLI-2070,Lazio,Consumer
+CLI-2071,Marche,Home Office
+CLI-2072,Lazio,Consumer
+CLI-2073,Liguria,Home Office
+CLI-2074,Abruzzo,Corporate
+CLI-2075,Abruzzo,Home Office
+CLI-2076,Trentino-Alto Adige,Corporate
+CLI-2077,Emilia-Romagna,Corporate
+CLI-2078,Puglia,Home Office
+CLI-2079,Calabria,Home Office
+CLI-2080,Trentino-Alto Adige,Home Office
+CLI-2081,Molise,Small Business
+CLI-2082,Piemonte,Consumer
+CLI-2083,Piemonte,Home Office
+CLI-2084,Piemonte,Corporate
+CLI-2085,Campania,Corporate
+CLI-2086,Valle d'Aosta,Home Office
+CLI-2087,Friuli-Venezia Giulia,Consumer
+CLI-2088,Valle d'Aosta,Consumer
+CLI-2089,Puglia,Consumer
+CLI-2090,Sardegna,Corporate
+CLI-2091,Molise,Home Office
+CLI-2092,Emilia-Romagna,Home Office
+CLI-2093,Puglia,Home Office
+CLI-2094,Umbria,Corporate
+CLI-2095,Sicilia,Home Office
+CLI-2096,Umbria,Corporate
+CLI-2097,Sicilia,Corporate
+CLI-2098,Lombardia,Consumer
+CLI-2099,Umbria,Home Office
+CLI-2100,Liguria,Home Office
+CLI-2101,Basilicata,Small Business
+CLI-2102,Piemonte,Consumer
+CLI-2103,Campania,Corporate
+CLI-2104,Umbria,Consumer
+CLI-2105,Abruzzo,Small Business
+CLI-2106,Molise,Consumer
+CLI-2107,Liguria,Consumer
+CLI-2108,Trentino-Alto Adige,Small Business
+CLI-2109,Sicilia,Consumer
+CLI-2110,Umbria,Consumer
+CLI-2111,Liguria,Small Business
+CLI-2112,Toscana,Small Business
+CLI-2113,Friuli-Venezia Giulia,Corporate
+CLI-2114,Sardegna,Small Business
+CLI-2115,Veneto,Home Office
+CLI-2116,Puglia,Home Office
+CLI-2117,Friuli-Venezia Giulia,Home Office
+CLI-2118,Molise,Corporate
+CLI-2119,Abruzzo,Consumer
+CLI-2120,Molise,Small Business
+CLI-2121,Liguria,Corporate
+CLI-2122,Liguria,Consumer
+CLI-2123,Lombardia,Small Business
+CLI-2124,Friuli-Venezia Giulia,Consumer
+CLI-2125,Sicilia,Small Business
+CLI-2126,Lombardia,Home Office
+CLI-2127,Molise,Small Business
+CLI-2128,Lazio,Small Business
+CLI-2129,Valle d'Aosta,Corporate
+CLI-2130,Sardegna,Corporate
+CLI-2131,Liguria,Corporate
+CLI-2132,Puglia,Home Office
+CLI-2133,Valle d'Aosta,Home Office
+CLI-2134,Abruzzo,Small Business
+CLI-2135,Puglia,Corporate
+CLI-2136,Toscana,Home Office
+CLI-2137,Valle d'Aosta,Home Office
+CLI-2138,Sicilia,Small Business
+CLI-2139,Emilia-Romagna,Small Business
+CLI-2140,Veneto,Consumer
+CLI-2141,Lazio,Consumer
+CLI-2142,Liguria,Small Business
+CLI-2143,Umbria,Consumer
+CLI-2144,Lazio,Home Office
+CLI-2145,Molise,Small Business
+CLI-2146,Abruzzo,Small Business
+CLI-2147,Emilia-Romagna,Corporate
+CLI-2148,Campania,Home Office
+CLI-2149,Liguria,Home Office
+CLI-2150,Marche,Corporate
+CLI-2151,Trentino-Alto Adige,Consumer
+CLI-2152,Piemonte,Small Business
+CLI-2153,Toscana,Consumer
+CLI-2154,Emilia-Romagna,Home Office
+CLI-2155,Basilicata,Consumer
+CLI-2156,Abruzzo,Home Office
+CLI-2157,Calabria,Small Business
+CLI-2158,Calabria,Small Business
+CLI-2159,Sicilia,Small Business
+CLI-2160,Piemonte,Corporate
+CLI-2161,Sicilia,Corporate
+CLI-2162,Sardegna,Corporate
+CLI-2163,Liguria,Small Business
+CLI-2164,Marche,Small Business
+CLI-2165,Veneto,Consumer
+CLI-2166,Umbria,Home Office
+CLI-2167,Campania,Corporate
+CLI-2168,Emilia-Romagna,Small Business
+CLI-2169,Puglia,Small Business
+CLI-2170,Friuli-Venezia Giulia,Home Office
+CLI-2171,Basilicata,Corporate
+CLI-2172,Abruzzo,Corporate
+CLI-2173,Campania,Consumer
+CLI-2174,Friuli-Venezia Giulia,Small Business
+CLI-2175,Lombardia,Consumer
+CLI-2176,Sicilia,Small Business
+CLI-2177,Basilicata,Home Office
+CLI-2178,Veneto,Consumer
+CLI-2179,Umbria,Small Business
+CLI-2180,Abruzzo,Corporate
+CLI-2181,Sicilia,Home Office
+CLI-2182,Molise,Small Business
+CLI-2183,Friuli-Venezia Giulia,Consumer
+CLI-2184,Abruzzo,Consumer
+CLI-2185,Veneto,Small Business
+CLI-2186,Puglia,Home Office
+CLI-2187,Sardegna,Small Business
+CLI-2188,Lombardia,Consumer
+CLI-2189,Valle d'Aosta,Consumer
+CLI-2190,Basilicata,Corporate
+CLI-2191,Marche,Corporate
+CLI-2192,Valle d'Aosta,Consumer
+CLI-2193,Puglia,Corporate
+CLI-2194,Campania,Corporate
+CLI-2195,Umbria,Small Business
+CLI-2196,Liguria,Home Office
+CLI-2197,Trentino-Alto Adige,Small Business
+CLI-2198,Veneto,Small Business
+CLI-2199,Emilia-Romagna,Corporate
+CLI-2200,Lazio,Corporate
+CLI-2201,Lazio,Home Office
+CLI-2202,Liguria,Home Office
+CLI-2203,Sardegna,Home Office
+CLI-2204,Veneto,Small Business
+CLI-2205,Veneto,Home Office
+CLI-2206,Puglia,Consumer
+CLI-2207,Basilicata,Consumer
+CLI-2208,Emilia-Romagna,Small Business
+CLI-2209,Friuli-Venezia Giulia,Corporate
+CLI-2210,Umbria,Home Office
+CLI-2211,Abruzzo,Consumer
+CLI-2212,Basilicata,Home Office
+CLI-2213,Trentino-Alto Adige,Consumer
+CLI-2214,Molise,Consumer
+CLI-2215,Emilia-Romagna,Home Office
+CLI-2216,Trentino-Alto Adige,Consumer
+CLI-2217,Veneto,Home Office
+CLI-2218,Sardegna,Consumer
+CLI-2219,Valle d'Aosta,Corporate
+CLI-2220,Trentino-Alto Adige,Small Business
+CLI-2221,Sicilia,Small Business
+CLI-2222,Lazio,Home Office
+CLI-2223,Abruzzo,Small Business
+CLI-2224,Toscana,Small Business
+CLI-2225,Umbria,Small Business
+CLI-2226,Umbria,Small Business
+CLI-2227,Puglia,Corporate
+CLI-2228,Abruzzo,Corporate
+CLI-2229,Veneto,Small Business
+CLI-2230,Abruzzo,Corporate
+CLI-2231,Basilicata,Corporate
+CLI-2232,Abruzzo,Small Business
+CLI-2233,Lazio,Home Office
+CLI-2234,Friuli-Venezia Giulia,Small Business
+CLI-2235,Sicilia,Corporate
+CLI-2236,Toscana,Home Office
+CLI-2237,Veneto,Corporate
+CLI-2238,Umbria,Corporate
+CLI-2239,Campania,Consumer
+CLI-2240,Toscana,Consumer
+CLI-2241,Valle d'Aosta,Consumer
+CLI-2242,Lombardia,Corporate
+CLI-2243,Lazio,Small Business
+CLI-2244,Marche,Small Business
+CLI-2245,Puglia,Corporate
+CLI-2246,Emilia-Romagna,Consumer
+CLI-2247,Molise,Corporate
+CLI-2248,Toscana,Small Business
+CLI-2249,Campania,Small Business
+CLI-2250,Basilicata,Small Business
+CLI-2251,Toscana,Corporate
+CLI-2252,Molise,Small Business
+CLI-2253,Toscana,Small Business
+CLI-2254,Puglia,Small Business
+CLI-2255,Marche,Small Business
+CLI-2256,Emilia-Romagna,Home Office
+CLI-2257,Valle d'Aosta,Corporate
+CLI-2258,Lombardia,Corporate
+CLI-2259,Sicilia,Small Business
+CLI-2260,Emilia-Romagna,Consumer
+CLI-2261,Emilia-Romagna,Small Business
+CLI-2262,Basilicata,Corporate
+CLI-2263,Sicilia,Home Office
+CLI-2264,Piemonte,Small Business
+CLI-2265,Veneto,Home Office
+CLI-2266,Lombardia,Consumer
+CLI-2267,Emilia-Romagna,Consumer
+CLI-2268,Lombardia,Small Business
+CLI-2269,Abruzzo,Home Office
+CLI-2270,Puglia,Consumer
+CLI-2271,Molise,Small Business
+CLI-2272,Marche,Consumer
+CLI-2273,Lombardia,Corporate
+CLI-2274,Piemonte,Home Office
+CLI-2275,Sicilia,Small Business
+CLI-2276,Lazio,Consumer
+CLI-2277,Emilia-Romagna,Consumer
+CLI-2278,Trentino-Alto Adige,Corporate
+CLI-2279,Calabria,Small Business
+CLI-2280,Veneto,Consumer
+CLI-2281,Campania,Home Office
+CLI-2282,Sardegna,Consumer
+CLI-2283,Umbria,Home Office
+CLI-2284,Abruzzo,Consumer
+CLI-2285,Calabria,Small Business
+CLI-2286,Molise,Small Business
+CLI-2287,Veneto,Small Business
+CLI-2288,Umbria,Home Office
+CLI-2289,Calabria,Small Business
+CLI-2290,Puglia,Home Office
+CLI-2291,Valle d'Aosta,Home Office
+CLI-2292,Lazio,Home Office
+CLI-2293,Calabria,Corporate
+CLI-2294,Liguria,Consumer
+CLI-2295,Umbria,Home Office
+CLI-2296,Lombardia,Home Office
+CLI-2297,Lazio,Consumer
+CLI-2298,Sardegna,Small Business
+CLI-2299,Friuli-Venezia Giulia,Corporate
+CLI-2300,Trentino-Alto Adige,Consumer
+CLI-2301,Veneto,Home Office
+CLI-2302,Sardegna,Consumer
+CLI-2303,Umbria,Home Office
+CLI-2304,Campania,Small Business
+CLI-2305,Campania,Consumer
+CLI-2306,Marche,Corporate
+CLI-2307,Valle d'Aosta,Consumer
+CLI-2308,Emilia-Romagna,Home Office
+CLI-2309,Campania,Home Office
+CLI-2310,Emilia-Romagna,Corporate
+CLI-2311,Sicilia,Home Office
+CLI-2312,Valle d'Aosta,Home Office
+CLI-2313,Molise,Home Office
+CLI-2314,Basilicata,Consumer
+CLI-2315,Marche,Consumer
+CLI-2316,Friuli-Venezia Giulia,Corporate
+CLI-2317,Valle d'Aosta,Corporate
+CLI-2318,Calabria,Small Business
+CLI-2319,Liguria,Home Office
+CLI-2320,Umbria,Corporate
+CLI-2321,Calabria,Home Office
+CLI-2322,Valle d'Aosta,Corporate
+CLI-2323,Trentino-Alto Adige,Small Business
+CLI-2324,Veneto,Corporate
+CLI-2325,Veneto,Consumer
+CLI-2326,Basilicata,Home Office
+CLI-2327,Toscana,Consumer
+CLI-2328,Trentino-Alto Adige,Corporate
+CLI-2329,Umbria,Corporate
+CLI-2330,Puglia,Small Business
+CLI-2331,Trentino-Alto Adige,Small Business
+CLI-2332,Marche,Small Business
+CLI-2333,Umbria,Corporate
+CLI-2334,Friuli-Venezia Giulia,Small Business
+CLI-2335,Trentino-Alto Adige,Corporate
+CLI-2336,Veneto,Corporate
+CLI-2337,Marche,Home Office
+CLI-2338,Trentino-Alto Adige,Consumer
+CLI-2339,Marche,Home Office
+CLI-2340,Sicilia,Consumer
+CLI-2341,Abruzzo,Consumer
+CLI-2342,Emilia-Romagna,Corporate
+CLI-2343,Sardegna,Small Business
+CLI-2344,Campania,Small Business
+CLI-2345,Campania,Small Business
+CLI-2346,Campania,Home Office
+CLI-2347,Campania,Small Business
+CLI-2348,Trentino-Alto Adige,Corporate
+CLI-2349,Veneto,Small Business
+CLI-2350,Abruzzo,Small Business
+CLI-2351,Emilia-Romagna,Small Business
+CLI-2352,Basilicata,Home Office
+CLI-2353,Lazio,Corporate
+CLI-2354,Molise,Small Business
+CLI-2355,Basilicata,Consumer
+CLI-2356,Basilicata,Home Office
+CLI-2357,Marche,Small Business
+CLI-2358,Veneto,Small Business
+CLI-2359,Trentino-Alto Adige,Home Office
+CLI-2360,Abruzzo,Consumer
+CLI-2361,Trentino-Alto Adige,Consumer
+CLI-2362,Lazio,Home Office
+CLI-2363,Liguria,Small Business
+CLI-2364,Valle d'Aosta,Home Office
+CLI-2365,Liguria,Home Office
+CLI-2366,Abruzzo,Home Office
+CLI-2367,Veneto,Home Office
+CLI-2368,Molise,Consumer
+CLI-2369,Calabria,Home Office
+CLI-2370,Toscana,Small Business
+CLI-2371,Emilia-Romagna,Small Business
+CLI-2372,Sardegna,Corporate
+CLI-2373,Puglia,Corporate
+CLI-2374,Veneto,Home Office
+CLI-2375,Abruzzo,Corporate
+CLI-2376,Basilicata,Home Office
+CLI-2377,Abruzzo,Consumer
+CLI-2378,Veneto,Consumer
+CLI-2379,Sicilia,Consumer
+CLI-2380,Molise,Consumer
+CLI-2381,Puglia,Small Business
+CLI-2382,Trentino-Alto Adige,Consumer
+CLI-2383,Basilicata,Consumer
+CLI-2384,Valle d'Aosta,Small Business
+CLI-2385,Valle d'Aosta,Home Office
+CLI-2386,Basilicata,Corporate
+CLI-2387,Lombardia,Home Office
+CLI-2388,Valle d'Aosta,Home Office
+CLI-2389,Sicilia,Corporate
+CLI-2390,Lombardia,Consumer
+CLI-2391,Piemonte,Consumer
+CLI-2392,Sicilia,Consumer
+CLI-2393,Liguria,Consumer
+CLI-2394,Marche,Corporate
+CLI-2395,Abruzzo,Consumer
+CLI-2396,Lombardia,Consumer
+CLI-2397,Piemonte,Consumer
+CLI-2398,Emilia-Romagna,Corporate
+CLI-2399,Molise,Small Business
+CLI-2400,Friuli-Venezia Giulia,Corporate
+CLI-2401,Campania,Consumer
+CLI-2402,Emilia-Romagna,Corporate
+CLI-2403,Lombardia,Home Office
+CLI-2404,Campania,Home Office
+CLI-2405,Calabria,Small Business
+CLI-2406,Toscana,Consumer
+CLI-2407,Friuli-Venezia Giulia,Small Business
+CLI-2408,Trentino-Alto Adige,Home Office
+CLI-2409,Umbria,Small Business
+CLI-2410,Marche,Home Office
+CLI-2411,Piemonte,Home Office
+CLI-2412,Abruzzo,Corporate
+CLI-2413,Liguria,Consumer
+CLI-2414,Marche,Home Office
+CLI-2415,Molise,Consumer
+CLI-2416,Valle d'Aosta,Small Business
+CLI-2417,Campania,Small Business
+CLI-2418,Lazio,Home Office
+CLI-2419,Emilia-Romagna,Consumer
+CLI-2420,Piemonte,Home Office
+CLI-2421,Valle d'Aosta,Home Office
+CLI-2422,Lazio,Corporate
+CLI-2423,Campania,Small Business
+CLI-2424,Sicilia,Consumer
+CLI-2425,Umbria,Small Business
+CLI-2426,Trentino-Alto Adige,Corporate
+CLI-2427,Sardegna,Small Business
+CLI-2428,Valle d'Aosta,Corporate
+CLI-2429,Umbria,Small Business
+CLI-2430,Trentino-Alto Adige,Consumer
+CLI-2431,Sicilia,Corporate
+CLI-2432,Toscana,Small Business
+CLI-2433,Calabria,Corporate
+CLI-2434,Veneto,Consumer
+CLI-2435,Abruzzo,Small Business
+CLI-2436,Trentino-Alto Adige,Home Office
+CLI-2437,Veneto,Consumer
+CLI-2438,Liguria,Consumer
+CLI-2439,Molise,Consumer
+CLI-2440,Sardegna,Consumer
+CLI-2441,Calabria,Home Office
+CLI-2442,Liguria,Small Business
+CLI-2443,Lazio,Consumer
+CLI-2444,Puglia,Small Business
+CLI-2445,Friuli-Venezia Giulia,Corporate
+CLI-2446,Valle d'Aosta,Consumer
+CLI-2447,Lazio,Consumer
+CLI-2448,Lombardia,Small Business
+CLI-2449,Toscana,Home Office
+CLI-2450,Liguria,Corporate
+CLI-2451,Toscana,Home Office
+CLI-2452,Emilia-Romagna,Small Business
+CLI-2453,Sicilia,Consumer
+CLI-2454,Liguria,Small Business
+CLI-2455,Marche,Small Business
+CLI-2456,Veneto,Small Business
+CLI-2457,Lombardia,Small Business
+CLI-2458,Sardegna,Consumer
+CLI-2459,Trentino-Alto Adige,Corporate
+CLI-2460,Piemonte,Consumer
+CLI-2461,Emilia-Romagna,Small Business
+CLI-2462,Friuli-Venezia Giulia,Small Business
+CLI-2463,Basilicata,Consumer
+CLI-2464,Puglia,Home Office
+CLI-2465,Calabria,Home Office
+CLI-2466,Basilicata,Home Office
+CLI-2467,Abruzzo,Small Business
+CLI-2468,Campania,Consumer
+CLI-2469,Friuli-Venezia Giulia,Consumer
+CLI-2470,Lazio,Home Office
+CLI-2471,Trentino-Alto Adige,Home Office
+CLI-2472,Lombardia,Consumer
+CLI-2473,Umbria,Small Business
+CLI-2474,Campania,Home Office
+CLI-2475,Marche,Corporate
+CLI-2476,Molise,Corporate
+CLI-2477,Trentino-Alto Adige,Consumer
+CLI-2478,Molise,Small Business
+CLI-2479,Friuli-Venezia Giulia,Corporate
+CLI-2480,Trentino-Alto Adige,Home Office
+CLI-2481,Liguria,Small Business
+CLI-2482,Veneto,Consumer
+CLI-2483,Friuli-Venezia Giulia,Home Office
+CLI-2484,Lombardia,Small Business
+CLI-2485,Marche,Consumer
+CLI-2486,Piemonte,Small Business
+CLI-2487,Valle d'Aosta,Corporate
+CLI-2488,Umbria,Corporate
+CLI-2489,Abruzzo,Consumer
+CLI-2490,Campania,Corporate
+CLI-2491,Trentino-Alto Adige,Consumer
+CLI-2492,Veneto,Corporate
+CLI-2493,Puglia,Small Business
+CLI-2494,Trentino-Alto Adige,Small Business
+CLI-2495,Molise,Consumer
+CLI-2496,Friuli-Venezia Giulia,Home Office
+CLI-2497,Calabria,Small Business
+CLI-2498,Campania,Small Business
+CLI-2499,Friuli-Venezia Giulia,Consumer
+CLI-2500,Liguria,Consumer
+CLI-2501,Marche,Home Office
+CLI-2502,Puglia,Consumer
+CLI-2503,Marche,Home Office
+CLI-2504,Piemonte,Consumer
+CLI-2505,Campania,Small Business
+CLI-2506,Calabria,Consumer
+CLI-2507,Veneto,Corporate
+CLI-2508,Calabria,Small Business
+CLI-2509,Calabria,Corporate
+CLI-2510,Toscana,Corporate
+CLI-2511,Abruzzo,Consumer
+CLI-2512,Abruzzo,Consumer
+CLI-2513,Emilia-Romagna,Corporate
+CLI-2514,Puglia,Small Business
+CLI-2515,Veneto,Consumer
+CLI-2516,Emilia-Romagna,Small Business
+CLI-2517,Sicilia,Consumer
+CLI-2518,Toscana,Corporate
+CLI-2519,Piemonte,Corporate
+CLI-2520,Valle d'Aosta,Consumer
+CLI-2521,Emilia-Romagna,Corporate
+CLI-2522,Campania,Consumer
+CLI-2523,Piemonte,Home Office
+CLI-2524,Sardegna,Consumer
+CLI-2525,Umbria,Small Business
+CLI-2526,Molise,Corporate
+CLI-2527,Molise,Consumer
+CLI-2528,Umbria,Consumer
+CLI-2529,Molise,Consumer
+CLI-2530,Valle d'Aosta,Small Business
+CLI-2531,Marche,Corporate
+CLI-2532,Marche,Consumer
+CLI-2533,Emilia-Romagna,Corporate
+CLI-2534,Umbria,Small Business
+CLI-2535,Campania,Home Office
+CLI-2536,Sardegna,Small Business
+CLI-2537,Umbria,Home Office
+CLI-2538,Liguria,Consumer
+CLI-2539,Sicilia,Corporate
+CLI-2540,Molise,Home Office
+CLI-2541,Lazio,Corporate
+CLI-2542,Abruzzo,Consumer
+CLI-2543,Calabria,Corporate
+CLI-2544,Campania,Home Office
+CLI-2545,Liguria,Consumer
+CLI-2546,Umbria,Consumer
+CLI-2547,Umbria,Home Office
+CLI-2548,Lazio,Corporate
+CLI-2549,Lazio,Small Business
+CLI-2550,Abruzzo,Corporate
+CLI-2551,Liguria,Home Office
+CLI-2552,Campania,Corporate
+CLI-2553,Campania,Small Business
+CLI-2554,Valle d'Aosta,Corporate
+CLI-2555,Valle d'Aosta,Consumer
+CLI-2556,Calabria,Corporate
+CLI-2557,Friuli-Venezia Giulia,Consumer
+CLI-2558,Umbria,Small Business
+CLI-2559,Molise,Corporate
+CLI-2560,Basilicata,Consumer
+CLI-2561,Lazio,Small Business
+CLI-2562,Umbria,Consumer
+CLI-2563,Molise,Consumer
+CLI-2564,Toscana,Consumer
+CLI-2565,Marche,Corporate
+CLI-2566,Valle d'Aosta,Consumer
+CLI-2567,Sardegna,Home Office
+CLI-2568,Calabria,Small Business
+CLI-2569,Emilia-Romagna,Small Business
+CLI-2570,Lazio,Corporate
+CLI-2571,Umbria,Corporate
+CLI-2572,Veneto,Corporate
+CLI-2573,Marche,Home Office
+CLI-2574,Campania,Small Business
+CLI-2575,Calabria,Small Business
+CLI-2576,Piemonte,Corporate
+CLI-2577,Lazio,Corporate
+CLI-2578,Puglia,Consumer
+CLI-2579,Umbria,Corporate
+CLI-2580,Umbria,Small Business
+CLI-2581,Calabria,Consumer
+CLI-2582,Calabria,Home Office
+CLI-2583,Valle d'Aosta,Home Office
+CLI-2584,Piemonte,Small Business
+CLI-2585,Abruzzo,Consumer
+CLI-2586,Abruzzo,Corporate
+CLI-2587,Liguria,Corporate
+CLI-2588,Friuli-Venezia Giulia,Consumer
+CLI-2589,Trentino-Alto Adige,Consumer
+CLI-2590,Marche,Home Office
+CLI-2591,Valle d'Aosta,Corporate
+CLI-2592,Lazio,Small Business
+CLI-2593,Marche,Corporate
+CLI-2594,Campania,Home Office
+CLI-2595,Marche,Consumer
+CLI-2596,Veneto,Corporate
+CLI-2597,Basilicata,Consumer
+CLI-2598,Friuli-Venezia Giulia,Corporate
+CLI-2599,Liguria,Small Business
+CLI-2600,Sicilia,Small Business
+CLI-2601,Valle d'Aosta,Corporate
+CLI-2602,Emilia-Romagna,Corporate
+CLI-2603,Marche,Consumer
+CLI-2604,Campania,Consumer
+CLI-2605,Molise,Home Office
+CLI-2606,Emilia-Romagna,Home Office
+CLI-2607,Abruzzo,Corporate
+CLI-2608,Liguria,Small Business
+CLI-2609,Friuli-Venezia Giulia,Home Office
+CLI-2610,Emilia-Romagna,Home Office
+CLI-2611,Valle d'Aosta,Small Business
+CLI-2612,Campania,Consumer
+CLI-2613,Liguria,Consumer
+CLI-2614,Basilicata,Consumer
+CLI-2615,Friuli-Venezia Giulia,Corporate
+CLI-2616,Marche,Corporate
+CLI-2617,Emilia-Romagna,Consumer
+CLI-2618,Calabria,Small Business
+CLI-2619,Campania,Consumer
+CLI-2620,Trentino-Alto Adige,Consumer
+CLI-2621,Calabria,Corporate
+CLI-2622,Abruzzo,Small Business
+CLI-2623,Lombardia,Home Office
+CLI-2624,Abruzzo,Small Business
+CLI-2625,Liguria,Corporate
+CLI-2626,Piemonte,Home Office
+CLI-2627,Toscana,Corporate
+CLI-2628,Marche,Consumer
+CLI-2629,Sardegna,Home Office
+CLI-2630,Toscana,Corporate
+CLI-2631,Puglia,Consumer
+CLI-2632,Emilia-Romagna,Corporate
+CLI-2633,Emilia-Romagna,Small Business
+CLI-2634,Campania,Corporate
+CLI-2635,Liguria,Small Business
+CLI-2636,Veneto,Corporate
+CLI-2637,Calabria,Consumer
+CLI-2638,Basilicata,Small Business
+CLI-2639,Calabria,Small Business
+CLI-2640,Lazio,Consumer
+CLI-2641,Marche,Small Business
+CLI-2642,Valle d'Aosta,Corporate
+CLI-2643,Emilia-Romagna,Corporate
+CLI-2644,Valle d'Aosta,Small Business
+CLI-2645,Friuli-Venezia Giulia,Corporate
+CLI-2646,Emilia-Romagna,Small Business
+CLI-2647,Piemonte,Home Office
+CLI-2648,Piemonte,Corporate
+CLI-2649,Valle d'Aosta,Small Business
+CLI-2650,Piemonte,Corporate
+CLI-2651,Umbria,Home Office
+CLI-2652,Lazio,Home Office
+CLI-2653,Trentino-Alto Adige,Corporate
+CLI-2654,Abruzzo,Home Office
+CLI-2655,Puglia,Corporate
+CLI-2656,Umbria,Consumer
+CLI-2657,Valle d'Aosta,Consumer
+CLI-2658,Liguria,Home Office
+CLI-2659,Umbria,Corporate
+CLI-2660,Puglia,Consumer
+CLI-2661,Basilicata,Small Business
+CLI-2662,Puglia,Small Business
+CLI-2663,Liguria,Small Business
+CLI-2664,Sardegna,Corporate
+CLI-2665,Toscana,Home Office
+CLI-2666,Abruzzo,Corporate
+CLI-2667,Molise,Home Office
+CLI-2668,Umbria,Corporate
+CLI-2669,Umbria,Corporate
+CLI-2670,Liguria,Corporate
+CLI-2671,Friuli-Venezia Giulia,Consumer
+CLI-2672,Calabria,Small Business
+CLI-2673,Calabria,Small Business
+CLI-2674,Trentino-Alto Adige,Corporate
+CLI-2675,Piemonte,Small Business
+CLI-2676,Toscana,Small Business
+CLI-2677,Valle d'Aosta,Home Office
+CLI-2678,Emilia-Romagna,Consumer
+CLI-2679,Sicilia,Small Business
+CLI-2680,Lazio,Corporate
+CLI-2681,Sardegna,Corporate
+CLI-2682,Abruzzo,Home Office
+CLI-2683,Basilicata,Small Business
+CLI-2684,Veneto,Corporate
+CLI-2685,Calabria,Corporate
+CLI-2686,Veneto,Consumer
+CLI-2687,Liguria,Small Business
+CLI-2688,Campania,Consumer
+CLI-2689,Piemonte,Consumer
+CLI-2690,Sicilia,Small Business
+CLI-2691,Umbria,Consumer
+CLI-2692,Calabria,Small Business
+CLI-2693,Emilia-Romagna,Small Business
+CLI-2694,Trentino-Alto Adige,Small Business
+CLI-2695,Campania,Consumer
+CLI-2696,Puglia,Small Business
+CLI-2697,Umbria,Small Business
+CLI-2698,Abruzzo,Corporate
+CLI-2699,Lombardia,Consumer
+CLI-2700,Trentino-Alto Adige,Consumer
+CLI-2701,Lazio,Small Business
+CLI-2702,Friuli-Venezia Giulia,Corporate
+CLI-2703,Calabria,Corporate
+CLI-2704,Abruzzo,Home Office
+CLI-2705,Puglia,Home Office
+CLI-2706,Friuli-Venezia Giulia,Corporate
+CLI-2707,Campania,Consumer
+CLI-2708,Abruzzo,Consumer
+CLI-2709,Puglia,Small Business
+CLI-2710,Lombardia,Home Office
+CLI-2711,Marche,Corporate
+CLI-2712,Veneto,Small Business
+CLI-2713,Marche,Consumer
+CLI-2714,Emilia-Romagna,Small Business
+CLI-2715,Emilia-Romagna,Small Business
+CLI-2716,Lazio,Corporate
+CLI-2717,Liguria,Small Business
+CLI-2718,Sardegna,Corporate
+CLI-2719,Emilia-Romagna,Home Office
+CLI-2720,Sardegna,Small Business
+CLI-2721,Umbria,Consumer
+CLI-2722,Valle d'Aosta,Consumer
+CLI-2723,Lombardia,Small Business
+CLI-2724,Campania,Home Office
+CLI-2725,Lombardia,Consumer
+CLI-2726,Sicilia,Home Office
+CLI-2727,Toscana,Small Business
+CLI-2728,Emilia-Romagna,Home Office
+CLI-2729,Basilicata,Corporate
+CLI-2730,Valle d'Aosta,Consumer
+CLI-2731,Calabria,Home Office
+CLI-2732,Trentino-Alto Adige,Consumer
+CLI-2733,Veneto,Home Office
+CLI-2734,Liguria,Consumer
+CLI-2735,Puglia,Consumer
+CLI-2736,Liguria,Small Business
+CLI-2737,Veneto,Home Office
+CLI-2738,Lazio,Small Business
+CLI-2739,Puglia,Consumer
+CLI-2740,Trentino-Alto Adige,Home Office
+CLI-2741,Valle d'Aosta,Home Office
+CLI-2742,Umbria,Corporate
+CLI-2743,Campania,Consumer
+CLI-2744,Veneto,Corporate
+CLI-2745,Sardegna,Corporate
+CLI-2746,Valle d'Aosta,Home Office
+CLI-2747,Basilicata,Corporate
+CLI-2748,Lombardia,Consumer
+CLI-2749,Calabria,Small Business
+CLI-2750,Molise,Corporate
+CLI-2751,Puglia,Corporate
+CLI-2752,Emilia-Romagna,Home Office
+CLI-2753,Liguria,Home Office
+CLI-2754,Trentino-Alto Adige,Home Office
+CLI-2755,Lombardia,Small Business
+CLI-2756,Valle d'Aosta,Home Office
+CLI-2757,Abruzzo,Consumer
+CLI-2758,Puglia,Consumer
+CLI-2759,Molise,Home Office
+CLI-2760,Trentino-Alto Adige,Home Office
+CLI-2761,Piemonte,Small Business
+CLI-2762,Campania,Small Business
+CLI-2763,Calabria,Consumer
+CLI-2764,Abruzzo,Small Business
+CLI-2765,Campania,Home Office
+CLI-2766,Calabria,Small Business
+CLI-2767,Basilicata,Home Office
+CLI-2768,Calabria,Consumer
+CLI-2769,Calabria,Corporate
+CLI-2770,Basilicata,Small Business
+CLI-2771,Lombardia,Consumer
+CLI-2772,Friuli-Venezia Giulia,Consumer
+CLI-2773,Sardegna,Small Business
+CLI-2774,Lazio,Corporate
+CLI-2775,Friuli-Venezia Giulia,Home Office
+CLI-2776,Abruzzo,Consumer
+CLI-2777,Sicilia,Consumer
+CLI-2778,Lombardia,Corporate
+CLI-2779,Abruzzo,Home Office
+CLI-2780,Campania,Consumer
+CLI-2781,Abruzzo,Corporate
+CLI-2782,Puglia,Small Business
+CLI-2783,Veneto,Corporate
+CLI-2784,Molise,Corporate
+CLI-2785,Marche,Consumer
+CLI-2786,Emilia-Romagna,Home Office
+CLI-2787,Lazio,Small Business
+CLI-2788,Abruzzo,Corporate
+CLI-2789,Basilicata,Small Business
+CLI-2790,Marche,Home Office
+CLI-2791,Piemonte,Small Business
+CLI-2792,Umbria,Small Business
+CLI-2793,Sardegna,Consumer
+CLI-2794,Piemonte,Home Office
+CLI-2795,Emilia-Romagna,Corporate
+CLI-2796,Campania,Consumer
+CLI-2797,Umbria,Consumer
+CLI-2798,Lazio,Corporate
+CLI-2799,Liguria,Home Office
+CLI-2800,Toscana,Small Business
+CLI-2801,Lazio,Home Office
+CLI-2802,Toscana,Home Office
+CLI-2803,Lazio,Small Business
+CLI-2804,Marche,Small Business
+CLI-2805,Liguria,Small Business
+CLI-2806,Calabria,Home Office
+CLI-2807,Friuli-Venezia Giulia,Corporate
+CLI-2808,Basilicata,Home Office
+CLI-2809,Sardegna,Corporate
+CLI-2810,Sicilia,Home Office
+CLI-2811,Lazio,Corporate
+CLI-2812,Toscana,Small Business
+CLI-2813,Liguria,Home Office
+CLI-2814,Abruzzo,Home Office
+CLI-2815,Lazio,Consumer
+CLI-2816,Marche,Corporate
+CLI-2817,Sicilia,Home Office
+CLI-2818,Veneto,Home Office
+CLI-2819,Abruzzo,Small Business
+CLI-2820,Trentino-Alto Adige,Corporate
+CLI-2821,Friuli-Venezia Giulia,Corporate
+CLI-2822,Umbria,Home Office
+CLI-2823,Friuli-Venezia Giulia,Corporate
+CLI-2824,Marche,Corporate
+CLI-2825,Piemonte,Corporate
+CLI-2826,Sardegna,Corporate
+CLI-2827,Sardegna,Corporate
+CLI-2828,Abruzzo,Consumer
+CLI-2829,Calabria,Consumer
+CLI-2830,Sicilia,Home Office
+CLI-2831,Campania,Corporate
+CLI-2832,Trentino-Alto Adige,Small Business
+CLI-2833,Campania,Home Office
+CLI-2834,Trentino-Alto Adige,Home Office
+CLI-2835,Valle d'Aosta,Corporate
+CLI-2836,Piemonte,Corporate
+CLI-2837,Basilicata,Consumer
+CLI-2838,Liguria,Home Office
+CLI-2839,Marche,Home Office
+CLI-2840,Veneto,Corporate
+CLI-2841,Campania,Home Office
+CLI-2842,Marche,Small Business
+CLI-2843,Liguria,Corporate
+CLI-2844,Liguria,Home Office
+CLI-2845,Umbria,Consumer
+CLI-2846,Valle d'Aosta,Consumer
+CLI-2847,Trentino-Alto Adige,Small Business
+CLI-2848,Piemonte,Small Business
+CLI-2849,Umbria,Corporate
+CLI-2850,Abruzzo,Small Business
+CLI-2851,Umbria,Home Office
+CLI-2852,Lazio,Corporate
+CLI-2853,Abruzzo,Consumer
+CLI-2854,Valle d'Aosta,Home Office
+CLI-2855,Trentino-Alto Adige,Home Office
+CLI-2856,Sicilia,Small Business
+CLI-2857,Lazio,Home Office
+CLI-2858,Campania,Corporate
+CLI-2859,Friuli-Venezia Giulia,Small Business
+CLI-2860,Abruzzo,Home Office
+CLI-2861,Calabria,Consumer
+CLI-2862,Piemonte,Small Business
+CLI-2863,Lombardia,Consumer
+CLI-2864,Emilia-Romagna,Corporate
+CLI-2865,Valle d'Aosta,Consumer
+CLI-2866,Umbria,Home Office
+CLI-2867,Lazio,Consumer
+CLI-2868,Emilia-Romagna,Small Business
+CLI-2869,Campania,Corporate
+CLI-2870,Puglia,Small Business
+CLI-2871,Abruzzo,Home Office
+CLI-2872,Abruzzo,Consumer
+CLI-2873,Friuli-Venezia Giulia,Home Office
+CLI-2874,Molise,Consumer
+CLI-2875,Lazio,Corporate
+CLI-2876,Valle d'Aosta,Corporate
+CLI-2877,Emilia-Romagna,Home Office
+CLI-2878,Umbria,Corporate
+CLI-2879,Abruzzo,Consumer
+CLI-2880,Abruzzo,Consumer
+CLI-2881,Umbria,Small Business
+CLI-2882,Campania,Consumer
+CLI-2883,Molise,Small Business
+CLI-2884,Emilia-Romagna,Corporate
+CLI-2885,Calabria,Small Business
+CLI-2886,Abruzzo,Home Office
+CLI-2887,Friuli-Venezia Giulia,Consumer
+CLI-2888,Marche,Home Office
+CLI-2889,Sicilia,Small Business
+CLI-2890,Puglia,Corporate
+CLI-2891,Veneto,Small Business
+CLI-2892,Lombardia,Home Office
+CLI-2893,Piemonte,Small Business
+CLI-2894,Sardegna,Home Office
+CLI-2895,Calabria,Consumer
+CLI-2896,Friuli-Venezia Giulia,Home Office
+CLI-2897,Basilicata,Home Office
+CLI-2898,Veneto,Home Office
+CLI-2899,Sicilia,Home Office
+CLI-2900,Sicilia,Small Business
+CLI-2901,Umbria,Consumer
+CLI-2902,Toscana,Corporate
+CLI-2903,Valle d'Aosta,Small Business
+CLI-2904,Liguria,Small Business
+CLI-2905,Sardegna,Small Business
+CLI-2906,Toscana,Home Office
+CLI-2907,Veneto,Corporate
+CLI-2908,Emilia-Romagna,Small Business
+CLI-2909,Campania,Small Business
+CLI-2910,Umbria,Corporate
+CLI-2911,Piemonte,Consumer
+CLI-2912,Umbria,Corporate
+CLI-2913,Campania,Corporate
+CLI-2914,Marche,Home Office
+CLI-2915,Abruzzo,Small Business
+CLI-2916,Campania,Home Office
+CLI-2917,Basilicata,Consumer
+CLI-2918,Basilicata,Small Business
+CLI-2919,Liguria,Consumer
+CLI-2920,Liguria,Consumer
+CLI-2921,Piemonte,Small Business
+CLI-2922,Piemonte,Home Office
+CLI-2923,Abruzzo,Small Business
+CLI-2924,Calabria,Corporate
+CLI-2925,Puglia,Small Business
+CLI-2926,Veneto,Corporate
+CLI-2927,Toscana,Corporate
+CLI-2928,Emilia-Romagna,Corporate
+CLI-2929,Puglia,Small Business
+CLI-2930,Sardegna,Home Office
+CLI-2931,Lombardia,Small Business
+CLI-2932,Abruzzo,Consumer
+CLI-2933,Basilicata,Home Office
+CLI-2934,Molise,Home Office
+CLI-2935,Abruzzo,Small Business
+CLI-2936,Umbria,Small Business
+CLI-2937,Basilicata,Corporate
+CLI-2938,Emilia-Romagna,Consumer
+CLI-2939,Valle d'Aosta,Consumer
+CLI-2940,Campania,Corporate
+CLI-2941,Campania,Home Office
+CLI-2942,Liguria,Home Office
+CLI-2943,Friuli-Venezia Giulia,Small Business
+CLI-2944,Sardegna,Consumer
+CLI-2945,Calabria,Home Office
+CLI-2946,Trentino-Alto Adige,Small Business
+CLI-2947,Trentino-Alto Adige,Corporate
+CLI-2948,Molise,Small Business
+CLI-2949,Campania,Corporate
+CLI-2950,Emilia-Romagna,Consumer
+CLI-2951,Marche,Consumer
+CLI-2952,Campania,Home Office
+CLI-2953,Umbria,Small Business
+CLI-2954,Umbria,Consumer
+CLI-2955,Calabria,Home Office
+CLI-2956,Abruzzo,Small Business
+CLI-2957,Emilia-Romagna,Small Business
+CLI-2958,Basilicata,Home Office
+CLI-2959,Molise,Small Business
+CLI-2960,Piemonte,Consumer
+CLI-2961,Emilia-Romagna,Home Office
+CLI-2962,Trentino-Alto Adige,Consumer
+CLI-2963,Calabria,Home Office
+CLI-2964,Lazio,Corporate
+CLI-2965,Veneto,Consumer
+CLI-2966,Calabria,Corporate
+CLI-2967,Emilia-Romagna,Home Office
+CLI-2968,Liguria,Small Business
+CLI-2969,Piemonte,Corporate
+CLI-2970,Piemonte,Home Office
+CLI-2971,Marche,Corporate
+CLI-2972,Puglia,Consumer
+CLI-2973,Abruzzo,Home Office
+CLI-2974,Calabria,Home Office
+CLI-2975,Liguria,Small Business
+CLI-2976,Campania,Home Office
+CLI-2977,Sicilia,Consumer
+CLI-2978,Toscana,Home Office
+CLI-2979,Basilicata,Home Office
+CLI-2980,Sicilia,Consumer
+CLI-2981,Emilia-Romagna,Corporate
+CLI-2982,Liguria,Corporate
+CLI-2983,Valle d'Aosta,Consumer
+CLI-2984,Basilicata,Corporate
+CLI-2985,Campania,Home Office
+CLI-2986,Calabria,Home Office
+CLI-2987,Piemonte,Home Office
+CLI-2988,Molise,Home Office
+CLI-2989,Molise,Home Office
+CLI-2990,Emilia-Romagna,Consumer
+CLI-2991,Piemonte,Home Office
+CLI-2992,Valle d'Aosta,Corporate
+CLI-2993,Valle d'Aosta,Consumer
+CLI-2994,Marche,Corporate
+CLI-2995,Molise,Home Office
+CLI-2996,Lazio,Home Office
+CLI-2997,Lombardia,Small Business
+CLI-2998,Campania,Small Business
+CLI-2999,Lazio,Home Office
+CLI-3000,Molise,Corporate
+CLI-3001,Sicilia,Consumer
+CLI-3002,Toscana,Corporate
+CLI-3003,Molise,Corporate
+CLI-3004,Trentino-Alto Adige,Corporate
+CLI-3005,Valle d'Aosta,Corporate
+CLI-3006,Lombardia,Consumer
+CLI-3007,Sardegna,Small Business
+CLI-3008,Basilicata,Small Business
+CLI-3009,Liguria,Consumer
+CLI-3010,Liguria,Consumer
+CLI-3011,Sardegna,Corporate
+CLI-3012,Puglia,Consumer
+CLI-3013,Friuli-Venezia Giulia,Small Business
+CLI-3014,Liguria,Home Office
+CLI-3015,Umbria,Home Office
+CLI-3016,Campania,Home Office
+CLI-3017,Lazio,Corporate
+CLI-3018,Piemonte,Small Business
+CLI-3019,Umbria,Home Office
+CLI-3020,Trentino-Alto Adige,Corporate
+CLI-3021,Sardegna,Home Office
+CLI-3022,Umbria,Consumer
+CLI-3023,Toscana,Consumer
+CLI-3024,Marche,Corporate
+CLI-3025,Valle d'Aosta,Corporate
+CLI-3026,Emilia-Romagna,Corporate
+CLI-3027,Marche,Corporate
+CLI-3028,Marche,Home Office
+CLI-3029,Abruzzo,Corporate
+CLI-3030,Friuli-Venezia Giulia,Corporate
+CLI-3031,Emilia-Romagna,Corporate
+CLI-3032,Abruzzo,Consumer
+CLI-3033,Calabria,Small Business
+CLI-3034,Basilicata,Consumer
+CLI-3035,Veneto,Consumer
+CLI-3036,Marche,Consumer
+CLI-3037,Puglia,Small Business
+CLI-3038,Umbria,Small Business
+CLI-3039,Veneto,Consumer
+CLI-3040,Sicilia,Corporate
+CLI-3041,Umbria,Consumer
+CLI-3042,Puglia,Consumer
+CLI-3043,Emilia-Romagna,Consumer
+CLI-3044,Veneto,Small Business
+CLI-3045,Lazio,Consumer
+CLI-3046,Liguria,Home Office
+CLI-3047,Friuli-Venezia Giulia,Consumer
+CLI-3048,Valle d'Aosta,Consumer
+CLI-3049,Trentino-Alto Adige,Home Office
+CLI-3050,Puglia,Consumer
+CLI-3051,Piemonte,Consumer
+CLI-3052,Marche,Consumer
+CLI-3053,Molise,Corporate
+CLI-3054,Marche,Corporate
+CLI-3055,Toscana,Corporate
+CLI-3056,Piemonte,Home Office
+CLI-3057,Sardegna,Consumer
+CLI-3058,Calabria,Consumer
+CLI-3059,Umbria,Corporate
+CLI-3060,Sardegna,Home Office
+CLI-3061,Liguria,Home Office
+CLI-3062,Sardegna,Home Office
+CLI-3063,Lombardia,Corporate
+CLI-3064,Campania,Corporate
+CLI-3065,Friuli-Venezia Giulia,Consumer
+CLI-3066,Calabria,Consumer
+CLI-3067,Umbria,Consumer
+CLI-3068,Puglia,Corporate
+CLI-3069,Toscana,Corporate
+CLI-3070,Molise,Home Office
+CLI-3071,Abruzzo,Corporate
+CLI-3072,Lazio,Consumer
+CLI-3073,Lazio,Consumer
+CLI-3074,Liguria,Corporate
+CLI-3075,Sardegna,Small Business
+CLI-3076,Valle d'Aosta,Home Office
+CLI-3077,Sardegna,Corporate
+CLI-3078,Liguria,Small Business
+CLI-3079,Basilicata,Consumer
+CLI-3080,Lombardia,Corporate
+CLI-3081,Veneto,Home Office
+CLI-3082,Trentino-Alto Adige,Small Business
+CLI-3083,Emilia-Romagna,Small Business
+CLI-3084,Sicilia,Corporate
+CLI-3085,Abruzzo,Corporate
+CLI-3086,Friuli-Venezia Giulia,Small Business
+CLI-3087,Abruzzo,Consumer
+CLI-3088,Lazio,Home Office
+CLI-3089,Friuli-Venezia Giulia,Consumer
+CLI-3090,Lazio,Small Business
+CLI-3091,Molise,Consumer
+CLI-3092,Basilicata,Corporate
+CLI-3093,Toscana,Small Business
+CLI-3094,Abruzzo,Home Office
+CLI-3095,Basilicata,Home Office
+CLI-3096,Liguria,Consumer
+CLI-3097,Campania,Consumer
+CLI-3098,Friuli-Venezia Giulia,Home Office
+CLI-3099,Calabria,Small Business
+CLI-3100,Umbria,Consumer
+CLI-3101,Basilicata,Small Business
+CLI-3102,Sicilia,Home Office
+CLI-3103,Valle d'Aosta,Small Business
+CLI-3104,Valle d'Aosta,Home Office
+CLI-3105,Veneto,Small Business
+CLI-3106,Emilia-Romagna,Corporate
+CLI-3107,Veneto,Small Business
+CLI-3108,Friuli-Venezia Giulia,Home Office
+CLI-3109,Abruzzo,Small Business
+CLI-3110,Marche,Corporate
+CLI-3111,Basilicata,Consumer
+CLI-3112,Abruzzo,Small Business
+CLI-3113,Emilia-Romagna,Home Office
+CLI-3114,Toscana,Corporate
+CLI-3115,Valle d'Aosta,Consumer
+CLI-3116,Calabria,Small Business
+CLI-3117,Friuli-Venezia Giulia,Consumer
+CLI-3118,Calabria,Small Business
+CLI-3119,Lazio,Small Business
+CLI-3120,Lazio,Consumer
+CLI-3121,Lazio,Consumer
+CLI-3122,Emilia-Romagna,Corporate
+CLI-3123,Marche,Small Business
+CLI-3124,Sardegna,Small Business
+CLI-3125,Calabria,Consumer
+CLI-3126,Umbria,Corporate
+CLI-3127,Emilia-Romagna,Consumer
+CLI-3128,Valle d'Aosta,Home Office
+CLI-3129,Calabria,Corporate
+CLI-3130,Emilia-Romagna,Home Office
+CLI-3131,Marche,Corporate
+CLI-3132,Valle d'Aosta,Small Business
+CLI-3133,Marche,Consumer
+CLI-3134,Piemonte,Corporate
+CLI-3135,Friuli-Venezia Giulia,Small Business
+CLI-3136,Valle d'Aosta,Small Business
+CLI-3137,Liguria,Home Office
+CLI-3138,Molise,Home Office
+CLI-3139,Marche,Small Business
+CLI-3140,Calabria,Home Office
+CLI-3141,Calabria,Small Business
+CLI-3142,Basilicata,Small Business
+CLI-3143,Sardegna,Small Business
+CLI-3144,Molise,Home Office
+CLI-3145,Liguria,Corporate
+CLI-3146,Sardegna,Small Business
+CLI-3147,Lombardia,Consumer
+CLI-3148,Abruzzo,Consumer
+CLI-3149,Marche,Home Office
+CLI-3150,Veneto,Small Business
+CLI-3151,Trentino-Alto Adige,Small Business
+CLI-3152,Molise,Corporate
+CLI-3153,Liguria,Corporate
+CLI-3154,Lombardia,Consumer
+CLI-3155,Valle d'Aosta,Consumer
+CLI-3156,Sardegna,Consumer
+CLI-3157,Sicilia,Consumer
+CLI-3158,Molise,Small Business
+CLI-3159,Molise,Consumer
+CLI-3160,Puglia,Corporate
+CLI-3161,Lazio,Small Business
+CLI-3162,Molise,Home Office
+CLI-3163,Sardegna,Corporate
+CLI-3164,Piemonte,Home Office
+CLI-3165,Calabria,Consumer
+CLI-3166,Valle d'Aosta,Consumer
+CLI-3167,Friuli-Venezia Giulia,Small Business
+CLI-3168,Emilia-Romagna,Small Business
+CLI-3169,Puglia,Corporate
+CLI-3170,Lazio,Home Office
+CLI-3171,Molise,Small Business
+CLI-3172,Veneto,Small Business
+CLI-3173,Toscana,Home Office
+CLI-3174,Lombardia,Home Office
+CLI-3175,Umbria,Consumer
+CLI-3176,Marche,Consumer
+CLI-3177,Trentino-Alto Adige,Small Business
+CLI-3178,Emilia-Romagna,Consumer
+CLI-3179,Trentino-Alto Adige,Small Business
+CLI-3180,Toscana,Small Business
+CLI-3181,Trentino-Alto Adige,Home Office
+CLI-3182,Calabria,Small Business
+CLI-3183,Valle d'Aosta,Small Business
+CLI-3184,Sardegna,Small Business
+CLI-3185,Lazio,Consumer
+CLI-3186,Emilia-Romagna,Consumer
+CLI-3187,Calabria,Corporate
+CLI-3188,Toscana,Home Office
+CLI-3189,Basilicata,Corporate
+CLI-3190,Marche,Small Business
+CLI-3191,Sardegna,Small Business
+CLI-3192,Calabria,Corporate
+CLI-3193,Friuli-Venezia Giulia,Home Office
+CLI-3194,Marche,Small Business
+CLI-3195,Piemonte,Small Business
+CLI-3196,Umbria,Consumer
+CLI-3197,Basilicata,Small Business
+CLI-3198,Marche,Small Business
+CLI-3199,Basilicata,Small Business
+CLI-3200,Abruzzo,Corporate
+CLI-3201,Sicilia,Consumer
+CLI-3202,Valle d'Aosta,Small Business
+CLI-3203,Sardegna,Home Office
+CLI-3204,Toscana,Small Business
+CLI-3205,Puglia,Small Business
+CLI-3206,Sicilia,Home Office
+CLI-3207,Basilicata,Home Office
+CLI-3208,Liguria,Home Office
+CLI-3209,Puglia,Consumer
+CLI-3210,Liguria,Consumer
+CLI-3211,Liguria,Consumer
+CLI-3212,Toscana,Corporate
+CLI-3213,Sardegna,Home Office
+CLI-3214,Marche,Home Office
+CLI-3215,Sardegna,Consumer
+CLI-3216,Abruzzo,Home Office
+CLI-3217,Basilicata,Small Business
+CLI-3218,Sicilia,Consumer
+CLI-3219,Liguria,Small Business
+CLI-3220,Veneto,Home Office
+CLI-3221,Molise,Home Office
+CLI-3222,Basilicata,Small Business
+CLI-3223,Friuli-Venezia Giulia,Home Office
+CLI-3224,Friuli-Venezia Giulia,Consumer
+CLI-3225,Abruzzo,Corporate
+CLI-3226,Emilia-Romagna,Corporate
+CLI-3227,Liguria,Corporate
+CLI-3228,Lazio,Home Office
+CLI-3229,Liguria,Consumer
+CLI-3230,Campania,Consumer
+CLI-3231,Abruzzo,Home Office
+CLI-3232,Umbria,Consumer
+CLI-3233,Sicilia,Home Office
+CLI-3234,Sardegna,Corporate
+CLI-3235,Toscana,Consumer
+CLI-3236,Toscana,Home Office
+CLI-3237,Basilicata,Consumer
+CLI-3238,Sicilia,Small Business
+CLI-3239,Basilicata,Small Business
+CLI-3240,Sicilia,Small Business
+CLI-3241,Emilia-Romagna,Home Office
+CLI-3242,Veneto,Consumer
+CLI-3243,Valle d'Aosta,Small Business
+CLI-3244,Molise,Consumer
+CLI-3245,Puglia,Home Office
+CLI-3246,Puglia,Small Business
+CLI-3247,Lazio,Small Business
+CLI-3248,Calabria,Home Office
+CLI-3249,Puglia,Consumer
+CLI-3250,Puglia,Small Business
+CLI-3251,Lazio,Consumer
+CLI-3252,Veneto,Corporate
+CLI-3253,Trentino-Alto Adige,Home Office
+CLI-3254,Marche,Small Business
+CLI-3255,Sardegna,Home Office
+CLI-3256,Veneto,Corporate
+CLI-3257,Emilia-Romagna,Home Office
+CLI-3258,Lombardia,Home Office
+CLI-3259,Basilicata,Small Business
+CLI-3260,Piemonte,Corporate
+CLI-3261,Trentino-Alto Adige,Small Business
+CLI-3262,Sardegna,Consumer
+CLI-3263,Sardegna,Corporate
+CLI-3264,Toscana,Home Office
+CLI-3265,Liguria,Home Office
+CLI-3266,Marche,Consumer
+CLI-3267,Liguria,Home Office
+CLI-3268,Lazio,Small Business
+CLI-3269,Campania,Corporate
+CLI-3270,Molise,Consumer
+CLI-3271,Puglia,Consumer
+CLI-3272,Basilicata,Home Office
+CLI-3273,Lazio,Home Office
+CLI-3274,Piemonte,Consumer
+CLI-3275,Trentino-Alto Adige,Small Business
+CLI-3276,Piemonte,Small Business
+CLI-3277,Lazio,Corporate
+CLI-3278,Friuli-Venezia Giulia,Home Office
+CLI-3279,Sardegna,Consumer
+CLI-3280,Piemonte,Home Office
+CLI-3281,Liguria,Home Office
+CLI-3282,Lazio,Small Business
+CLI-3283,Lombardia,Home Office
+CLI-3284,Liguria,Corporate
+CLI-3285,Molise,Small Business
+CLI-3286,Valle d'Aosta,Small Business
+CLI-3287,Veneto,Home Office
+CLI-3288,Marche,Small Business
+CLI-3289,Liguria,Corporate
+CLI-3290,Umbria,Consumer
+CLI-3291,Basilicata,Corporate
+CLI-3292,Calabria,Small Business
+CLI-3293,Sardegna,Corporate
+CLI-3294,Emilia-Romagna,Small Business
+CLI-3295,Calabria,Home Office
+CLI-3296,Umbria,Small Business
+CLI-3297,Sicilia,Consumer
+CLI-3298,Toscana,Corporate
+CLI-3299,Veneto,Home Office
+CLI-3300,Marche,Small Business
+CLI-3301,Piemonte,Corporate
+CLI-3302,Umbria,Corporate
+CLI-3303,Sicilia,Corporate
+CLI-3304,Piemonte,Home Office
+CLI-3305,Lombardia,Small Business
+CLI-3306,Marche,Small Business
+CLI-3307,Liguria,Home Office
+CLI-3308,Molise,Consumer
+CLI-3309,Toscana,Corporate
+CLI-3310,Piemonte,Small Business
+CLI-3311,Valle d'Aosta,Home Office
+CLI-3312,Friuli-Venezia Giulia,Home Office
+CLI-3313,Trentino-Alto Adige,Corporate
+CLI-3314,Calabria,Home Office
+CLI-3315,Marche,Corporate
+CLI-3316,Campania,Small Business
+CLI-3317,Friuli-Venezia Giulia,Corporate
+CLI-3318,Veneto,Consumer
+CLI-3319,Piemonte,Corporate
+CLI-3320,Emilia-Romagna,Corporate
+CLI-3321,Sardegna,Consumer
+CLI-3322,Marche,Corporate
+CLI-3323,Puglia,Home Office
+CLI-3324,Lombardia,Small Business
+CLI-3325,Sicilia,Small Business
+CLI-3326,Friuli-Venezia Giulia,Small Business
+CLI-3327,Puglia,Small Business
+CLI-3328,Umbria,Consumer
+CLI-3329,Sicilia,Corporate
+CLI-3330,Marche,Corporate
+CLI-3331,Liguria,Home Office
+CLI-3332,Molise,Corporate
+CLI-3333,Molise,Consumer
+CLI-3334,Lombardia,Home Office
+CLI-3335,Sicilia,Home Office
+CLI-3336,Abruzzo,Corporate
+CLI-3337,Puglia,Consumer
+CLI-3338,Lazio,Small Business
+CLI-3339,Veneto,Consumer
+CLI-3340,Umbria,Consumer
+CLI-3341,Liguria,Consumer
+CLI-3342,Piemonte,Home Office
+CLI-3343,Friuli-Venezia Giulia,Home Office
+CLI-3344,Calabria,Consumer
+CLI-3345,Liguria,Small Business
+CLI-3346,Veneto,Home Office
+CLI-3347,Liguria,Consumer
+CLI-3348,Abruzzo,Small Business
+CLI-3349,Valle d'Aosta,Corporate
+CLI-3350,Puglia,Corporate
+CLI-3351,Puglia,Consumer
+CLI-3352,Emilia-Romagna,Consumer
+CLI-3353,Sardegna,Home Office
+CLI-3354,Emilia-Romagna,Small Business
+CLI-3355,Umbria,Consumer
+CLI-3356,Valle d'Aosta,Corporate
+CLI-3357,Abruzzo,Consumer
+CLI-3358,Trentino-Alto Adige,Home Office
+CLI-3359,Basilicata,Home Office
+CLI-3360,Sardegna,Small Business
+CLI-3361,Basilicata,Corporate
+CLI-3362,Toscana,Small Business
+CLI-3363,Puglia,Corporate
+CLI-3364,Valle d'Aosta,Corporate
+CLI-3365,Campania,Consumer
+CLI-3366,Calabria,Corporate
+CLI-3367,Umbria,Corporate
+CLI-3368,Calabria,Home Office
+CLI-3369,Abruzzo,Small Business
+CLI-3370,Campania,Small Business
+CLI-3371,Molise,Home Office
+CLI-3372,Veneto,Consumer
+CLI-3373,Lazio,Small Business
+CLI-3374,Basilicata,Home Office
+CLI-3375,Calabria,Consumer
+CLI-3376,Toscana,Home Office
+CLI-3377,Molise,Small Business
+CLI-3378,Basilicata,Small Business
+CLI-3379,Emilia-Romagna,Corporate
+CLI-3380,Piemonte,Home Office
+CLI-3381,Marche,Corporate
+CLI-3382,Calabria,Home Office
+CLI-3383,Umbria,Small Business
+CLI-3384,Veneto,Home Office
+CLI-3385,Toscana,Home Office
+CLI-3386,Molise,Consumer
+CLI-3387,Sardegna,Consumer
+CLI-3388,Campania,Consumer
+CLI-3389,Calabria,Corporate
+CLI-3390,Umbria,Home Office
+CLI-3391,Lazio,Small Business
+CLI-3392,Umbria,Home Office
+CLI-3393,Emilia-Romagna,Home Office
+CLI-3394,Calabria,Consumer
+CLI-3395,Trentino-Alto Adige,Corporate
+CLI-3396,Umbria,Small Business
+CLI-3397,Molise,Small Business
+CLI-3398,Lazio,Consumer
+CLI-3399,Basilicata,Small Business
+CLI-3400,Umbria,Home Office
+CLI-3401,Liguria,Home Office
+CLI-3402,Lombardia,Consumer
+CLI-3403,Friuli-Venezia Giulia,Corporate
+CLI-3404,Sicilia,Home Office
+CLI-3405,Lombardia,Corporate
+CLI-3406,Toscana,Corporate
+CLI-3407,Molise,Small Business
+CLI-3408,Campania,Home Office
+CLI-3409,Lazio,Small Business
+CLI-3410,Trentino-Alto Adige,Consumer
+CLI-3411,Abruzzo,Home Office
+CLI-3412,Campania,Consumer
+CLI-3413,Basilicata,Small Business
+CLI-3414,Lazio,Small Business
+CLI-3415,Campania,Small Business
+CLI-3416,Sardegna,Home Office
+CLI-3417,Lazio,Small Business
+CLI-3418,Liguria,Consumer
+CLI-3419,Trentino-Alto Adige,Corporate
+CLI-3420,Piemonte,Home Office
+CLI-3421,Emilia-Romagna,Consumer
+CLI-3422,Trentino-Alto Adige,Home Office
+CLI-3423,Abruzzo,Small Business
+CLI-3424,Friuli-Venezia Giulia,Home Office
+CLI-3425,Umbria,Small Business
+CLI-3426,Friuli-Venezia Giulia,Consumer
+CLI-3427,Friuli-Venezia Giulia,Consumer
+CLI-3428,Campania,Corporate
+CLI-3429,Basilicata,Small Business
+CLI-3430,Emilia-Romagna,Corporate
+CLI-3431,Abruzzo,Consumer
+CLI-3432,Veneto,Small Business
+CLI-3433,Piemonte,Corporate
+CLI-3434,Basilicata,Home Office
+CLI-3435,Friuli-Venezia Giulia,Home Office
+CLI-3436,Calabria,Consumer
+CLI-3437,Emilia-Romagna,Consumer
+CLI-3438,Puglia,Corporate
+CLI-3439,Lombardia,Corporate
+CLI-3440,Lombardia,Corporate
+CLI-3441,Liguria,Small Business
+CLI-3442,Umbria,Home Office
+CLI-3443,Basilicata,Small Business
+CLI-3444,Trentino-Alto Adige,Small Business
+CLI-3445,Basilicata,Corporate
+CLI-3446,Friuli-Venezia Giulia,Home Office
+CLI-3447,Puglia,Corporate
+CLI-3448,Puglia,Home Office
+CLI-3449,Umbria,Home Office
+CLI-3450,Abruzzo,Corporate
+CLI-3451,Emilia-Romagna,Consumer
+CLI-3452,Sicilia,Small Business
+CLI-3453,Toscana,Home Office
+CLI-3454,Veneto,Corporate
+CLI-3455,Lazio,Small Business
+CLI-3456,Trentino-Alto Adige,Small Business
+CLI-3457,Valle d'Aosta,Corporate
+CLI-3458,Lombardia,Consumer
+CLI-3459,Puglia,Consumer
+CLI-3460,Toscana,Corporate
+CLI-3461,Campania,Consumer
+CLI-3462,Veneto,Small Business
+CLI-3463,Valle d'Aosta,Corporate
+CLI-3464,Lazio,Home Office
+CLI-3465,Umbria,Corporate
+CLI-3466,Valle d'Aosta,Consumer
+CLI-3467,Lazio,Small Business
+CLI-3468,Puglia,Small Business
+CLI-3469,Lazio,Home Office
+CLI-3470,Friuli-Venezia Giulia,Corporate
+CLI-3471,Umbria,Consumer
+CLI-3472,Puglia,Home Office
+CLI-3473,Basilicata,Corporate
+CLI-3474,Toscana,Consumer
+CLI-3475,Lazio,Consumer
+CLI-3476,Emilia-Romagna,Small Business
+CLI-3477,Calabria,Small Business
+CLI-3478,Liguria,Small Business
+CLI-3479,Puglia,Consumer
+CLI-3480,Molise,Corporate
+CLI-3481,Marche,Corporate
+CLI-3482,Molise,Corporate
+CLI-3483,Valle d'Aosta,Home Office
+CLI-3484,Marche,Home Office
+CLI-3485,Puglia,Small Business
+CLI-3486,Liguria,Small Business
+CLI-3487,Emilia-Romagna,Corporate
+CLI-3488,Calabria,Small Business
+CLI-3489,Puglia,Corporate
+CLI-3490,Trentino-Alto Adige,Corporate
+CLI-3491,Liguria,Home Office
+CLI-3492,Sicilia,Corporate
+CLI-3493,Lazio,Small Business
+CLI-3494,Basilicata,Corporate
+CLI-3495,Molise,Small Business
+CLI-3496,Piemonte,Corporate
+CLI-3497,Trentino-Alto Adige,Consumer
+CLI-3498,Basilicata,Home Office
+CLI-3499,Sardegna,Home Office
+CLI-3500,Lazio,Corporate
+CLI-3501,Abruzzo,Small Business
+CLI-3502,Friuli-Venezia Giulia,Corporate
+CLI-3503,Calabria,Home Office
+CLI-3504,Marche,Small Business
+CLI-3505,Trentino-Alto Adige,Consumer
+CLI-3506,Trentino-Alto Adige,Consumer
+CLI-3507,Emilia-Romagna,Small Business
+CLI-3508,Liguria,Corporate
+CLI-3509,Friuli-Venezia Giulia,Home Office
+CLI-3510,Piemonte,Small Business
+CLI-3511,Basilicata,Corporate
+CLI-3512,Sardegna,Small Business
+CLI-3513,Puglia,Small Business
+CLI-3514,Puglia,Home Office
+CLI-3515,Liguria,Consumer
+CLI-3516,Emilia-Romagna,Consumer
+CLI-3517,Umbria,Consumer
+CLI-3518,Lazio,Consumer
+CLI-3519,Basilicata,Home Office
+CLI-3520,Trentino-Alto Adige,Corporate
+CLI-3521,Trentino-Alto Adige,Small Business
+CLI-3522,Basilicata,Home Office
+CLI-3523,Calabria,Consumer
+CLI-3524,Emilia-Romagna,Consumer
+CLI-3525,Friuli-Venezia Giulia,Home Office
+CLI-3526,Puglia,Small Business
+CLI-3527,Sicilia,Home Office
+CLI-3528,Toscana,Small Business
+CLI-3529,Marche,Home Office
+CLI-3530,Campania,Corporate
+CLI-3531,Umbria,Consumer
+CLI-3532,Abruzzo,Corporate
+CLI-3533,Campania,Home Office
+CLI-3534,Basilicata,Corporate
+CLI-3535,Toscana,Small Business
+CLI-3536,Lazio,Home Office
+CLI-3537,Sicilia,Small Business
+CLI-3538,Friuli-Venezia Giulia,Corporate
+CLI-3539,Valle d'Aosta,Consumer
+CLI-3540,Valle d'Aosta,Home Office
+CLI-3541,Lazio,Small Business
+CLI-3542,Campania,Corporate
+CLI-3543,Toscana,Home Office
+CLI-3544,Molise,Consumer
+CLI-3545,Basilicata,Home Office
+CLI-3546,Toscana,Consumer
+CLI-3547,Sardegna,Corporate
+CLI-3548,Toscana,Small Business
+CLI-3549,Marche,Home Office
+CLI-3550,Liguria,Home Office
+CLI-3551,Lombardia,Small Business
+CLI-3552,Toscana,Home Office
+CLI-3553,Toscana,Home Office
+CLI-3554,Veneto,Home Office
+CLI-3555,Sardegna,Home Office
+CLI-3556,Puglia,Small Business
+CLI-3557,Valle d'Aosta,Corporate
+CLI-3558,Toscana,Home Office
+CLI-3559,Friuli-Venezia Giulia,Small Business
+CLI-3560,Puglia,Corporate
+CLI-3561,Basilicata,Small Business
+CLI-3562,Marche,Consumer
+CLI-3563,Liguria,Corporate
+CLI-3564,Friuli-Venezia Giulia,Corporate
+CLI-3565,Umbria,Consumer
+CLI-3566,Basilicata,Corporate
+CLI-3567,Abruzzo,Corporate
+CLI-3568,Liguria,Consumer
+CLI-3569,Sicilia,Small Business
+CLI-3570,Abruzzo,Home Office
+CLI-3571,Calabria,Corporate
+CLI-3572,Sardegna,Small Business
+CLI-3573,Umbria,Small Business
+CLI-3574,Veneto,Consumer
+CLI-3575,Sardegna,Small Business
+CLI-3576,Marche,Consumer
+CLI-3577,Toscana,Small Business
+CLI-3578,Abruzzo,Home Office
+CLI-3579,Marche,Small Business
+CLI-3580,Trentino-Alto Adige,Small Business
+CLI-3581,Lazio,Small Business
+CLI-3582,Molise,Consumer
+CLI-3583,Puglia,Corporate
+CLI-3584,Emilia-Romagna,Consumer
+CLI-3585,Lombardia,Home Office
+CLI-3586,Sicilia,Consumer
+CLI-3587,Basilicata,Corporate
+CLI-3588,Molise,Home Office
+CLI-3589,Molise,Corporate
+CLI-3590,Trentino-Alto Adige,Corporate
+CLI-3591,Liguria,Home Office
+CLI-3592,Emilia-Romagna,Corporate
+CLI-3593,Toscana,Consumer
+CLI-3594,Marche,Corporate
+CLI-3595,Puglia,Small Business
+CLI-3596,Friuli-Venezia Giulia,Consumer
+CLI-3597,Molise,Corporate
+CLI-3598,Puglia,Small Business
+CLI-3599,Sardegna,Consumer
+CLI-3600,Basilicata,Home Office
+CLI-3601,Marche,Consumer
+CLI-3602,Sicilia,Home Office
+CLI-3603,Sardegna,Consumer
+CLI-3604,Sardegna,Small Business
+CLI-3605,Umbria,Home Office
+CLI-3606,Piemonte,Consumer
+CLI-3607,Abruzzo,Home Office
+CLI-3608,Piemonte,Corporate
+CLI-3609,Emilia-Romagna,Consumer
+CLI-3610,Basilicata,Consumer
+CLI-3611,Sardegna,Small Business
+CLI-3612,Piemonte,Small Business
+CLI-3613,Basilicata,Small Business
+CLI-3614,Lazio,Home Office
+CLI-3615,Calabria,Consumer
+CLI-3616,Lazio,Home Office
+CLI-3617,Campania,Consumer
+CLI-3618,Lazio,Small Business
+CLI-3619,Lombardia,Home Office
+CLI-3620,Trentino-Alto Adige,Corporate
+CLI-3621,Emilia-Romagna,Corporate
+CLI-3622,Puglia,Consumer
+CLI-3623,Campania,Home Office
+CLI-3624,Emilia-Romagna,Home Office
+CLI-3625,Lombardia,Consumer
+CLI-3626,Toscana,Consumer
+CLI-3627,Calabria,Small Business
+CLI-3628,Umbria,Consumer
+CLI-3629,Abruzzo,Small Business
+CLI-3630,Lazio,Home Office
+CLI-3631,Valle d'Aosta,Corporate
+CLI-3632,Valle d'Aosta,Corporate
+CLI-3633,Sardegna,Small Business
+CLI-3634,Sardegna,Consumer
+CLI-3635,Lombardia,Consumer
+CLI-3636,Lombardia,Corporate
+CLI-3637,Basilicata,Corporate
+CLI-3638,Basilicata,Small Business
+CLI-3639,Trentino-Alto Adige,Small Business
+CLI-3640,Lombardia,Home Office
+CLI-3641,Lombardia,Corporate
+CLI-3642,Calabria,Consumer
+CLI-3643,Sicilia,Home Office
+CLI-3644,Basilicata,Small Business
+CLI-3645,Liguria,Small Business
+CLI-3646,Lombardia,Home Office
+CLI-3647,Calabria,Corporate
+CLI-3648,Trentino-Alto Adige,Home Office
+CLI-3649,Piemonte,Consumer
+CLI-3650,Veneto,Home Office
+CLI-3651,Veneto,Corporate
+CLI-3652,Calabria,Small Business
+CLI-3653,Emilia-Romagna,Small Business
+CLI-3654,Puglia,Small Business
+CLI-3655,Toscana,Small Business
+CLI-3656,Valle d'Aosta,Home Office
+CLI-3657,Calabria,Small Business
+CLI-3658,Sicilia,Consumer
+CLI-3659,Abruzzo,Small Business
+CLI-3660,Sicilia,Home Office
+CLI-3661,Friuli-Venezia Giulia,Corporate
+CLI-3662,Campania,Small Business
+CLI-3663,Abruzzo,Small Business
+CLI-3664,Friuli-Venezia Giulia,Consumer
+CLI-3665,Umbria,Consumer
+CLI-3666,Molise,Home Office
+CLI-3667,Puglia,Small Business
+CLI-3668,Puglia,Corporate
+CLI-3669,Liguria,Corporate
+CLI-3670,Campania,Small Business
+CLI-3671,Lazio,Consumer
+CLI-3672,Campania,Home Office
+CLI-3673,Friuli-Venezia Giulia,Small Business
+CLI-3674,Friuli-Venezia Giulia,Small Business
+CLI-3675,Friuli-Venezia Giulia,Consumer
+CLI-3676,Basilicata,Small Business
+CLI-3677,Sardegna,Home Office
+CLI-3678,Lazio,Corporate
+CLI-3679,Lombardia,Corporate
+CLI-3680,Piemonte,Home Office
+CLI-3681,Campania,Corporate
+CLI-3682,Sardegna,Small Business
+CLI-3683,Trentino-Alto Adige,Home Office
+CLI-3684,Marche,Consumer
+CLI-3685,Molise,Consumer
+CLI-3686,Veneto,Consumer
+CLI-3687,Calabria,Consumer
+CLI-3688,Lazio,Small Business
+CLI-3689,Puglia,Small Business
+CLI-3690,Toscana,Consumer
+CLI-3691,Molise,Small Business
+CLI-3692,Sardegna,Home Office
+CLI-3693,Sicilia,Home Office
+CLI-3694,Lazio,Home Office
+CLI-3695,Campania,Consumer
+CLI-3696,Sicilia,Consumer
+CLI-3697,Basilicata,Consumer
+CLI-3698,Molise,Small Business
+CLI-3699,Lazio,Corporate
+CLI-3700,Piemonte,Corporate
+CLI-3701,Marche,Small Business
+CLI-3702,Lombardia,Consumer
+CLI-3703,Toscana,Consumer
+CLI-3704,Molise,Small Business
+CLI-3705,Emilia-Romagna,Home Office
+CLI-3706,Friuli-Venezia Giulia,Home Office
+CLI-3707,Campania,Small Business
+CLI-3708,Liguria,Small Business
+CLI-3709,Piemonte,Home Office
+CLI-3710,Molise,Home Office
+CLI-3711,Puglia,Corporate
+CLI-3712,Molise,Corporate
+CLI-3713,Friuli-Venezia Giulia,Corporate
+CLI-3714,Basilicata,Consumer
+CLI-3715,Marche,Home Office
+CLI-3716,Friuli-Venezia Giulia,Consumer
+CLI-3717,Emilia-Romagna,Small Business
+CLI-3718,Campania,Consumer
+CLI-3719,Calabria,Consumer
+CLI-3720,Abruzzo,Small Business
+CLI-3721,Lazio,Consumer
+CLI-3722,Veneto,Consumer
+CLI-3723,Trentino-Alto Adige,Corporate
+CLI-3724,Puglia,Small Business
+CLI-3725,Campania,Small Business
+CLI-3726,Marche,Small Business
+CLI-3727,Valle d'Aosta,Small Business
+CLI-3728,Valle d'Aosta,Home Office
+CLI-3729,Valle d'Aosta,Home Office
+CLI-3730,Friuli-Venezia Giulia,Small Business
+CLI-3731,Marche,Home Office
+CLI-3732,Lombardia,Consumer
+CLI-3733,Sicilia,Corporate
+CLI-3734,Umbria,Corporate
+CLI-3735,Sardegna,Consumer
+CLI-3736,Puglia,Corporate
+CLI-3737,Abruzzo,Consumer
+CLI-3738,Basilicata,Consumer
+CLI-3739,Friuli-Venezia Giulia,Corporate
+CLI-3740,Trentino-Alto Adige,Consumer
+CLI-3741,Piemonte,Corporate
+CLI-3742,Molise,Small Business
+CLI-3743,Friuli-Venezia Giulia,Corporate
+CLI-3744,Campania,Corporate
+CLI-3745,Valle d'Aosta,Small Business
+CLI-3746,Liguria,Corporate
+CLI-3747,Puglia,Consumer
+CLI-3748,Campania,Home Office
+CLI-3749,Campania,Small Business
+CLI-3750,Sicilia,Corporate
+CLI-3751,Emilia-Romagna,Small Business
+CLI-3752,Friuli-Venezia Giulia,Small Business
+CLI-3753,Emilia-Romagna,Consumer
+CLI-3754,Friuli-Venezia Giulia,Consumer
+CLI-3755,Marche,Corporate
+CLI-3756,Abruzzo,Corporate
+CLI-3757,Veneto,Small Business
+CLI-3758,Campania,Small Business
+CLI-3759,Lombardia,Small Business
+CLI-3760,Liguria,Consumer
+CLI-3761,Umbria,Small Business
+CLI-3762,Abruzzo,Corporate
+CLI-3763,Sicilia,Corporate
+CLI-3764,Veneto,Home Office
+CLI-3765,Emilia-Romagna,Small Business
+CLI-3766,Campania,Consumer
+CLI-3767,Piemonte,Home Office
+CLI-3768,Trentino-Alto Adige,Consumer
+CLI-3769,Umbria,Consumer
+CLI-3770,Basilicata,Small Business
+CLI-3771,Basilicata,Small Business
+CLI-3772,Calabria,Small Business
+CLI-3773,Trentino-Alto Adige,Home Office
+CLI-3774,Veneto,Consumer
+CLI-3775,Lombardia,Small Business
+CLI-3776,Campania,Small Business
+CLI-3777,Abruzzo,Small Business
+CLI-3778,Basilicata,Small Business
+CLI-3779,Campania,Corporate
+CLI-3780,Valle d'Aosta,Consumer
+CLI-3781,Valle d'Aosta,Consumer
+CLI-3782,Marche,Small Business
+CLI-3783,Friuli-Venezia Giulia,Home Office
+CLI-3784,Lombardia,Consumer
+CLI-3785,Liguria,Home Office
+CLI-3786,Trentino-Alto Adige,Small Business
+CLI-3787,Friuli-Venezia Giulia,Small Business
+CLI-3788,Campania,Consumer
+CLI-3789,Basilicata,Small Business
+CLI-3790,Puglia,Home Office
+CLI-3791,Molise,Small Business
+CLI-3792,Calabria,Small Business
+CLI-3793,Piemonte,Consumer
+CLI-3794,Friuli-Venezia Giulia,Corporate
+CLI-3795,Piemonte,Home Office
+CLI-3796,Emilia-Romagna,Corporate
+CLI-3797,Sicilia,Small Business
+CLI-3798,Liguria,Home Office
+CLI-3799,Sicilia,Small Business
+CLI-3800,Sardegna,Corporate
+CLI-3801,Emilia-Romagna,Corporate
+CLI-3802,Campania,Home Office
+CLI-3803,Piemonte,Small Business
+CLI-3804,Trentino-Alto Adige,Corporate
+CLI-3805,Sicilia,Home Office
+CLI-3806,Trentino-Alto Adige,Small Business
+CLI-3807,Liguria,Small Business
+CLI-3808,Sardegna,Home Office
+CLI-3809,Campania,Small Business
+CLI-3810,Abruzzo,Corporate
+CLI-3811,Sicilia,Corporate
+CLI-3812,Puglia,Home Office
+CLI-3813,Sardegna,Consumer
+CLI-3814,Valle d'Aosta,Small Business
+CLI-3815,Valle d'Aosta,Corporate
+CLI-3816,Toscana,Corporate
+CLI-3817,Umbria,Corporate
+CLI-3818,Veneto,Corporate
+CLI-3819,Emilia-Romagna,Small Business
+CLI-3820,Liguria,Consumer
+CLI-3821,Lombardia,Small Business
+CLI-3822,Friuli-Venezia Giulia,Small Business
+CLI-3823,Marche,Home Office
+CLI-3824,Valle d'Aosta,Corporate
+CLI-3825,Friuli-Venezia Giulia,Corporate
+CLI-3826,Marche,Consumer
+CLI-3827,Umbria,Consumer
+CLI-3828,Marche,Home Office
+CLI-3829,Trentino-Alto Adige,Home Office
+CLI-3830,Valle d'Aosta,Home Office
+CLI-3831,Emilia-Romagna,Corporate
+CLI-3832,Liguria,Corporate
+CLI-3833,Marche,Consumer
+CLI-3834,Valle d'Aosta,Consumer
+CLI-3835,Toscana,Home Office
+CLI-3836,Sardegna,Small Business
+CLI-3837,Marche,Consumer
+CLI-3838,Piemonte,Corporate
+CLI-3839,Friuli-Venezia Giulia,Consumer
+CLI-3840,Marche,Corporate
+CLI-3841,Liguria,Small Business
+CLI-3842,Sardegna,Home Office
+CLI-3843,Molise,Home Office
+CLI-3844,Puglia,Home Office
+CLI-3845,Marche,Consumer
+CLI-3846,Friuli-Venezia Giulia,Home Office
+CLI-3847,Sicilia,Corporate
+CLI-3848,Friuli-Venezia Giulia,Consumer
+CLI-3849,Abruzzo,Consumer
+CLI-3850,Veneto,Small Business
+CLI-3851,Molise,Small Business
+CLI-3852,Toscana,Consumer
+CLI-3853,Molise,Consumer
+CLI-3854,Basilicata,Consumer
+CLI-3855,Piemonte,Consumer
+CLI-3856,Basilicata,Consumer
+CLI-3857,Lombardia,Corporate
+CLI-3858,Umbria,Consumer
+CLI-3859,Toscana,Corporate
+CLI-3860,Umbria,Home Office
+CLI-3861,Liguria,Corporate
+CLI-3862,Campania,Home Office
+CLI-3863,Trentino-Alto Adige,Small Business
+CLI-3864,Sardegna,Small Business
+CLI-3865,Emilia-Romagna,Consumer
+CLI-3866,Liguria,Corporate
+CLI-3867,Puglia,Home Office
+CLI-3868,Sicilia,Home Office
+CLI-3869,Emilia-Romagna,Corporate
+CLI-3870,Trentino-Alto Adige,Consumer
+CLI-3871,Friuli-Venezia Giulia,Corporate
+CLI-3872,Campania,Small Business
+CLI-3873,Umbria,Small Business
+CLI-3874,Valle d'Aosta,Consumer
+CLI-3875,Sardegna,Corporate
+CLI-3876,Molise,Small Business
+CLI-3877,Friuli-Venezia Giulia,Home Office
+CLI-3878,Basilicata,Home Office
+CLI-3879,Calabria,Corporate
+CLI-3880,Trentino-Alto Adige,Consumer
+CLI-3881,Basilicata,Home Office
+CLI-3882,Lazio,Home Office
+CLI-3883,Abruzzo,Small Business
+CLI-3884,Basilicata,Home Office
+CLI-3885,Valle d'Aosta,Corporate
+CLI-3886,Campania,Corporate
+CLI-3887,Veneto,Small Business
+CLI-3888,Puglia,Corporate
+CLI-3889,Abruzzo,Corporate
+CLI-3890,Piemonte,Small Business
+CLI-3891,Valle d'Aosta,Small Business
+CLI-3892,Lazio,Small Business
+CLI-3893,Molise,Small Business
+CLI-3894,Friuli-Venezia Giulia,Home Office
+CLI-3895,Marche,Consumer
+CLI-3896,Trentino-Alto Adige,Small Business
+CLI-3897,Veneto,Corporate
+CLI-3898,Lombardia,Consumer
+CLI-3899,Veneto,Consumer
+CLI-3900,Sicilia,Consumer
+CLI-3901,Puglia,Home Office
+CLI-3902,Calabria,Home Office
+CLI-3903,Calabria,Small Business
+CLI-3904,Basilicata,Corporate
+CLI-3905,Molise,Small Business
+CLI-3906,Molise,Consumer
+CLI-3907,Puglia,Small Business
+CLI-3908,Umbria,Consumer
+CLI-3909,Abruzzo,Corporate
+CLI-3910,Friuli-Venezia Giulia,Consumer
+CLI-3911,Umbria,Home Office
+CLI-3912,Molise,Small Business
+CLI-3913,Calabria,Small Business
+CLI-3914,Emilia-Romagna,Home Office
+CLI-3915,Abruzzo,Home Office
+CLI-3916,Lombardia,Home Office
+CLI-3917,Sardegna,Consumer
+CLI-3918,Veneto,Home Office
+CLI-3919,Liguria,Corporate
+CLI-3920,Trentino-Alto Adige,Small Business
+CLI-3921,Campania,Small Business
+CLI-3922,Veneto,Corporate
+CLI-3923,Emilia-Romagna,Small Business
+CLI-3924,Abruzzo,Home Office
+CLI-3925,Liguria,Small Business
+CLI-3926,Marche,Corporate
+CLI-3927,Umbria,Home Office
+CLI-3928,Toscana,Consumer
+CLI-3929,Calabria,Consumer
+CLI-3930,Sardegna,Home Office
+CLI-3931,Abruzzo,Small Business
+CLI-3932,Sardegna,Corporate
+CLI-3933,Veneto,Home Office
+CLI-3934,Umbria,Corporate
+CLI-3935,Umbria,Consumer
+CLI-3936,Marche,Home Office
+CLI-3937,Campania,Home Office
+CLI-3938,Liguria,Corporate
+CLI-3939,Lazio,Consumer
+CLI-3940,Veneto,Consumer
+CLI-3941,Lombardia,Home Office
+CLI-3942,Marche,Corporate
+CLI-3943,Veneto,Home Office
+CLI-3944,Piemonte,Small Business
+CLI-3945,Puglia,Consumer
+CLI-3946,Calabria,Consumer
+CLI-3947,Piemonte,Home Office
+CLI-3948,Basilicata,Home Office
+CLI-3949,Piemonte,Home Office
+CLI-3950,Marche,Consumer
+CLI-3951,Basilicata,Consumer
+CLI-3952,Trentino-Alto Adige,Consumer
+CLI-3953,Umbria,Small Business
+CLI-3954,Puglia,Home Office
+CLI-3955,Friuli-Venezia Giulia,Consumer
+CLI-3956,Piemonte,Small Business
+CLI-3957,Piemonte,Home Office
+CLI-3958,Trentino-Alto Adige,Corporate
+CLI-3959,Friuli-Venezia Giulia,Corporate
+CLI-3960,Lombardia,Home Office
+CLI-3961,Valle d'Aosta,Home Office
+CLI-3962,Toscana,Home Office
+CLI-3963,Umbria,Corporate
+CLI-3964,Molise,Small Business
+CLI-3965,Trentino-Alto Adige,Corporate
+CLI-3966,Friuli-Venezia Giulia,Consumer
+CLI-3967,Lombardia,Home Office
+CLI-3968,Toscana,Corporate
+CLI-3969,Toscana,Home Office
+CLI-3970,Sicilia,Small Business
+CLI-3971,Campania,Consumer
+CLI-3972,Molise,Corporate
+CLI-3973,Veneto,Small Business
+CLI-3974,Basilicata,Small Business
+CLI-3975,Piemonte,Consumer
+CLI-3976,Abruzzo,Consumer
+CLI-3977,Marche,Consumer
+CLI-3978,Toscana,Small Business
+CLI-3979,Umbria,Corporate
+CLI-3980,Veneto,Small Business
+CLI-3981,Sicilia,Corporate
+CLI-3982,Sardegna,Small Business
+CLI-3983,Calabria,Consumer
+CLI-3984,Marche,Home Office
+CLI-3985,Valle d'Aosta,Small Business
+CLI-3986,Friuli-Venezia Giulia,Small Business
+CLI-3987,Valle d'Aosta,Home Office
+CLI-3988,Friuli-Venezia Giulia,Small Business
+CLI-3989,Molise,Small Business
+CLI-3990,Veneto,Small Business
+CLI-3991,Abruzzo,Small Business
+CLI-3992,Abruzzo,Small Business
+CLI-3993,Umbria,Corporate
+CLI-3994,Valle d'Aosta,Corporate
+CLI-3995,Piemonte,Corporate
+CLI-3996,Liguria,Small Business
+CLI-3997,Valle d'Aosta,Small Business
+CLI-3998,Molise,Corporate
+CLI-3999,Campania,Consumer
+CLI-4000,Emilia-Romagna,Corporate
+CLI-4001,Marche,Small Business
+CLI-4002,Veneto,Small Business
+CLI-4003,Puglia,Consumer
+CLI-4004,Liguria,Corporate
+CLI-4005,Veneto,Home Office
+CLI-4006,Piemonte,Consumer
+CLI-4007,Abruzzo,Small Business
+CLI-4008,Emilia-Romagna,Consumer
+CLI-4009,Calabria,Consumer
+CLI-4010,Friuli-Venezia Giulia,Home Office
+CLI-4011,Trentino-Alto Adige,Home Office
+CLI-4012,Valle d'Aosta,Consumer
+CLI-4013,Emilia-Romagna,Corporate
+CLI-4014,Molise,Consumer
+CLI-4015,Friuli-Venezia Giulia,Home Office
+CLI-4016,Trentino-Alto Adige,Home Office
+CLI-4017,Piemonte,Home Office
+CLI-4018,Sardegna,Home Office
+CLI-4019,Basilicata,Home Office
+CLI-4020,Piemonte,Small Business
+CLI-4021,Basilicata,Consumer
+CLI-4022,Piemonte,Corporate
+CLI-4023,Sardegna,Corporate
+CLI-4024,Liguria,Small Business
+CLI-4025,Emilia-Romagna,Consumer
+CLI-4026,Piemonte,Home Office
+CLI-4027,Marche,Home Office
+CLI-4028,Umbria,Corporate
+CLI-4029,Valle d'Aosta,Corporate
+CLI-4030,Lazio,Small Business
+CLI-4031,Abruzzo,Consumer
+CLI-4032,Lombardia,Consumer
+CLI-4033,Sardegna,Home Office
+CLI-4034,Emilia-Romagna,Consumer
+CLI-4035,Toscana,Consumer
+CLI-4036,Friuli-Venezia Giulia,Small Business
+CLI-4037,Basilicata,Small Business
+CLI-4038,Calabria,Home Office
+CLI-4039,Sardegna,Small Business
+CLI-4040,Trentino-Alto Adige,Home Office
+CLI-4041,Sardegna,Small Business
+CLI-4042,Trentino-Alto Adige,Small Business
+CLI-4043,Umbria,Corporate
+CLI-4044,Sardegna,Corporate
+CLI-4045,Piemonte,Small Business
+CLI-4046,Campania,Small Business
+CLI-4047,Molise,Small Business
+CLI-4048,Lombardia,Corporate
+CLI-4049,Puglia,Home Office
+CLI-4050,Liguria,Consumer
+CLI-4051,Lazio,Small Business
+CLI-4052,Sicilia,Small Business
+CLI-4053,Puglia,Corporate
+CLI-4054,Basilicata,Small Business
+CLI-4055,Liguria,Home Office
+CLI-4056,Piemonte,Consumer
+CLI-4057,Umbria,Small Business
+CLI-4058,Molise,Home Office
+CLI-4059,Sardegna,Consumer
+CLI-4060,Basilicata,Corporate
+CLI-4061,Calabria,Consumer
+CLI-4062,Veneto,Home Office
+CLI-4063,Molise,Consumer
+CLI-4064,Veneto,Consumer
+CLI-4065,Sicilia,Corporate
+CLI-4066,Basilicata,Consumer
+CLI-4067,Abruzzo,Corporate
+CLI-4068,Basilicata,Small Business
+CLI-4069,Lazio,Consumer
+CLI-4070,Umbria,Consumer
+CLI-4071,Basilicata,Corporate
+CLI-4072,Toscana,Consumer
+CLI-4073,Trentino-Alto Adige,Home Office
+CLI-4074,Veneto,Corporate
+CLI-4075,Puglia,Corporate
+CLI-4076,Liguria,Small Business
+CLI-4077,Lazio,Consumer
+CLI-4078,Umbria,Home Office
+CLI-4079,Sicilia,Small Business
+CLI-4080,Abruzzo,Consumer
+CLI-4081,Campania,Small Business
+CLI-4082,Umbria,Consumer
+CLI-4083,Veneto,Home Office
+CLI-4084,Puglia,Small Business
+CLI-4085,Toscana,Corporate
+CLI-4086,Molise,Small Business
+CLI-4087,Abruzzo,Consumer
+CLI-4088,Valle d'Aosta,Home Office
+CLI-4089,Trentino-Alto Adige,Small Business
+CLI-4090,Piemonte,Home Office
+CLI-4091,Valle d'Aosta,Consumer
+CLI-4092,Emilia-Romagna,Consumer
+CLI-4093,Toscana,Consumer
+CLI-4094,Toscana,Corporate
+CLI-4095,Lazio,Home Office
+CLI-4096,Molise,Corporate
+CLI-4097,Abruzzo,Corporate
+CLI-4098,Basilicata,Home Office
+CLI-4099,Sicilia,Consumer
+CLI-4100,Valle d'Aosta,Corporate
+CLI-4101,Basilicata,Home Office
+CLI-4102,Piemonte,Small Business
+CLI-4103,Marche,Corporate
+CLI-4104,Liguria,Consumer
+CLI-4105,Liguria,Home Office
+CLI-4106,Molise,Corporate
+CLI-4107,Sicilia,Consumer
+CLI-4108,Calabria,Consumer
+CLI-4109,Veneto,Home Office
+CLI-4110,Emilia-Romagna,Small Business
+CLI-4111,Trentino-Alto Adige,Consumer
+CLI-4112,Lazio,Home Office
+CLI-4113,Sicilia,Corporate
+CLI-4114,Emilia-Romagna,Small Business
+CLI-4115,Emilia-Romagna,Home Office
+CLI-4116,Puglia,Home Office
+CLI-4117,Emilia-Romagna,Small Business
+CLI-4118,Marche,Consumer
+CLI-4119,Puglia,Consumer
+CLI-4120,Friuli-Venezia Giulia,Corporate
+CLI-4121,Sardegna,Corporate
+CLI-4122,Emilia-Romagna,Corporate
+CLI-4123,Molise,Small Business
+CLI-4124,Sicilia,Small Business
+CLI-4125,Trentino-Alto Adige,Consumer
+CLI-4126,Friuli-Venezia Giulia,Home Office
+CLI-4127,Umbria,Consumer
+CLI-4128,Campania,Home Office
+CLI-4129,Campania,Small Business
+CLI-4130,Friuli-Venezia Giulia,Small Business
+CLI-4131,Calabria,Consumer
+CLI-4132,Sicilia,Small Business
+CLI-4133,Abruzzo,Consumer
+CLI-4134,Umbria,Small Business
+CLI-4135,Sardegna,Corporate
+CLI-4136,Marche,Consumer
+CLI-4137,Molise,Home Office
+CLI-4138,Lombardia,Consumer
+CLI-4139,Campania,Corporate
+CLI-4140,Umbria,Corporate
+CLI-4141,Abruzzo,Home Office
+CLI-4142,Campania,Small Business
+CLI-4143,Basilicata,Small Business
+CLI-4144,Friuli-Venezia Giulia,Consumer
+CLI-4145,Toscana,Corporate
+CLI-4146,Trentino-Alto Adige,Corporate
+CLI-4147,Toscana,Home Office
+CLI-4148,Sardegna,Corporate
+CLI-4149,Sicilia,Corporate
+CLI-4150,Marche,Small Business
+CLI-4151,Liguria,Small Business
+CLI-4152,Marche,Consumer
+CLI-4153,Basilicata,Consumer
+CLI-4154,Molise,Small Business
+CLI-4155,Emilia-Romagna,Home Office
+CLI-4156,Molise,Corporate
+CLI-4157,Sardegna,Consumer
+CLI-4158,Marche,Consumer
+CLI-4159,Lazio,Small Business
+CLI-4160,Lazio,Home Office
+CLI-4161,Veneto,Home Office
+CLI-4162,Umbria,Small Business
+CLI-4163,Lombardia,Home Office
+CLI-4164,Veneto,Corporate
+CLI-4165,Piemonte,Home Office
+CLI-4166,Umbria,Consumer
+CLI-4167,Umbria,Corporate
+CLI-4168,Lombardia,Consumer
+CLI-4169,Trentino-Alto Adige,Home Office
+CLI-4170,Toscana,Consumer
+CLI-4171,Emilia-Romagna,Small Business
+CLI-4172,Liguria,Consumer
+CLI-4173,Piemonte,Corporate
+CLI-4174,Sicilia,Home Office
+CLI-4175,Campania,Small Business
+CLI-4176,Abruzzo,Corporate
+CLI-4177,Sicilia,Home Office
+CLI-4178,Campania,Home Office
+CLI-4179,Abruzzo,Home Office
+CLI-4180,Piemonte,Small Business
+CLI-4181,Lazio,Home Office
+CLI-4182,Friuli-Venezia Giulia,Corporate
+CLI-4183,Liguria,Home Office
+CLI-4184,Puglia,Home Office
+CLI-4185,Trentino-Alto Adige,Corporate
+CLI-4186,Campania,Small Business
+CLI-4187,Veneto,Home Office
+CLI-4188,Lombardia,Consumer
+CLI-4189,Toscana,Corporate
+CLI-4190,Sardegna,Consumer
+CLI-4191,Campania,Small Business
+CLI-4192,Emilia-Romagna,Consumer
+CLI-4193,Molise,Consumer
+CLI-4194,Puglia,Corporate
+CLI-4195,Calabria,Small Business
+CLI-4196,Umbria,Small Business
+CLI-4197,Lombardia,Small Business
+CLI-4198,Lombardia,Consumer
+CLI-4199,Marche,Consumer
+CLI-4200,Veneto,Consumer
+CLI-4201,Trentino-Alto Adige,Small Business
+CLI-4202,Emilia-Romagna,Consumer
+CLI-4203,Sardegna,Home Office
+CLI-4204,Campania,Small Business
+CLI-4205,Puglia,Home Office
+CLI-4206,Friuli-Venezia Giulia,Small Business
+CLI-4207,Campania,Corporate
+CLI-4208,Veneto,Consumer
+CLI-4209,Veneto,Consumer
+CLI-4210,Marche,Small Business
+CLI-4211,Abruzzo,Home Office
+CLI-4212,Liguria,Corporate
+CLI-4213,Emilia-Romagna,Small Business
+CLI-4214,Friuli-Venezia Giulia,Consumer
+CLI-4215,Emilia-Romagna,Corporate
+CLI-4216,Emilia-Romagna,Consumer
+CLI-4217,Campania,Home Office
+CLI-4218,Calabria,Home Office
+CLI-4219,Molise,Corporate
+CLI-4220,Lombardia,Consumer
+CLI-4221,Valle d'Aosta,Home Office
+CLI-4222,Piemonte,Corporate
+CLI-4223,Umbria,Corporate
+CLI-4224,Abruzzo,Small Business
+CLI-4225,Toscana,Home Office
+CLI-4226,Emilia-Romagna,Consumer
+CLI-4227,Trentino-Alto Adige,Home Office
+CLI-4228,Valle d'Aosta,Small Business
+CLI-4229,Umbria,Corporate
+CLI-4230,Toscana,Consumer
+CLI-4231,Campania,Corporate
+CLI-4232,Veneto,Small Business
+CLI-4233,Emilia-Romagna,Consumer
+CLI-4234,Veneto,Home Office
+CLI-4235,Molise,Small Business
+CLI-4236,Friuli-Venezia Giulia,Corporate
+CLI-4237,Abruzzo,Corporate
+CLI-4238,Trentino-Alto Adige,Corporate
+CLI-4239,Marche,Consumer
+CLI-4240,Emilia-Romagna,Corporate
+CLI-4241,Puglia,Consumer
+CLI-4242,Sicilia,Corporate
+CLI-4243,Campania,Home Office
+CLI-4244,Puglia,Corporate
+CLI-4245,Basilicata,Home Office
+CLI-4246,Valle d'Aosta,Corporate
+CLI-4247,Valle d'Aosta,Consumer
+CLI-4248,Valle d'Aosta,Home Office
+CLI-4249,Liguria,Small Business
+CLI-4250,Lombardia,Consumer
+CLI-4251,Liguria,Small Business
+CLI-4252,Toscana,Consumer
+CLI-4253,Calabria,Home Office
+CLI-4254,Valle d'Aosta,Small Business
+CLI-4255,Calabria,Small Business
+CLI-4256,Toscana,Home Office
+CLI-4257,Friuli-Venezia Giulia,Consumer
+CLI-4258,Liguria,Small Business
+CLI-4259,Lazio,Small Business
+CLI-4260,Puglia,Home Office
+CLI-4261,Sardegna,Consumer
+CLI-4262,Friuli-Venezia Giulia,Corporate
+CLI-4263,Veneto,Consumer
+CLI-4264,Puglia,Home Office
+CLI-4265,Sardegna,Small Business
+CLI-4266,Valle d'Aosta,Small Business
+CLI-4267,Campania,Home Office
+CLI-4268,Calabria,Consumer
+CLI-4269,Lombardia,Small Business
+CLI-4270,Abruzzo,Corporate
+CLI-4271,Marche,Home Office
+CLI-4272,Emilia-Romagna,Consumer
+CLI-4273,Friuli-Venezia Giulia,Consumer
+CLI-4274,Molise,Corporate
+CLI-4275,Trentino-Alto Adige,Small Business
+CLI-4276,Abruzzo,Consumer
+CLI-4277,Basilicata,Corporate
+CLI-4278,Piemonte,Corporate
+CLI-4279,Sardegna,Corporate
+CLI-4280,Campania,Home Office
+CLI-4281,Lombardia,Home Office
+CLI-4282,Molise,Consumer
+CLI-4283,Campania,Consumer
+CLI-4284,Lombardia,Consumer
+CLI-4285,Sicilia,Small Business
+CLI-4286,Toscana,Small Business
+CLI-4287,Lazio,Consumer
+CLI-4288,Lazio,Home Office
+CLI-4289,Friuli-Venezia Giulia,Home Office
+CLI-4290,Calabria,Corporate
+CLI-4291,Liguria,Consumer
+CLI-4292,Calabria,Small Business
+CLI-4293,Trentino-Alto Adige,Corporate
+CLI-4294,Trentino-Alto Adige,Home Office
+CLI-4295,Friuli-Venezia Giulia,Consumer
+CLI-4296,Campania,Home Office
+CLI-4297,Basilicata,Corporate
+CLI-4298,Basilicata,Consumer
+CLI-4299,Valle d'Aosta,Small Business
+CLI-4300,Emilia-Romagna,Consumer
+CLI-4301,Sicilia,Small Business
+CLI-4302,Campania,Consumer
+CLI-4303,Liguria,Consumer
+CLI-4304,Campania,Consumer
+CLI-4305,Calabria,Consumer
+CLI-4306,Toscana,Small Business
+CLI-4307,Emilia-Romagna,Home Office
+CLI-4308,Basilicata,Consumer
+CLI-4309,Marche,Corporate
+CLI-4310,Friuli-Venezia Giulia,Consumer
+CLI-4311,Molise,Small Business
+CLI-4312,Campania,Consumer
+CLI-4313,Liguria,Home Office
+CLI-4314,Trentino-Alto Adige,Small Business
+CLI-4315,Puglia,Consumer
+CLI-4316,Lazio,Consumer
+CLI-4317,Puglia,Consumer
+CLI-4318,Campania,Consumer
+CLI-4319,Trentino-Alto Adige,Home Office
+CLI-4320,Veneto,Small Business
+CLI-4321,Umbria,Small Business
+CLI-4322,Valle d'Aosta,Consumer
+CLI-4323,Valle d'Aosta,Small Business
+CLI-4324,Lazio,Corporate
+CLI-4325,Liguria,Consumer
+CLI-4326,Piemonte,Small Business
+CLI-4327,Veneto,Small Business
+CLI-4328,Lombardia,Small Business
+CLI-4329,Emilia-Romagna,Small Business
+CLI-4330,Lombardia,Consumer
+CLI-4331,Piemonte,Home Office
+CLI-4332,Sardegna,Consumer
+CLI-4333,Abruzzo,Small Business
+CLI-4334,Calabria,Home Office
+CLI-4335,Calabria,Corporate
+CLI-4336,Sicilia,Consumer
+CLI-4337,Piemonte,Consumer
+CLI-4338,Abruzzo,Consumer
+CLI-4339,Emilia-Romagna,Consumer
+CLI-4340,Sicilia,Corporate
+CLI-4341,Veneto,Corporate
+CLI-4342,Lombardia,Home Office
+CLI-4343,Marche,Home Office
+CLI-4344,Trentino-Alto Adige,Small Business
+CLI-4345,Sicilia,Small Business
+CLI-4346,Calabria,Small Business
+CLI-4347,Campania,Corporate
+CLI-4348,Sicilia,Corporate
+CLI-4349,Molise,Corporate
+CLI-4350,Campania,Consumer
+CLI-4351,Sardegna,Consumer
+CLI-4352,Umbria,Corporate
+CLI-4353,Calabria,Home Office
+CLI-4354,Abruzzo,Small Business
+CLI-4355,Lazio,Home Office
+CLI-4356,Sardegna,Home Office
+CLI-4357,Molise,Corporate
+CLI-4358,Piemonte,Corporate
+CLI-4359,Abruzzo,Small Business
+CLI-4360,Piemonte,Home Office
+CLI-4361,Sicilia,Home Office
+CLI-4362,Veneto,Home Office
+CLI-4363,Molise,Home Office
+CLI-4364,Veneto,Consumer
+CLI-4365,Puglia,Corporate
+CLI-4366,Calabria,Consumer
+CLI-4367,Lombardia,Corporate
+CLI-4368,Lazio,Consumer
+CLI-4369,Lombardia,Small Business
+CLI-4370,Puglia,Home Office
+CLI-4371,Lazio,Corporate
+CLI-4372,Sardegna,Corporate
+CLI-4373,Abruzzo,Corporate
+CLI-4374,Friuli-Venezia Giulia,Consumer
+CLI-4375,Emilia-Romagna,Home Office
+CLI-4376,Piemonte,Corporate
+CLI-4377,Lazio,Small Business
+CLI-4378,Basilicata,Small Business
+CLI-4379,Trentino-Alto Adige,Home Office
+CLI-4380,Puglia,Home Office
+CLI-4381,Marche,Home Office
+CLI-4382,Puglia,Small Business
+CLI-4383,Trentino-Alto Adige,Home Office
+CLI-4384,Marche,Corporate
+CLI-4385,Sicilia,Consumer
+CLI-4386,Campania,Small Business
+CLI-4387,Molise,Consumer
+CLI-4388,Abruzzo,Small Business
+CLI-4389,Veneto,Corporate
+CLI-4390,Calabria,Consumer
+CLI-4391,Lazio,Corporate
+CLI-4392,Piemonte,Corporate
+CLI-4393,Puglia,Small Business
+CLI-4394,Calabria,Corporate
+CLI-4395,Lazio,Corporate
+CLI-4396,Friuli-Venezia Giulia,Small Business
+CLI-4397,Campania,Home Office
+CLI-4398,Umbria,Small Business
+CLI-4399,Liguria,Corporate
+CLI-4400,Liguria,Small Business
+CLI-4401,Marche,Corporate
+CLI-4402,Campania,Consumer
+CLI-4403,Basilicata,Home Office
+CLI-4404,Umbria,Consumer
+CLI-4405,Lombardia,Consumer
+CLI-4406,Abruzzo,Home Office
+CLI-4407,Toscana,Consumer
+CLI-4408,Liguria,Consumer
+CLI-4409,Molise,Corporate
+CLI-4410,Liguria,Home Office
+CLI-4411,Valle d'Aosta,Small Business
+CLI-4412,Puglia,Corporate
+CLI-4413,Umbria,Home Office
+CLI-4414,Abruzzo,Consumer
+CLI-4415,Molise,Consumer
+CLI-4416,Sardegna,Corporate
+CLI-4417,Toscana,Corporate
+CLI-4418,Basilicata,Home Office
+CLI-4419,Puglia,Corporate
+CLI-4420,Emilia-Romagna,Corporate
+CLI-4421,Lombardia,Home Office
+CLI-4422,Trentino-Alto Adige,Corporate
+CLI-4423,Lombardia,Home Office
+CLI-4424,Puglia,Corporate
+CLI-4425,Basilicata,Corporate
+CLI-4426,Abruzzo,Corporate
+CLI-4427,Lombardia,Consumer
+CLI-4428,Marche,Corporate
+CLI-4429,Lombardia,Home Office
+CLI-4430,Friuli-Venezia Giulia,Consumer
+CLI-4431,Liguria,Consumer
+CLI-4432,Veneto,Corporate
+CLI-4433,Toscana,Small Business
+CLI-4434,Calabria,Consumer
+CLI-4435,Puglia,Home Office
+CLI-4436,Trentino-Alto Adige,Corporate
+CLI-4437,Sardegna,Home Office
+CLI-4438,Lazio,Small Business
+CLI-4439,Emilia-Romagna,Corporate
+CLI-4440,Sicilia,Home Office
+CLI-4441,Campania,Home Office
+CLI-4442,Lazio,Corporate
+CLI-4443,Puglia,Small Business
+CLI-4444,Calabria,Consumer
+CLI-4445,Trentino-Alto Adige,Consumer
+CLI-4446,Abruzzo,Corporate
+CLI-4447,Umbria,Corporate
+CLI-4448,Campania,Corporate
+CLI-4449,Molise,Corporate
+CLI-4450,Veneto,Small Business
+CLI-4451,Calabria,Home Office
+CLI-4452,Emilia-Romagna,Home Office
+CLI-4453,Friuli-Venezia Giulia,Small Business
+CLI-4454,Campania,Corporate
+CLI-4455,Molise,Consumer
+CLI-4456,Molise,Corporate
+CLI-4457,Lazio,Home Office
+CLI-4458,Trentino-Alto Adige,Corporate
+CLI-4459,Emilia-Romagna,Home Office
+CLI-4460,Puglia,Corporate
+CLI-4461,Liguria,Consumer
+CLI-4462,Sicilia,Home Office
+CLI-4463,Marche,Corporate
+CLI-4464,Friuli-Venezia Giulia,Small Business
+CLI-4465,Marche,Corporate
+CLI-4466,Marche,Consumer
+CLI-4467,Umbria,Small Business
+CLI-4468,Sicilia,Consumer
+CLI-4469,Puglia,Corporate
+CLI-4470,Campania,Small Business
+CLI-4471,Toscana,Home Office
+CLI-4472,Emilia-Romagna,Small Business
+CLI-4473,Molise,Small Business
+CLI-4474,Veneto,Corporate
+CLI-4475,Emilia-Romagna,Home Office
+CLI-4476,Veneto,Home Office
+CLI-4477,Piemonte,Small Business
+CLI-4478,Umbria,Small Business
+CLI-4479,Umbria,Small Business
+CLI-4480,Marche,Home Office
+CLI-4481,Trentino-Alto Adige,Small Business
+CLI-4482,Veneto,Consumer
+CLI-4483,Basilicata,Corporate
+CLI-4484,Abruzzo,Corporate
+CLI-4485,Toscana,Corporate
+CLI-4486,Umbria,Small Business
+CLI-4487,Liguria,Corporate
+CLI-4488,Umbria,Small Business
+CLI-4489,Sicilia,Corporate
+CLI-4490,Veneto,Home Office
+CLI-4491,Campania,Small Business
+CLI-4492,Piemonte,Small Business
+CLI-4493,Liguria,Corporate
+CLI-4494,Valle d'Aosta,Home Office
+CLI-4495,Lazio,Home Office
+CLI-4496,Toscana,Consumer
+CLI-4497,Marche,Corporate
+CLI-4498,Emilia-Romagna,Consumer
+CLI-4499,Campania,Home Office
+CLI-4500,Puglia,Small Business
+CLI-4501,Abruzzo,Home Office
+CLI-4502,Friuli-Venezia Giulia,Corporate
+CLI-4503,Calabria,Consumer
+CLI-4504,Lazio,Small Business
+CLI-4505,Liguria,Home Office
+CLI-4506,Sicilia,Small Business
+CLI-4507,Piemonte,Small Business
+CLI-4508,Lombardia,Small Business
+CLI-4509,Friuli-Venezia Giulia,Small Business
+CLI-4510,Umbria,Small Business
+CLI-4511,Basilicata,Home Office
+CLI-4512,Basilicata,Small Business
+CLI-4513,Puglia,Home Office
+CLI-4514,Veneto,Home Office
+CLI-4515,Umbria,Small Business
+CLI-4516,Veneto,Consumer
+CLI-4517,Emilia-Romagna,Corporate
+CLI-4518,Veneto,Small Business
+CLI-4519,Lombardia,Corporate
+CLI-4520,Lazio,Home Office
+CLI-4521,Puglia,Consumer
+CLI-4522,Emilia-Romagna,Home Office
+CLI-4523,Toscana,Consumer
+CLI-4524,Friuli-Venezia Giulia,Home Office
+CLI-4525,Abruzzo,Consumer
+CLI-4526,Campania,Home Office
+CLI-4527,Molise,Corporate
+CLI-4528,Molise,Consumer
+CLI-4529,Sicilia,Consumer
+CLI-4530,Campania,Consumer
+CLI-4531,Lombardia,Home Office
+CLI-4532,Campania,Consumer
+CLI-4533,Toscana,Corporate
+CLI-4534,Umbria,Home Office
+CLI-4535,Emilia-Romagna,Corporate
+CLI-4536,Campania,Home Office
+CLI-4537,Marche,Home Office
+CLI-4538,Veneto,Home Office
+CLI-4539,Lazio,Home Office
+CLI-4540,Umbria,Corporate
+CLI-4541,Lazio,Corporate
+CLI-4542,Piemonte,Home Office
+CLI-4543,Molise,Consumer
+CLI-4544,Trentino-Alto Adige,Home Office
+CLI-4545,Friuli-Venezia Giulia,Home Office
+CLI-4546,Sardegna,Home Office
+CLI-4547,Lombardia,Small Business
+CLI-4548,Friuli-Venezia Giulia,Small Business
+CLI-4549,Trentino-Alto Adige,Consumer
+CLI-4550,Piemonte,Small Business
+CLI-4551,Abruzzo,Corporate
+CLI-4552,Toscana,Small Business
+CLI-4553,Piemonte,Corporate
+CLI-4554,Sicilia,Corporate
+CLI-4555,Sicilia,Corporate
+CLI-4556,Umbria,Small Business
+CLI-4557,Emilia-Romagna,Corporate
+CLI-4558,Lazio,Small Business
+CLI-4559,Valle d'Aosta,Small Business
+CLI-4560,Valle d'Aosta,Home Office
+CLI-4561,Valle d'Aosta,Consumer
+CLI-4562,Puglia,Home Office
+CLI-4563,Liguria,Corporate
+CLI-4564,Sardegna,Small Business
+CLI-4565,Trentino-Alto Adige,Small Business
+CLI-4566,Basilicata,Corporate
+CLI-4567,Sardegna,Small Business
+CLI-4568,Lazio,Small Business
+CLI-4569,Campania,Consumer
+CLI-4570,Sicilia,Home Office
+CLI-4571,Friuli-Venezia Giulia,Corporate
+CLI-4572,Emilia-Romagna,Corporate
+CLI-4573,Trentino-Alto Adige,Home Office
+CLI-4574,Toscana,Consumer
+CLI-4575,Calabria,Small Business
+CLI-4576,Puglia,Home Office
+CLI-4577,Basilicata,Home Office
+CLI-4578,Lombardia,Corporate
+CLI-4579,Friuli-Venezia Giulia,Small Business
+CLI-4580,Abruzzo,Small Business
+CLI-4581,Sardegna,Small Business
+CLI-4582,Basilicata,Home Office
+CLI-4583,Sardegna,Home Office
+CLI-4584,Abruzzo,Consumer
+CLI-4585,Molise,Consumer
+CLI-4586,Calabria,Corporate
+CLI-4587,Marche,Corporate
+CLI-4588,Friuli-Venezia Giulia,Home Office
+CLI-4589,Sicilia,Small Business
+CLI-4590,Piemonte,Small Business
+CLI-4591,Lombardia,Corporate
+CLI-4592,Marche,Small Business
+CLI-4593,Valle d'Aosta,Consumer
+CLI-4594,Puglia,Small Business
+CLI-4595,Lombardia,Corporate
+CLI-4596,Sicilia,Small Business
+CLI-4597,Lazio,Consumer
+CLI-4598,Sardegna,Home Office
+CLI-4599,Calabria,Small Business
+CLI-4600,Abruzzo,Home Office
+CLI-4601,Molise,Consumer
+CLI-4602,Puglia,Corporate
+CLI-4603,Piemonte,Consumer
+CLI-4604,Veneto,Corporate
+CLI-4605,Puglia,Consumer
+CLI-4606,Puglia,Small Business
+CLI-4607,Sicilia,Consumer
+CLI-4608,Basilicata,Corporate
+CLI-4609,Lazio,Corporate
+CLI-4610,Puglia,Consumer
+CLI-4611,Molise,Small Business
+CLI-4612,Friuli-Venezia Giulia,Home Office
+CLI-4613,Abruzzo,Corporate
+CLI-4614,Piemonte,Corporate
+CLI-4615,Piemonte,Home Office
+CLI-4616,Puglia,Consumer
+CLI-4617,Molise,Small Business
+CLI-4618,Marche,Consumer
+CLI-4619,Abruzzo,Home Office
+CLI-4620,Molise,Consumer
+CLI-4621,Lombardia,Corporate
+CLI-4622,Abruzzo,Home Office
+CLI-4623,Molise,Small Business
+CLI-4624,Molise,Small Business
+CLI-4625,Emilia-Romagna,Corporate
+CLI-4626,Molise,Consumer
+CLI-4627,Toscana,Corporate
+CLI-4628,Sardegna,Small Business
+CLI-4629,Basilicata,Small Business
+CLI-4630,Liguria,Consumer
+CLI-4631,Piemonte,Small Business
+CLI-4632,Sardegna,Corporate
+CLI-4633,Lazio,Corporate
+CLI-4634,Campania,Corporate
+CLI-4635,Lazio,Home Office
+CLI-4636,Puglia,Small Business
+CLI-4637,Valle d'Aosta,Small Business
+CLI-4638,Puglia,Corporate
+CLI-4639,Lombardia,Home Office
+CLI-4640,Calabria,Corporate
+CLI-4641,Sardegna,Small Business
+CLI-4642,Lombardia,Home Office
+CLI-4643,Marche,Corporate
+CLI-4644,Valle d'Aosta,Consumer
+CLI-4645,Toscana,Corporate
+CLI-4646,Emilia-Romagna,Small Business
+CLI-4647,Marche,Consumer
+CLI-4648,Piemonte,Small Business
+CLI-4649,Marche,Corporate
+CLI-4650,Lazio,Home Office
+CLI-4651,Lombardia,Small Business
+CLI-4652,Emilia-Romagna,Small Business
+CLI-4653,Molise,Small Business
+CLI-4654,Emilia-Romagna,Consumer
+CLI-4655,Veneto,Consumer
+CLI-4656,Calabria,Home Office
+CLI-4657,Abruzzo,Small Business
+CLI-4658,Campania,Home Office
+CLI-4659,Abruzzo,Home Office
+CLI-4660,Friuli-Venezia Giulia,Small Business
+CLI-4661,Molise,Corporate
+CLI-4662,Veneto,Small Business
+CLI-4663,Marche,Corporate
+CLI-4664,Liguria,Corporate
+CLI-4665,Marche,Small Business
+CLI-4666,Emilia-Romagna,Small Business
+CLI-4667,Piemonte,Small Business
+CLI-4668,Trentino-Alto Adige,Corporate
+CLI-4669,Sardegna,Consumer
+CLI-4670,Marche,Small Business
+CLI-4671,Piemonte,Consumer
+CLI-4672,Basilicata,Corporate
+CLI-4673,Valle d'Aosta,Corporate
+CLI-4674,Abruzzo,Home Office
+CLI-4675,Puglia,Home Office
+CLI-4676,Molise,Consumer
+CLI-4677,Piemonte,Corporate
+CLI-4678,Friuli-Venezia Giulia,Small Business
+CLI-4679,Liguria,Small Business
+CLI-4680,Liguria,Consumer
+CLI-4681,Emilia-Romagna,Home Office
+CLI-4682,Piemonte,Consumer
+CLI-4683,Lombardia,Consumer
+CLI-4684,Molise,Home Office
+CLI-4685,Friuli-Venezia Giulia,Small Business
+CLI-4686,Molise,Small Business
+CLI-4687,Lazio,Corporate
+CLI-4688,Piemonte,Home Office
+CLI-4689,Valle d'Aosta,Corporate
+CLI-4690,Marche,Consumer
+CLI-4691,Valle d'Aosta,Small Business
+CLI-4692,Puglia,Consumer
+CLI-4693,Molise,Consumer
+CLI-4694,Veneto,Small Business
+CLI-4695,Sardegna,Small Business
+CLI-4696,Emilia-Romagna,Home Office
+CLI-4697,Marche,Small Business
+CLI-4698,Campania,Corporate
+CLI-4699,Puglia,Small Business
+CLI-4700,Abruzzo,Consumer
+CLI-4701,Marche,Consumer
+CLI-4702,Piemonte,Home Office
+CLI-4703,Campania,Consumer
+CLI-4704,Marche,Corporate
+CLI-4705,Umbria,Home Office
+CLI-4706,Lombardia,Small Business
+CLI-4707,Sicilia,Small Business
+CLI-4708,Toscana,Small Business
+CLI-4709,Puglia,Consumer
+CLI-4710,Campania,Consumer
+CLI-4711,Abruzzo,Corporate
+CLI-4712,Sicilia,Small Business
+CLI-4713,Veneto,Corporate
+CLI-4714,Lombardia,Small Business
+CLI-4715,Lazio,Home Office
+CLI-4716,Friuli-Venezia Giulia,Corporate
+CLI-4717,Umbria,Corporate
+CLI-4718,Trentino-Alto Adige,Consumer
+CLI-4719,Piemonte,Consumer
+CLI-4720,Trentino-Alto Adige,Corporate
+CLI-4721,Sardegna,Home Office
+CLI-4722,Friuli-Venezia Giulia,Consumer
+CLI-4723,Abruzzo,Small Business
+CLI-4724,Basilicata,Corporate
+CLI-4725,Friuli-Venezia Giulia,Consumer
+CLI-4726,Veneto,Consumer
+CLI-4727,Sardegna,Home Office
+CLI-4728,Molise,Corporate
+CLI-4729,Puglia,Small Business
+CLI-4730,Piemonte,Home Office
+CLI-4731,Umbria,Corporate
+CLI-4732,Campania,Corporate
+CLI-4733,Lazio,Consumer
+CLI-4734,Liguria,Corporate
+CLI-4735,Lombardia,Small Business
+CLI-4736,Marche,Consumer
+CLI-4737,Sicilia,Consumer
+CLI-4738,Veneto,Small Business
+CLI-4739,Campania,Home Office
+CLI-4740,Marche,Small Business
+CLI-4741,Piemonte,Consumer
+CLI-4742,Friuli-Venezia Giulia,Consumer
+CLI-4743,Piemonte,Consumer
+CLI-4744,Campania,Small Business
+CLI-4745,Basilicata,Corporate
+CLI-4746,Campania,Corporate
+CLI-4747,Marche,Home Office
+CLI-4748,Valle d'Aosta,Corporate
+CLI-4749,Valle d'Aosta,Corporate
+CLI-4750,Sardegna,Consumer
+CLI-4751,Lombardia,Consumer
+CLI-4752,Trentino-Alto Adige,Small Business
+CLI-4753,Piemonte,Consumer
+CLI-4754,Valle d'Aosta,Consumer
+CLI-4755,Trentino-Alto Adige,Home Office
+CLI-4756,Piemonte,Corporate
+CLI-4757,Lazio,Consumer
+CLI-4758,Veneto,Corporate
+CLI-4759,Marche,Consumer
+CLI-4760,Toscana,Corporate
+CLI-4761,Toscana,Corporate
+CLI-4762,Trentino-Alto Adige,Consumer
+CLI-4763,Basilicata,Small Business
+CLI-4764,Basilicata,Consumer
+CLI-4765,Sicilia,Home Office
+CLI-4766,Liguria,Home Office
+CLI-4767,Liguria,Corporate
+CLI-4768,Puglia,Corporate
+CLI-4769,Veneto,Small Business
+CLI-4770,Lazio,Small Business
+CLI-4771,Friuli-Venezia Giulia,Consumer
+CLI-4772,Molise,Corporate
+CLI-4773,Basilicata,Corporate
+CLI-4774,Sardegna,Consumer
+CLI-4775,Emilia-Romagna,Home Office
+CLI-4776,Lazio,Home Office
+CLI-4777,Abruzzo,Corporate
+CLI-4778,Lombardia,Consumer
+CLI-4779,Trentino-Alto Adige,Small Business
+CLI-4780,Campania,Home Office
+CLI-4781,Liguria,Consumer
+CLI-4782,Valle d'Aosta,Small Business
+CLI-4783,Sardegna,Corporate
+CLI-4784,Toscana,Small Business
+CLI-4785,Veneto,Corporate
+CLI-4786,Lombardia,Consumer
+CLI-4787,Toscana,Home Office
+CLI-4788,Piemonte,Home Office
+CLI-4789,Liguria,Consumer
+CLI-4790,Campania,Consumer
+CLI-4791,Sardegna,Corporate
+CLI-4792,Veneto,Small Business
+CLI-4793,Liguria,Home Office
+CLI-4794,Friuli-Venezia Giulia,Small Business
+CLI-4795,Sardegna,Consumer
+CLI-4796,Sardegna,Corporate
+CLI-4797,Sicilia,Home Office
+CLI-4798,Campania,Consumer
+CLI-4799,Basilicata,Home Office
+CLI-4800,Friuli-Venezia Giulia,Small Business
+CLI-4801,Piemonte,Corporate
+CLI-4802,Abruzzo,Home Office
+CLI-4803,Friuli-Venezia Giulia,Corporate
+CLI-4804,Abruzzo,Home Office
+CLI-4805,Piemonte,Small Business
+CLI-4806,Umbria,Consumer
+CLI-4807,Lazio,Home Office
+CLI-4808,Sicilia,Consumer
+CLI-4809,Umbria,Small Business
+CLI-4810,Umbria,Small Business
+CLI-4811,Sicilia,Corporate
+CLI-4812,Puglia,Consumer
+CLI-4813,Sicilia,Corporate
+CLI-4814,Molise,Consumer
+CLI-4815,Lazio,Consumer
+CLI-4816,Emilia-Romagna,Home Office
+CLI-4817,Veneto,Corporate
+CLI-4818,Campania,Small Business
+CLI-4819,Abruzzo,Corporate
+CLI-4820,Basilicata,Consumer
+CLI-4821,Trentino-Alto Adige,Consumer
+CLI-4822,Molise,Corporate
+CLI-4823,Puglia,Home Office
+CLI-4824,Basilicata,Small Business
+CLI-4825,Lazio,Home Office
+CLI-4826,Friuli-Venezia Giulia,Corporate
+CLI-4827,Calabria,Corporate
+CLI-4828,Trentino-Alto Adige,Small Business
+CLI-4829,Basilicata,Corporate
+CLI-4830,Sardegna,Consumer
+CLI-4831,Molise,Corporate
+CLI-4832,Puglia,Small Business
+CLI-4833,Sardegna,Home Office
+CLI-4834,Liguria,Corporate
+CLI-4835,Campania,Home Office
+CLI-4836,Friuli-Venezia Giulia,Home Office
+CLI-4837,Lazio,Consumer
+CLI-4838,Calabria,Small Business
+CLI-4839,Molise,Home Office
+CLI-4840,Calabria,Consumer
+CLI-4841,Molise,Corporate
+CLI-4842,Valle d'Aosta,Home Office
+CLI-4843,Emilia-Romagna,Home Office
+CLI-4844,Veneto,Corporate
+CLI-4845,Umbria,Corporate
+CLI-4846,Piemonte,Consumer
+CLI-4847,Piemonte,Corporate
+CLI-4848,Toscana,Corporate
+CLI-4849,Toscana,Small Business
+CLI-4850,Emilia-Romagna,Home Office
+CLI-4851,Lazio,Corporate
+CLI-4852,Trentino-Alto Adige,Small Business
+CLI-4853,Campania,Consumer
+CLI-4854,Trentino-Alto Adige,Consumer
+CLI-4855,Toscana,Small Business
+CLI-4856,Emilia-Romagna,Consumer
+CLI-4857,Valle d'Aosta,Corporate
+CLI-4858,Sicilia,Consumer
+CLI-4859,Marche,Corporate
+CLI-4860,Campania,Corporate
+CLI-4861,Campania,Corporate
+CLI-4862,Friuli-Venezia Giulia,Consumer
+CLI-4863,Basilicata,Corporate
+CLI-4864,Friuli-Venezia Giulia,Corporate
+CLI-4865,Basilicata,Corporate
+CLI-4866,Marche,Consumer
+CLI-4867,Sicilia,Small Business
+CLI-4868,Calabria,Small Business
+CLI-4869,Umbria,Home Office
+CLI-4870,Lombardia,Corporate
+CLI-4871,Valle d'Aosta,Corporate
+CLI-4872,Molise,Corporate
+CLI-4873,Calabria,Small Business
+CLI-4874,Trentino-Alto Adige,Corporate
+CLI-4875,Veneto,Corporate
+CLI-4876,Trentino-Alto Adige,Home Office
+CLI-4877,Emilia-Romagna,Home Office
+CLI-4878,Emilia-Romagna,Small Business
+CLI-4879,Molise,Corporate
+CLI-4880,Molise,Home Office
+CLI-4881,Molise,Small Business
+CLI-4882,Veneto,Consumer
+CLI-4883,Veneto,Home Office
+CLI-4884,Molise,Small Business
+CLI-4885,Veneto,Small Business
+CLI-4886,Liguria,Corporate
+CLI-4887,Basilicata,Small Business
+CLI-4888,Abruzzo,Small Business
+CLI-4889,Trentino-Alto Adige,Small Business
+CLI-4890,Sicilia,Small Business
+CLI-4891,Friuli-Venezia Giulia,Corporate
+CLI-4892,Sardegna,Small Business
+CLI-4893,Molise,Consumer
+CLI-4894,Valle d'Aosta,Small Business
+CLI-4895,Sardegna,Small Business
+CLI-4896,Lazio,Consumer
+CLI-4897,Piemonte,Home Office
+CLI-4898,Sicilia,Corporate
+CLI-4899,Friuli-Venezia Giulia,Corporate
+CLI-4900,Emilia-Romagna,Home Office
+CLI-4901,Valle d'Aosta,Small Business
+CLI-4902,Valle d'Aosta,Small Business
+CLI-4903,Friuli-Venezia Giulia,Home Office
+CLI-4904,Lazio,Small Business
+CLI-4905,Friuli-Venezia Giulia,Home Office
+CLI-4906,Marche,Small Business
+CLI-4907,Puglia,Small Business
+CLI-4908,Lazio,Consumer
+CLI-4909,Sardegna,Home Office
+CLI-4910,Sicilia,Corporate
+CLI-4911,Abruzzo,Small Business
+CLI-4912,Lombardia,Corporate
+CLI-4913,Marche,Corporate
+CLI-4914,Liguria,Corporate
+CLI-4915,Liguria,Consumer
+CLI-4916,Sicilia,Consumer
+CLI-4917,Sardegna,Home Office
+CLI-4918,Veneto,Small Business
+CLI-4919,Puglia,Small Business
+CLI-4920,Emilia-Romagna,Small Business
+CLI-4921,Liguria,Small Business
+CLI-4922,Umbria,Home Office
+CLI-4923,Marche,Small Business
+CLI-4924,Sicilia,Small Business
+CLI-4925,Trentino-Alto Adige,Home Office
+CLI-4926,Valle d'Aosta,Consumer
+CLI-4927,Campania,Small Business
+CLI-4928,Toscana,Consumer
+CLI-4929,Umbria,Consumer
+CLI-4930,Toscana,Small Business
+CLI-4931,Trentino-Alto Adige,Corporate
+CLI-4932,Sardegna,Corporate
+CLI-4933,Calabria,Small Business
+CLI-4934,Abruzzo,Home Office
+CLI-4935,Lazio,Home Office
+CLI-4936,Calabria,Small Business
+CLI-4937,Piemonte,Home Office
+CLI-4938,Campania,Consumer
+CLI-4939,Liguria,Small Business
+CLI-4940,Calabria,Small Business
+CLI-4941,Friuli-Venezia Giulia,Corporate
+CLI-4942,Emilia-Romagna,Corporate
+CLI-4943,Calabria,Small Business
+CLI-4944,Molise,Consumer
+CLI-4945,Lombardia,Home Office
+CLI-4946,Piemonte,Consumer
+CLI-4947,Toscana,Corporate
+CLI-4948,Toscana,Home Office
+CLI-4949,Lazio,Small Business
+CLI-4950,Puglia,Corporate
+CLI-4951,Lazio,Home Office
+CLI-4952,Umbria,Corporate
+CLI-4953,Lazio,Corporate
+CLI-4954,Abruzzo,Consumer
+CLI-4955,Toscana,Consumer
+CLI-4956,Sicilia,Consumer
+CLI-4957,Abruzzo,Small Business
+CLI-4958,Umbria,Small Business
+CLI-4959,Calabria,Consumer
+CLI-4960,Friuli-Venezia Giulia,Corporate
+CLI-4961,Veneto,Small Business
+CLI-4962,Lombardia,Corporate
+CLI-4963,Puglia,Small Business
+CLI-4964,Abruzzo,Home Office
+CLI-4965,Sardegna,Home Office
+CLI-4966,Valle d'Aosta,Small Business
+CLI-4967,Umbria,Home Office
+CLI-4968,Piemonte,Small Business
+CLI-4969,Sardegna,Consumer
+CLI-4970,Molise,Consumer
+CLI-4971,Basilicata,Home Office
+CLI-4972,Abruzzo,Corporate
+CLI-4973,Abruzzo,Home Office
+CLI-4974,Piemonte,Corporate
+CLI-4975,Sicilia,Small Business
+CLI-4976,Campania,Home Office
+CLI-4977,Liguria,Consumer
+CLI-4978,Lombardia,Corporate
+CLI-4979,Friuli-Venezia Giulia,Small Business
+CLI-4980,Lazio,Consumer
+CLI-4981,Piemonte,Consumer
+CLI-4982,Molise,Consumer
+CLI-4983,Toscana,Small Business
+CLI-4984,Puglia,Small Business
+CLI-4985,Puglia,Home Office
+CLI-4986,Toscana,Small Business
+CLI-4987,Sicilia,Corporate
+CLI-4988,Trentino-Alto Adige,Corporate
+CLI-4989,Calabria,Home Office
+CLI-4990,Lombardia,Corporate
+CLI-4991,Lombardia,Corporate
+CLI-4992,Sardegna,Corporate
+CLI-4993,Emilia-Romagna,Small Business
+CLI-4994,Piemonte,Corporate
+CLI-4995,Valle d'Aosta,Consumer
+CLI-4996,Lombardia,Small Business
+CLI-4997,Puglia,Corporate
+CLI-4998,Sicilia,Corporate
+CLI-4999,Valle d'Aosta,Corporate
+CLI-5000,Liguria,Consumer
+CLI-5001,Sicilia,Corporate
+CLI-5002,Trentino-Alto Adige,Corporate
+CLI-5003,Friuli-Venezia Giulia,Home Office
+CLI-5004,Abruzzo,Small Business
+CLI-5005,Umbria,Small Business
+CLI-5006,Sicilia,Consumer
+CLI-5007,Toscana,Corporate
+CLI-5008,Umbria,Consumer
+CLI-5009,Liguria,Home Office
+CLI-5010,Calabria,Consumer
+CLI-5011,Valle d'Aosta,Small Business
+CLI-5012,Friuli-Venezia Giulia,Consumer
+CLI-5013,Molise,Home Office
+CLI-5014,Veneto,Consumer
+CLI-5015,Lombardia,Home Office
+CLI-5016,Calabria,Consumer
+CLI-5017,Abruzzo,Corporate
+CLI-5018,Basilicata,Small Business
+CLI-5019,Valle d'Aosta,Small Business
+CLI-5020,Valle d'Aosta,Consumer
+CLI-5021,Liguria,Consumer
+CLI-5022,Liguria,Consumer
+CLI-5023,Veneto,Home Office
+CLI-5024,Sardegna,Consumer
+CLI-5025,Campania,Consumer
+CLI-5026,Marche,Consumer
+CLI-5027,Sicilia,Corporate
+CLI-5028,Marche,Consumer
+CLI-5029,Sicilia,Small Business
+CLI-5030,Sicilia,Home Office
+CLI-5031,Liguria,Small Business
+CLI-5032,Toscana,Small Business
+CLI-5033,Emilia-Romagna,Home Office
+CLI-5034,Calabria,Small Business
+CLI-5035,Puglia,Home Office
+CLI-5036,Lazio,Home Office
+CLI-5037,Valle d'Aosta,Home Office
+CLI-5038,Friuli-Venezia Giulia,Home Office
+CLI-5039,Marche,Corporate
+CLI-5040,Emilia-Romagna,Home Office
+CLI-5041,Lombardia,Small Business
+CLI-5042,Sardegna,Small Business
+CLI-5043,Liguria,Consumer
+CLI-5044,Sicilia,Home Office
+CLI-5045,Trentino-Alto Adige,Home Office
+CLI-5046,Friuli-Venezia Giulia,Consumer
+CLI-5047,Friuli-Venezia Giulia,Consumer
+CLI-5048,Lazio,Small Business
+CLI-5049,Molise,Small Business
+CLI-5050,Molise,Corporate
+CLI-5051,Toscana,Consumer
+CLI-5052,Marche,Consumer
+CLI-5053,Puglia,Home Office
+CLI-5054,Basilicata,Corporate
+CLI-5055,Sardegna,Home Office
+CLI-5056,Abruzzo,Small Business
+CLI-5057,Calabria,Small Business
+CLI-5058,Liguria,Small Business
+CLI-5059,Piemonte,Corporate
+CLI-5060,Basilicata,Consumer
+CLI-5061,Piemonte,Home Office
+CLI-5062,Liguria,Consumer
+CLI-5063,Veneto,Home Office
+CLI-5064,Sardegna,Consumer
+CLI-5065,Emilia-Romagna,Home Office
+CLI-5066,Sicilia,Small Business
+CLI-5067,Basilicata,Corporate
+CLI-5068,Piemonte,Small Business
+CLI-5069,Marche,Small Business
+CLI-5070,Campania,Consumer
+CLI-5071,Puglia,Home Office
+CLI-5072,Abruzzo,Small Business
+CLI-5073,Puglia,Small Business
+CLI-5074,Liguria,Consumer
+CLI-5075,Trentino-Alto Adige,Small Business
+CLI-5076,Marche,Home Office
+CLI-5077,Abruzzo,Corporate
+CLI-5078,Sicilia,Corporate
+CLI-5079,Molise,Consumer
+CLI-5080,Liguria,Corporate
+CLI-5081,Umbria,Small Business
+CLI-5082,Veneto,Consumer
+CLI-5083,Sardegna,Home Office
+CLI-5084,Lazio,Small Business
+CLI-5085,Molise,Corporate
+CLI-5086,Molise,Small Business
+CLI-5087,Valle d'Aosta,Consumer
+CLI-5088,Campania,Small Business
+CLI-5089,Sardegna,Corporate
+CLI-5090,Toscana,Corporate
+CLI-5091,Calabria,Corporate
+CLI-5092,Veneto,Corporate
+CLI-5093,Friuli-Venezia Giulia,Consumer
+CLI-5094,Calabria,Consumer
+CLI-5095,Liguria,Small Business
+CLI-5096,Trentino-Alto Adige,Consumer
+CLI-5097,Lazio,Corporate
+CLI-5098,Emilia-Romagna,Home Office
+CLI-5099,Emilia-Romagna,Small Business
+CLI-5100,Toscana,Home Office
+CLI-5101,Marche,Corporate
+CLI-5102,Trentino-Alto Adige,Home Office
+CLI-5103,Molise,Small Business
+CLI-5104,Umbria,Consumer
+CLI-5105,Emilia-Romagna,Corporate
+CLI-5106,Marche,Small Business
+CLI-5107,Piemonte,Consumer
+CLI-5108,Campania,Home Office
+CLI-5109,Sardegna,Corporate
+CLI-5110,Marche,Consumer
+CLI-5111,Piemonte,Home Office
+CLI-5112,Marche,Small Business
+CLI-5113,Lazio,Small Business
+CLI-5114,Lombardia,Small Business
+CLI-5115,Umbria,Corporate
+CLI-5116,Sicilia,Corporate
+CLI-5117,Toscana,Home Office
+CLI-5118,Piemonte,Consumer
+CLI-5119,Molise,Home Office
+CLI-5120,Piemonte,Consumer
+CLI-5121,Sardegna,Consumer
+CLI-5122,Campania,Consumer
+CLI-5123,Emilia-Romagna,Home Office
+CLI-5124,Valle d'Aosta,Corporate
+CLI-5125,Trentino-Alto Adige,Consumer
+CLI-5126,Trentino-Alto Adige,Home Office
+CLI-5127,Friuli-Venezia Giulia,Corporate
+CLI-5128,Trentino-Alto Adige,Home Office
+CLI-5129,Sardegna,Small Business
+CLI-5130,Friuli-Venezia Giulia,Consumer
+CLI-5131,Lombardia,Home Office
+CLI-5132,Lazio,Consumer
+CLI-5133,Basilicata,Corporate
+CLI-5134,Toscana,Small Business
+CLI-5135,Abruzzo,Small Business
+CLI-5136,Lombardia,Home Office
+CLI-5137,Marche,Home Office
+CLI-5138,Calabria,Corporate
+CLI-5139,Toscana,Corporate
+CLI-5140,Lombardia,Consumer
+CLI-5141,Lombardia,Small Business
+CLI-5142,Puglia,Consumer
+CLI-5143,Puglia,Small Business
+CLI-5144,Abruzzo,Home Office
+CLI-5145,Liguria,Corporate
+CLI-5146,Emilia-Romagna,Home Office
+CLI-5147,Veneto,Corporate
+CLI-5148,Friuli-Venezia Giulia,Small Business
+CLI-5149,Calabria,Small Business
+CLI-5150,Molise,Corporate
+CLI-5151,Liguria,Home Office
+CLI-5152,Piemonte,Corporate
+CLI-5153,Campania,Consumer
+CLI-5154,Lazio,Home Office
+CLI-5155,Liguria,Home Office
+CLI-5156,Liguria,Consumer
+CLI-5157,Umbria,Home Office
+CLI-5158,Calabria,Small Business
+CLI-5159,Valle d'Aosta,Corporate
+CLI-5160,Calabria,Small Business
+CLI-5161,Marche,Home Office
+CLI-5162,Trentino-Alto Adige,Small Business
+CLI-5163,Emilia-Romagna,Consumer
+CLI-5164,Marche,Home Office
+CLI-5165,Sardegna,Corporate
+CLI-5166,Abruzzo,Corporate
+CLI-5167,Toscana,Corporate
+CLI-5168,Piemonte,Consumer
+CLI-5169,Friuli-Venezia Giulia,Corporate
+CLI-5170,Lombardia,Small Business
+CLI-5171,Puglia,Small Business
+CLI-5172,Puglia,Home Office
+CLI-5173,Emilia-Romagna,Corporate
+CLI-5174,Toscana,Consumer
+CLI-5175,Lombardia,Small Business
+CLI-5176,Molise,Home Office
+CLI-5177,Calabria,Small Business
+CLI-5178,Piemonte,Small Business
+CLI-5179,Veneto,Home Office
+CLI-5180,Abruzzo,Small Business
+CLI-5181,Lazio,Small Business
+CLI-5182,Friuli-Venezia Giulia,Consumer
+CLI-5183,Sicilia,Home Office
+CLI-5184,Basilicata,Home Office
+CLI-5185,Valle d'Aosta,Corporate
+CLI-5186,Lazio,Small Business
+CLI-5187,Valle d'Aosta,Consumer
+CLI-5188,Lazio,Corporate
+CLI-5189,Veneto,Home Office
+CLI-5190,Lombardia,Consumer
+CLI-5191,Lazio,Home Office
+CLI-5192,Veneto,Small Business
+CLI-5193,Trentino-Alto Adige,Corporate
+CLI-5194,Umbria,Corporate
+CLI-5195,Friuli-Venezia Giulia,Small Business
+CLI-5196,Veneto,Small Business
+CLI-5197,Basilicata,Home Office
+CLI-5198,Sicilia,Corporate
+CLI-5199,Sardegna,Corporate
+CLI-5200,Emilia-Romagna,Corporate
+CLI-5201,Toscana,Corporate
+CLI-5202,Lombardia,Consumer
+CLI-5203,Liguria,Home Office
+CLI-5204,Trentino-Alto Adige,Consumer
+CLI-5205,Veneto,Corporate
+CLI-5206,Calabria,Small Business
+CLI-5207,Sicilia,Small Business
+CLI-5208,Valle d'Aosta,Corporate
+CLI-5209,Valle d'Aosta,Consumer
+CLI-5210,Emilia-Romagna,Consumer
+CLI-5211,Trentino-Alto Adige,Home Office
+CLI-5212,Veneto,Small Business
+CLI-5213,Calabria,Corporate
+CLI-5214,Valle d'Aosta,Consumer
+CLI-5215,Veneto,Consumer
+CLI-5216,Liguria,Home Office
+CLI-5217,Veneto,Small Business
+CLI-5218,Veneto,Corporate
+CLI-5219,Sardegna,Small Business
+CLI-5220,Toscana,Corporate
+CLI-5221,Valle d'Aosta,Consumer
+CLI-5222,Toscana,Consumer
+CLI-5223,Sicilia,Corporate
+CLI-5224,Calabria,Small Business
+CLI-5225,Toscana,Small Business
+CLI-5226,Abruzzo,Home Office
+CLI-5227,Trentino-Alto Adige,Corporate
+CLI-5228,Liguria,Small Business
+CLI-5229,Piemonte,Consumer
+CLI-5230,Lazio,Small Business
+CLI-5231,Basilicata,Small Business
+CLI-5232,Sardegna,Home Office
+CLI-5233,Toscana,Small Business
+CLI-5234,Sardegna,Home Office
+CLI-5235,Marche,Consumer
+CLI-5236,Puglia,Consumer
+CLI-5237,Lombardia,Consumer
+CLI-5238,Lombardia,Consumer
+CLI-5239,Campania,Consumer
+CLI-5240,Veneto,Small Business
+CLI-5241,Molise,Corporate
+CLI-5242,Sardegna,Consumer
+CLI-5243,Emilia-Romagna,Small Business
+CLI-5244,Campania,Home Office
+CLI-5245,Calabria,Consumer
+CLI-5246,Campania,Corporate
+CLI-5247,Veneto,Small Business
+CLI-5248,Sicilia,Small Business
+CLI-5249,Puglia,Small Business
+CLI-5250,Umbria,Home Office
+CLI-5251,Liguria,Corporate
+CLI-5252,Sicilia,Consumer
+CLI-5253,Umbria,Home Office
+CLI-5254,Lazio,Consumer
+CLI-5255,Veneto,Corporate
+CLI-5256,Piemonte,Small Business
+CLI-5257,Lazio,Consumer
+CLI-5258,Liguria,Small Business
+CLI-5259,Abruzzo,Small Business
+CLI-5260,Marche,Consumer
+CLI-5261,Trentino-Alto Adige,Consumer
+CLI-5262,Veneto,Corporate
+CLI-5263,Veneto,Consumer
+CLI-5264,Lazio,Corporate
+CLI-5265,Lombardia,Corporate
+CLI-5266,Emilia-Romagna,Consumer
+CLI-5267,Piemonte,Small Business
+CLI-5268,Marche,Home Office
+CLI-5269,Abruzzo,Consumer
+CLI-5270,Umbria,Consumer
+CLI-5271,Valle d'Aosta,Corporate
+CLI-5272,Sicilia,Corporate
+CLI-5273,Campania,Corporate
+CLI-5274,Abruzzo,Consumer
+CLI-5275,Marche,Home Office
+CLI-5276,Piemonte,Consumer
+CLI-5277,Veneto,Consumer
+CLI-5278,Friuli-Venezia Giulia,Consumer
+CLI-5279,Friuli-Venezia Giulia,Home Office
+CLI-5280,Umbria,Home Office
+CLI-5281,Sicilia,Corporate
+CLI-5282,Friuli-Venezia Giulia,Small Business
+CLI-5283,Sardegna,Consumer
+CLI-5284,Trentino-Alto Adige,Corporate
+CLI-5285,Piemonte,Home Office
+CLI-5286,Veneto,Consumer
+CLI-5287,Emilia-Romagna,Home Office
+CLI-5288,Lazio,Small Business
+CLI-5289,Piemonte,Corporate
+CLI-5290,Veneto,Small Business
+CLI-5291,Trentino-Alto Adige,Home Office
+CLI-5292,Molise,Home Office
+CLI-5293,Sardegna,Corporate
+CLI-5294,Molise,Consumer
+CLI-5295,Umbria,Consumer
+CLI-5296,Piemonte,Corporate
+CLI-5297,Valle d'Aosta,Consumer
+CLI-5298,Friuli-Venezia Giulia,Corporate
+CLI-5299,Abruzzo,Corporate
+CLI-5300,Valle d'Aosta,Home Office
+CLI-5301,Lombardia,Corporate
+CLI-5302,Emilia-Romagna,Corporate
+CLI-5303,Sardegna,Corporate
+CLI-5304,Sardegna,Home Office
+CLI-5305,Veneto,Home Office
+CLI-5306,Trentino-Alto Adige,Corporate
+CLI-5307,Umbria,Small Business
+CLI-5308,Lazio,Consumer
+CLI-5309,Campania,Home Office
+CLI-5310,Sicilia,Home Office
+CLI-5311,Marche,Small Business
+CLI-5312,Lombardia,Corporate
+CLI-5313,Calabria,Small Business
+CLI-5314,Molise,Small Business
+CLI-5315,Molise,Consumer
+CLI-5316,Puglia,Home Office
+CLI-5317,Marche,Small Business
+CLI-5318,Calabria,Corporate
+CLI-5319,Calabria,Corporate
+CLI-5320,Valle d'Aosta,Consumer
+CLI-5321,Veneto,Home Office
+CLI-5322,Trentino-Alto Adige,Corporate
+CLI-5323,Puglia,Home Office
+CLI-5324,Sardegna,Corporate
+CLI-5325,Abruzzo,Small Business
+CLI-5326,Friuli-Venezia Giulia,Corporate
+CLI-5327,Emilia-Romagna,Home Office
+CLI-5328,Basilicata,Small Business
+CLI-5329,Valle d'Aosta,Small Business
+CLI-5330,Lazio,Consumer
+CLI-5331,Lombardia,Corporate
+CLI-5332,Piemonte,Consumer
+CLI-5333,Calabria,Home Office
+CLI-5334,Sardegna,Consumer
+CLI-5335,Sardegna,Consumer
+CLI-5336,Piemonte,Small Business
+CLI-5337,Campania,Consumer
+CLI-5338,Sardegna,Home Office
+CLI-5339,Marche,Consumer
+CLI-5340,Puglia,Home Office
+CLI-5341,Marche,Home Office
+CLI-5342,Sicilia,Home Office
+CLI-5343,Lazio,Corporate
+CLI-5344,Calabria,Corporate
+CLI-5345,Puglia,Home Office
+CLI-5346,Basilicata,Consumer
+CLI-5347,Friuli-Venezia Giulia,Consumer
+CLI-5348,Friuli-Venezia Giulia,Small Business
+CLI-5349,Puglia,Corporate
+CLI-5350,Campania,Small Business
+CLI-5351,Umbria,Consumer
+CLI-5352,Umbria,Consumer
+CLI-5353,Molise,Corporate
+CLI-5354,Umbria,Home Office
+CLI-5355,Campania,Small Business
+CLI-5356,Sardegna,Consumer
+CLI-5357,Umbria,Home Office
+CLI-5358,Marche,Home Office
+CLI-5359,Veneto,Home Office
+CLI-5360,Sardegna,Consumer
+CLI-5361,Lombardia,Consumer
+CLI-5362,Veneto,Corporate
+CLI-5363,Friuli-Venezia Giulia,Home Office
+CLI-5364,Trentino-Alto Adige,Small Business
+CLI-5365,Lazio,Corporate
+CLI-5366,Basilicata,Home Office
+CLI-5367,Basilicata,Small Business
+CLI-5368,Lombardia,Small Business
+CLI-5369,Campania,Corporate
+CLI-5370,Valle d'Aosta,Home Office
+CLI-5371,Valle d'Aosta,Consumer
+CLI-5372,Liguria,Corporate
+CLI-5373,Calabria,Corporate
+CLI-5374,Basilicata,Corporate
+CLI-5375,Toscana,Small Business
+CLI-5376,Umbria,Home Office
+CLI-5377,Marche,Consumer
+CLI-5378,Abruzzo,Home Office
+CLI-5379,Lazio,Corporate
+CLI-5380,Puglia,Small Business
+CLI-5381,Umbria,Small Business
+CLI-5382,Marche,Corporate
+CLI-5383,Basilicata,Small Business
+CLI-5384,Valle d'Aosta,Home Office
+CLI-5385,Valle d'Aosta,Small Business
+CLI-5386,Sardegna,Home Office
+CLI-5387,Abruzzo,Home Office
+CLI-5388,Umbria,Small Business
+CLI-5389,Veneto,Corporate
+CLI-5390,Veneto,Home Office
+CLI-5391,Puglia,Consumer
+CLI-5392,Lombardia,Home Office
+CLI-5393,Marche,Small Business
+CLI-5394,Abruzzo,Home Office
+CLI-5395,Liguria,Consumer
+CLI-5396,Basilicata,Consumer
+CLI-5397,Calabria,Consumer
+CLI-5398,Abruzzo,Corporate
+CLI-5399,Veneto,Consumer
+CLI-5400,Lazio,Corporate
+CLI-5401,Piemonte,Consumer
+CLI-5402,Sardegna,Consumer
+CLI-5403,Emilia-Romagna,Home Office
+CLI-5404,Trentino-Alto Adige,Small Business
+CLI-5405,Veneto,Consumer
+CLI-5406,Sicilia,Small Business
+CLI-5407,Valle d'Aosta,Corporate
+CLI-5408,Toscana,Small Business
+CLI-5409,Toscana,Small Business
+CLI-5410,Veneto,Consumer
+CLI-5411,Friuli-Venezia Giulia,Small Business
+CLI-5412,Toscana,Consumer
+CLI-5413,Umbria,Corporate
+CLI-5414,Toscana,Consumer
+CLI-5415,Marche,Small Business
+CLI-5416,Veneto,Home Office
+CLI-5417,Trentino-Alto Adige,Corporate
+CLI-5418,Lazio,Consumer
+CLI-5419,Molise,Small Business
+CLI-5420,Veneto,Corporate
+CLI-5421,Umbria,Corporate
+CLI-5422,Umbria,Corporate
+CLI-5423,Molise,Consumer
+CLI-5424,Calabria,Home Office
+CLI-5425,Emilia-Romagna,Corporate
+CLI-5426,Sardegna,Home Office
+CLI-5427,Lombardia,Consumer
+CLI-5428,Calabria,Small Business
+CLI-5429,Lazio,Small Business
+CLI-5430,Basilicata,Small Business
+CLI-5431,Trentino-Alto Adige,Corporate
+CLI-5432,Molise,Home Office
+CLI-5433,Sardegna,Consumer
+CLI-5434,Calabria,Home Office
+CLI-5435,Piemonte,Corporate
+CLI-5436,Molise,Consumer
+CLI-5437,Piemonte,Home Office
+CLI-5438,Emilia-Romagna,Home Office
+CLI-5439,Veneto,Small Business
+CLI-5440,Friuli-Venezia Giulia,Home Office
+CLI-5441,Valle d'Aosta,Home Office
+CLI-5442,Valle d'Aosta,Corporate
+CLI-5443,Marche,Consumer
+CLI-5444,Calabria,Small Business
+CLI-5445,Friuli-Venezia Giulia,Corporate
+CLI-5446,Trentino-Alto Adige,Home Office
+CLI-5447,Valle d'Aosta,Consumer
+CLI-5448,Puglia,Small Business
+CLI-5449,Sicilia,Small Business
+CLI-5450,Friuli-Venezia Giulia,Consumer
+CLI-5451,Marche,Home Office
+CLI-5452,Liguria,Consumer
+CLI-5453,Umbria,Small Business
+CLI-5454,Emilia-Romagna,Home Office
+CLI-5455,Emilia-Romagna,Home Office
+CLI-5456,Trentino-Alto Adige,Home Office
+CLI-5457,Valle d'Aosta,Consumer
+CLI-5458,Calabria,Consumer
+CLI-5459,Liguria,Home Office
+CLI-5460,Basilicata,Corporate
+CLI-5461,Marche,Small Business
+CLI-5462,Basilicata,Home Office
+CLI-5463,Toscana,Consumer
+CLI-5464,Toscana,Consumer
+CLI-5465,Toscana,Small Business
+CLI-5466,Valle d'Aosta,Small Business
+CLI-5467,Liguria,Corporate
+CLI-5468,Abruzzo,Consumer
+CLI-5469,Emilia-Romagna,Corporate
+CLI-5470,Piemonte,Small Business
+CLI-5471,Calabria,Consumer
+CLI-5472,Basilicata,Small Business
+CLI-5473,Marche,Consumer
+CLI-5474,Veneto,Corporate
+CLI-5475,Abruzzo,Home Office
+CLI-5476,Basilicata,Corporate
+CLI-5477,Sardegna,Small Business
+CLI-5478,Molise,Small Business
+CLI-5479,Molise,Home Office
+CLI-5480,Trentino-Alto Adige,Home Office
+CLI-5481,Basilicata,Home Office
+CLI-5482,Liguria,Small Business
+CLI-5483,Trentino-Alto Adige,Corporate
+CLI-5484,Lombardia,Home Office
+CLI-5485,Calabria,Consumer
+CLI-5486,Veneto,Small Business
+CLI-5487,Lombardia,Small Business
+CLI-5488,Friuli-Venezia Giulia,Corporate
+CLI-5489,Emilia-Romagna,Corporate
+CLI-5490,Lazio,Home Office
+CLI-5491,Lazio,Small Business
+CLI-5492,Toscana,Consumer
+CLI-5493,Sicilia,Home Office
+CLI-5494,Piemonte,Corporate
+CLI-5495,Liguria,Consumer
+CLI-5496,Sicilia,Corporate
+CLI-5497,Emilia-Romagna,Home Office
+CLI-5498,Lazio,Consumer
+CLI-5499,Liguria,Corporate
+CLI-5500,Toscana,Small Business
+CLI-5501,Basilicata,Small Business
+CLI-5502,Lazio,Home Office
+CLI-5503,Abruzzo,Consumer
+CLI-5504,Umbria,Corporate
+CLI-5505,Veneto,Corporate
+CLI-5506,Valle d'Aosta,Small Business
+CLI-5507,Basilicata,Home Office
+CLI-5508,Puglia,Consumer
+CLI-5509,Basilicata,Small Business
+CLI-5510,Friuli-Venezia Giulia,Small Business
+CLI-5511,Puglia,Small Business
+CLI-5512,Calabria,Corporate
+CLI-5513,Liguria,Home Office
+CLI-5514,Lazio,Small Business
+CLI-5515,Friuli-Venezia Giulia,Small Business
+CLI-5516,Friuli-Venezia Giulia,Corporate
+CLI-5517,Trentino-Alto Adige,Consumer
+CLI-5518,Marche,Consumer
+CLI-5519,Basilicata,Consumer
+CLI-5520,Lazio,Corporate
+CLI-5521,Lombardia,Corporate
+CLI-5522,Sicilia,Home Office
+CLI-5523,Toscana,Consumer
+CLI-5524,Valle d'Aosta,Corporate
+CLI-5525,Umbria,Consumer
+CLI-5526,Puglia,Home Office
+CLI-5527,Abruzzo,Small Business
+CLI-5528,Molise,Consumer
+CLI-5529,Basilicata,Small Business
+CLI-5530,Valle d'Aosta,Small Business
+CLI-5531,Toscana,Home Office
+CLI-5532,Toscana,Home Office
+CLI-5533,Liguria,Small Business
+CLI-5534,Umbria,Consumer
+CLI-5535,Piemonte,Small Business
+CLI-5536,Campania,Corporate
+CLI-5537,Piemonte,Corporate
+CLI-5538,Piemonte,Corporate
+CLI-5539,Calabria,Corporate
+CLI-5540,Veneto,Home Office
+CLI-5541,Friuli-Venezia Giulia,Consumer
+CLI-5542,Lazio,Home Office
+CLI-5543,Trentino-Alto Adige,Corporate
+CLI-5544,Sicilia,Small Business
+CLI-5545,Basilicata,Corporate
+CLI-5546,Sicilia,Small Business
+CLI-5547,Emilia-Romagna,Consumer
+CLI-5548,Piemonte,Corporate
+CLI-5549,Molise,Corporate
+CLI-5550,Sicilia,Corporate
+CLI-5551,Lombardia,Corporate
+CLI-5552,Marche,Consumer
+CLI-5553,Umbria,Corporate
+CLI-5554,Emilia-Romagna,Small Business
+CLI-5555,Lazio,Consumer
+CLI-5556,Emilia-Romagna,Home Office
+CLI-5557,Marche,Corporate
+CLI-5558,Valle d'Aosta,Corporate
+CLI-5559,Lazio,Small Business
+CLI-5560,Valle d'Aosta,Consumer
+CLI-5561,Liguria,Corporate
+CLI-5562,Sardegna,Consumer
+CLI-5563,Molise,Consumer
+CLI-5564,Basilicata,Small Business
+CLI-5565,Abruzzo,Small Business
+CLI-5566,Campania,Home Office
+CLI-5567,Marche,Corporate
+CLI-5568,Calabria,Corporate
+CLI-5569,Puglia,Home Office
+CLI-5570,Piemonte,Small Business
+CLI-5571,Calabria,Small Business
+CLI-5572,Campania,Consumer
+CLI-5573,Calabria,Small Business
+CLI-5574,Piemonte,Consumer
+CLI-5575,Trentino-Alto Adige,Home Office
+CLI-5576,Basilicata,Consumer
+CLI-5577,Basilicata,Home Office
+CLI-5578,Friuli-Venezia Giulia,Home Office
+CLI-5579,Campania,Home Office
+CLI-5580,Abruzzo,Home Office
+CLI-5581,Puglia,Small Business
+CLI-5582,Toscana,Corporate
+CLI-5583,Marche,Home Office
+CLI-5584,Marche,Consumer
+CLI-5585,Abruzzo,Corporate
+CLI-5586,Liguria,Consumer
+CLI-5587,Toscana,Consumer
+CLI-5588,Valle d'Aosta,Consumer
+CLI-5589,Calabria,Home Office
+CLI-5590,Sardegna,Corporate
+CLI-5591,Basilicata,Home Office
+CLI-5592,Lombardia,Small Business
+CLI-5593,Veneto,Home Office
+CLI-5594,Abruzzo,Consumer
+CLI-5595,Umbria,Small Business
+CLI-5596,Puglia,Corporate
+CLI-5597,Valle d'Aosta,Home Office
+CLI-5598,Valle d'Aosta,Small Business
+CLI-5599,Puglia,Home Office
+CLI-5600,Lazio,Home Office
+CLI-5601,Marche,Home Office
+CLI-5602,Friuli-Venezia Giulia,Consumer
+CLI-5603,Veneto,Consumer
+CLI-5604,Friuli-Venezia Giulia,Consumer
+CLI-5605,Sicilia,Corporate
+CLI-5606,Basilicata,Home Office
+CLI-5607,Liguria,Home Office
+CLI-5608,Lombardia,Home Office
+CLI-5609,Calabria,Home Office
+CLI-5610,Abruzzo,Corporate
+CLI-5611,Calabria,Home Office
+CLI-5612,Calabria,Corporate
+CLI-5613,Umbria,Small Business
+CLI-5614,Sardegna,Consumer
+CLI-5615,Lazio,Consumer
+CLI-5616,Liguria,Corporate
+CLI-5617,Toscana,Consumer
+CLI-5618,Marche,Consumer
+CLI-5619,Calabria,Corporate
+CLI-5620,Campania,Corporate
+CLI-5621,Veneto,Small Business
+CLI-5622,Piemonte,Consumer
+CLI-5623,Basilicata,Consumer
+CLI-5624,Basilicata,Home Office
+CLI-5625,Lombardia,Home Office
+CLI-5626,Campania,Small Business
+CLI-5627,Toscana,Corporate
+CLI-5628,Toscana,Corporate
+CLI-5629,Trentino-Alto Adige,Consumer
+CLI-5630,Veneto,Corporate
+CLI-5631,Toscana,Corporate
+CLI-5632,Basilicata,Small Business
+CLI-5633,Trentino-Alto Adige,Home Office
+CLI-5634,Campania,Home Office
+CLI-5635,Emilia-Romagna,Home Office
+CLI-5636,Lombardia,Small Business
+CLI-5637,Umbria,Consumer
+CLI-5638,Marche,Small Business
+CLI-5639,Lazio,Consumer
+CLI-5640,Campania,Small Business
+CLI-5641,Campania,Small Business
+CLI-5642,Lazio,Consumer
+CLI-5643,Piemonte,Corporate
+CLI-5644,Sicilia,Home Office
+CLI-5645,Basilicata,Corporate
+CLI-5646,Campania,Home Office
+CLI-5647,Molise,Consumer
+CLI-5648,Puglia,Consumer
+CLI-5649,Sicilia,Corporate
+CLI-5650,Trentino-Alto Adige,Small Business
+CLI-5651,Friuli-Venezia Giulia,Small Business
+CLI-5652,Umbria,Consumer
+CLI-5653,Friuli-Venezia Giulia,Corporate
+CLI-5654,Trentino-Alto Adige,Small Business
+CLI-5655,Marche,Small Business
+CLI-5656,Lombardia,Small Business
+CLI-5657,Friuli-Venezia Giulia,Small Business
+CLI-5658,Veneto,Home Office
+CLI-5659,Basilicata,Corporate
+CLI-5660,Lombardia,Corporate
+CLI-5661,Valle d'Aosta,Consumer
+CLI-5662,Campania,Corporate
+CLI-5663,Molise,Corporate
+CLI-5664,Lazio,Consumer
+CLI-5665,Campania,Small Business
+CLI-5666,Abruzzo,Home Office
+CLI-5667,Calabria,Home Office
+CLI-5668,Veneto,Corporate
+CLI-5669,Liguria,Home Office
+CLI-5670,Liguria,Home Office
+CLI-5671,Valle d'Aosta,Consumer
+CLI-5672,Campania,Corporate
+CLI-5673,Liguria,Corporate
+CLI-5674,Umbria,Consumer
+CLI-5675,Friuli-Venezia Giulia,Corporate
+CLI-5676,Friuli-Venezia Giulia,Home Office
+CLI-5677,Lombardia,Consumer
+CLI-5678,Sardegna,Corporate
+CLI-5679,Piemonte,Home Office
+CLI-5680,Basilicata,Corporate
+CLI-5681,Puglia,Home Office
+CLI-5682,Emilia-Romagna,Consumer
+CLI-5683,Friuli-Venezia Giulia,Corporate
+CLI-5684,Basilicata,Corporate
+CLI-5685,Liguria,Consumer
+CLI-5686,Emilia-Romagna,Consumer
+CLI-5687,Liguria,Home Office
+CLI-5688,Abruzzo,Home Office
+CLI-5689,Lombardia,Home Office
+CLI-5690,Basilicata,Consumer
+CLI-5691,Basilicata,Home Office
+CLI-5692,Emilia-Romagna,Corporate
+CLI-5693,Veneto,Small Business
+CLI-5694,Lazio,Home Office
+CLI-5695,Lombardia,Home Office
+CLI-5696,Molise,Consumer
+CLI-5697,Valle d'Aosta,Consumer
+CLI-5698,Friuli-Venezia Giulia,Home Office
+CLI-5699,Basilicata,Corporate
+CLI-5700,Basilicata,Home Office
+CLI-5701,Campania,Corporate
+CLI-5702,Liguria,Home Office
+CLI-5703,Toscana,Consumer
+CLI-5704,Abruzzo,Consumer
+CLI-5705,Toscana,Small Business
+CLI-5706,Trentino-Alto Adige,Home Office
+CLI-5707,Calabria,Corporate
+CLI-5708,Emilia-Romagna,Small Business
+CLI-5709,Piemonte,Corporate
+CLI-5710,Piemonte,Home Office
+CLI-5711,Puglia,Home Office
+CLI-5712,Valle d'Aosta,Corporate
+CLI-5713,Sicilia,Small Business
+CLI-5714,Toscana,Corporate
+CLI-5715,Veneto,Small Business
+CLI-5716,Piemonte,Corporate
+CLI-5717,Molise,Small Business
+CLI-5718,Lazio,Home Office
+CLI-5719,Basilicata,Corporate
+CLI-5720,Umbria,Small Business
+CLI-5721,Basilicata,Consumer
+CLI-5722,Campania,Small Business
+CLI-5723,Liguria,Corporate
+CLI-5724,Campania,Small Business
+CLI-5725,Sicilia,Corporate
+CLI-5726,Veneto,Corporate
+CLI-5727,Toscana,Corporate
+CLI-5728,Molise,Small Business
+CLI-5729,Sardegna,Corporate
+CLI-5730,Marche,Home Office
+CLI-5731,Abruzzo,Consumer
+CLI-5732,Emilia-Romagna,Home Office
+CLI-5733,Puglia,Corporate
+CLI-5734,Veneto,Corporate
+CLI-5735,Liguria,Small Business
+CLI-5736,Valle d'Aosta,Corporate
+CLI-5737,Campania,Consumer
+CLI-5738,Toscana,Corporate
+CLI-5739,Marche,Consumer
+CLI-5740,Sardegna,Small Business
+CLI-5741,Umbria,Corporate
+CLI-5742,Marche,Small Business
+CLI-5743,Valle d'Aosta,Small Business
+CLI-5744,Liguria,Consumer
+CLI-5745,Molise,Corporate
+CLI-5746,Emilia-Romagna,Consumer
+CLI-5747,Molise,Consumer
+CLI-5748,Molise,Small Business
+CLI-5749,Abruzzo,Small Business
+CLI-5750,Marche,Consumer
+CLI-5751,Trentino-Alto Adige,Consumer
+CLI-5752,Piemonte,Consumer
+CLI-5753,Lombardia,Consumer
+CLI-5754,Marche,Corporate
+CLI-5755,Puglia,Corporate
+CLI-5756,Puglia,Consumer
+CLI-5757,Trentino-Alto Adige,Home Office
+CLI-5758,Sicilia,Corporate
+CLI-5759,Abruzzo,Consumer
+CLI-5760,Emilia-Romagna,Consumer
+CLI-5761,Marche,Consumer
+CLI-5762,Sardegna,Home Office
+CLI-5763,Umbria,Consumer
+CLI-5764,Umbria,Corporate
+CLI-5765,Abruzzo,Corporate
+CLI-5766,Liguria,Small Business
+CLI-5767,Sardegna,Small Business
+CLI-5768,Basilicata,Corporate
+CLI-5769,Veneto,Home Office
+CLI-5770,Piemonte,Home Office
+CLI-5771,Valle d'Aosta,Small Business
+CLI-5772,Campania,Corporate
+CLI-5773,Sicilia,Corporate
+CLI-5774,Emilia-Romagna,Consumer
+CLI-5775,Basilicata,Home Office
+CLI-5776,Toscana,Consumer
+CLI-5777,Sicilia,Consumer
+CLI-5778,Campania,Consumer
+CLI-5779,Campania,Consumer
+CLI-5780,Lombardia,Home Office
+CLI-5781,Calabria,Consumer
+CLI-5782,Lombardia,Small Business
+CLI-5783,Molise,Corporate
+CLI-5784,Molise,Consumer
+CLI-5785,Friuli-Venezia Giulia,Corporate
+CLI-5786,Molise,Consumer
+CLI-5787,Toscana,Corporate
+CLI-5788,Lazio,Small Business
+CLI-5789,Basilicata,Small Business
+CLI-5790,Sicilia,Corporate
+CLI-5791,Basilicata,Home Office
+CLI-5792,Basilicata,Home Office
+CLI-5793,Sardegna,Corporate
+CLI-5794,Emilia-Romagna,Small Business
+CLI-5795,Abruzzo,Consumer
+CLI-5796,Friuli-Venezia Giulia,Small Business
+CLI-5797,Puglia,Corporate
+CLI-5798,Molise,Consumer
+CLI-5799,Liguria,Corporate
+CLI-5800,Emilia-Romagna,Consumer
+CLI-5801,Umbria,Home Office
+CLI-5802,Calabria,Home Office
+CLI-5803,Calabria,Consumer
+CLI-5804,Campania,Home Office
+CLI-5805,Friuli-Venezia Giulia,Consumer
+CLI-5806,Abruzzo,Home Office
+CLI-5807,Calabria,Consumer
+CLI-5808,Lombardia,Consumer
+CLI-5809,Puglia,Corporate
+CLI-5810,Valle d'Aosta,Corporate
+CLI-5811,Piemonte,Small Business
+CLI-5812,Calabria,Home Office
+CLI-5813,Emilia-Romagna,Corporate
+CLI-5814,Umbria,Small Business
+CLI-5815,Piemonte,Corporate
+CLI-5816,Piemonte,Home Office
+CLI-5817,Molise,Home Office
+CLI-5818,Molise,Home Office
+CLI-5819,Emilia-Romagna,Consumer
+CLI-5820,Sardegna,Home Office
+CLI-5821,Abruzzo,Small Business
+CLI-5822,Lazio,Home Office
+CLI-5823,Puglia,Home Office
+CLI-5824,Sardegna,Consumer
+CLI-5825,Puglia,Consumer
+CLI-5826,Campania,Corporate
+CLI-5827,Sicilia,Corporate
+CLI-5828,Abruzzo,Home Office
+CLI-5829,Puglia,Corporate
+CLI-5830,Lazio,Small Business
+CLI-5831,Toscana,Small Business
+CLI-5832,Calabria,Small Business
+CLI-5833,Abruzzo,Consumer
+CLI-5834,Friuli-Venezia Giulia,Consumer
+CLI-5835,Sardegna,Small Business
+CLI-5836,Umbria,Home Office
+CLI-5837,Lazio,Corporate
+CLI-5838,Lazio,Consumer
+CLI-5839,Marche,Home Office
+CLI-5840,Veneto,Corporate
+CLI-5841,Calabria,Corporate
+CLI-5842,Sicilia,Small Business
+CLI-5843,Sicilia,Home Office
+CLI-5844,Molise,Home Office
+CLI-5845,Basilicata,Small Business
+CLI-5846,Molise,Small Business
+CLI-5847,Piemonte,Small Business
+CLI-5848,Friuli-Venezia Giulia,Small Business
+CLI-5849,Friuli-Venezia Giulia,Home Office
+CLI-5850,Abruzzo,Corporate
+CLI-5851,Molise,Corporate
+CLI-5852,Campania,Small Business
+CLI-5853,Calabria,Small Business
+CLI-5854,Sicilia,Small Business
+CLI-5855,Friuli-Venezia Giulia,Small Business
+CLI-5856,Puglia,Corporate
+CLI-5857,Calabria,Small Business
+CLI-5858,Friuli-Venezia Giulia,Consumer
+CLI-5859,Abruzzo,Small Business
+CLI-5860,Abruzzo,Corporate
+CLI-5861,Sardegna,Consumer
+CLI-5862,Sardegna,Corporate
+CLI-5863,Valle d'Aosta,Home Office
+CLI-5864,Lombardia,Consumer
+CLI-5865,Calabria,Corporate
+CLI-5866,Emilia-Romagna,Consumer
+CLI-5867,Umbria,Home Office
+CLI-5868,Piemonte,Small Business
+CLI-5869,Puglia,Corporate
+CLI-5870,Campania,Consumer
+CLI-5871,Calabria,Consumer
+CLI-5872,Sicilia,Home Office
+CLI-5873,Toscana,Home Office
+CLI-5874,Emilia-Romagna,Corporate
+CLI-5875,Piemonte,Home Office
+CLI-5876,Piemonte,Small Business
+CLI-5877,Abruzzo,Corporate
+CLI-5878,Valle d'Aosta,Small Business
+CLI-5879,Veneto,Corporate
+CLI-5880,Puglia,Corporate
+CLI-5881,Trentino-Alto Adige,Corporate
+CLI-5882,Marche,Consumer
+CLI-5883,Veneto,Corporate
+CLI-5884,Sardegna,Consumer
+CLI-5885,Sardegna,Corporate
+CLI-5886,Sardegna,Small Business
+CLI-5887,Toscana,Consumer
+CLI-5888,Molise,Small Business
+CLI-5889,Piemonte,Home Office
+CLI-5890,Trentino-Alto Adige,Consumer
+CLI-5891,Lombardia,Consumer
+CLI-5892,Puglia,Consumer
+CLI-5893,Lazio,Small Business
+CLI-5894,Emilia-Romagna,Corporate
+CLI-5895,Molise,Consumer
+CLI-5896,Molise,Corporate
+CLI-5897,Piemonte,Home Office
+CLI-5898,Emilia-Romagna,Corporate
+CLI-5899,Calabria,Consumer
+CLI-5900,Lazio,Corporate
+CLI-5901,Molise,Consumer
+CLI-5902,Emilia-Romagna,Consumer
+CLI-5903,Lazio,Small Business
+CLI-5904,Piemonte,Corporate
+CLI-5905,Sicilia,Corporate
+CLI-5906,Piemonte,Small Business
+CLI-5907,Calabria,Corporate
+CLI-5908,Friuli-Venezia Giulia,Home Office
+CLI-5909,Valle d'Aosta,Small Business
+CLI-5910,Molise,Small Business
+CLI-5911,Lombardia,Home Office
+CLI-5912,Liguria,Small Business
+CLI-5913,Campania,Consumer
+CLI-5914,Toscana,Home Office
+CLI-5915,Umbria,Consumer
+CLI-5916,Valle d'Aosta,Corporate
+CLI-5917,Sardegna,Consumer
+CLI-5918,Sardegna,Consumer
+CLI-5919,Piemonte,Corporate
+CLI-5920,Puglia,Corporate
+CLI-5921,Trentino-Alto Adige,Consumer
+CLI-5922,Valle d'Aosta,Small Business
+CLI-5923,Emilia-Romagna,Small Business
+CLI-5924,Molise,Small Business
+CLI-5925,Piemonte,Home Office
+CLI-5926,Valle d'Aosta,Home Office
+CLI-5927,Calabria,Corporate
+CLI-5928,Sicilia,Small Business
+CLI-5929,Piemonte,Corporate
+CLI-5930,Marche,Home Office
+CLI-5931,Umbria,Consumer
+CLI-5932,Valle d'Aosta,Small Business
+CLI-5933,Molise,Corporate
+CLI-5934,Campania,Corporate
+CLI-5935,Puglia,Small Business
+CLI-5936,Friuli-Venezia Giulia,Consumer
+CLI-5937,Friuli-Venezia Giulia,Corporate
+CLI-5938,Emilia-Romagna,Small Business
+CLI-5939,Veneto,Corporate
+CLI-5940,Lombardia,Consumer
+CLI-5941,Toscana,Small Business
+CLI-5942,Calabria,Small Business
+CLI-5943,Calabria,Home Office
+CLI-5944,Trentino-Alto Adige,Small Business
+CLI-5945,Emilia-Romagna,Small Business
+CLI-5946,Valle d'Aosta,Corporate
+CLI-5947,Veneto,Consumer
+CLI-5948,Piemonte,Home Office
+CLI-5949,Sardegna,Small Business
+CLI-5950,Valle d'Aosta,Corporate
+CLI-5951,Valle d'Aosta,Home Office
+CLI-5952,Lazio,Consumer
+CLI-5953,Basilicata,Consumer
+CLI-5954,Calabria,Consumer
+CLI-5955,Veneto,Home Office
+CLI-5956,Campania,Home Office
+CLI-5957,Sardegna,Consumer
+CLI-5958,Emilia-Romagna,Corporate
+CLI-5959,Valle d'Aosta,Home Office
+CLI-5960,Basilicata,Corporate
+CLI-5961,Lombardia,Consumer
+CLI-5962,Trentino-Alto Adige,Consumer
+CLI-5963,Calabria,Corporate
+CLI-5964,Trentino-Alto Adige,Consumer
+CLI-5965,Abruzzo,Home Office
+CLI-5966,Lazio,Corporate
+CLI-5967,Calabria,Corporate
+CLI-5968,Trentino-Alto Adige,Consumer
+CLI-5969,Puglia,Corporate
+CLI-5970,Sardegna,Home Office
+CLI-5971,Friuli-Venezia Giulia,Consumer
+CLI-5972,Abruzzo,Consumer
+CLI-5973,Molise,Small Business
+CLI-5974,Molise,Consumer
+CLI-5975,Veneto,Consumer
+CLI-5976,Trentino-Alto Adige,Home Office
+CLI-5977,Emilia-Romagna,Consumer
+CLI-5978,Sicilia,Home Office
+CLI-5979,Sardegna,Consumer
+CLI-5980,Puglia,Home Office
+CLI-5981,Campania,Home Office
+CLI-5982,Liguria,Small Business
+CLI-5983,Valle d'Aosta,Corporate
+CLI-5984,Basilicata,Home Office
+CLI-5985,Trentino-Alto Adige,Small Business
+CLI-5986,Sicilia,Home Office
+CLI-5987,Toscana,Corporate
+CLI-5988,Lombardia,Consumer
+CLI-5989,Lombardia,Home Office
+CLI-5990,Molise,Small Business
+CLI-5991,Calabria,Consumer
+CLI-5992,Veneto,Corporate
+CLI-5993,Calabria,Consumer
+CLI-5994,Lombardia,Small Business
+CLI-5995,Friuli-Venezia Giulia,Small Business
+CLI-5996,Toscana,Consumer
+CLI-5997,Marche,Home Office
+CLI-5998,Trentino-Alto Adige,Corporate
+CLI-5999,Abruzzo,Corporate

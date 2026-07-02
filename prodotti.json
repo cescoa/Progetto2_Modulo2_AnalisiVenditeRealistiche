@@ -1,0 +1,142 @@
+[
+    {
+        "ProdottoID": "PROD-101",
+        "NomeProdotto": "Prodotto A",
+        "Categoria": "Casa e Cucina",
+        "Fornitore": "Alpha Corp",
+        "PrezzoUnitario": 15.8
+    },
+    {
+        "ProdottoID": "PROD-102",
+        "NomeProdotto": "Prodotto B",
+        "Categoria": "Casa e Cucina",
+        "Fornitore": "Alpha Corp",
+        "PrezzoUnitario": 240.41
+    },
+    {
+        "ProdottoID": "PROD-103",
+        "NomeProdotto": "Prodotto C",
+        "Categoria": "Informatica",
+        "Fornitore": "Alpha Corp",
+        "PrezzoUnitario": 118.69
+    },
+    {
+        "ProdottoID": "PROD-104",
+        "NomeProdotto": "Prodotto D",
+        "Categoria": "Sport",
+        "Fornitore": "Prime Supply",
+        "PrezzoUnitario": 111.61
+    },
+    {
+        "ProdottoID": "PROD-105",
+        "NomeProdotto": "Prodotto E",
+        "Categoria": "Libri",
+        "Fornitore": "Omega Logistics",
+        "PrezzoUnitario": 199.17
+    },
+    {
+        "ProdottoID": "PROD-106",
+        "NomeProdotto": "Prodotto F",
+        "Categoria": "Abbigliamento",
+        "Fornitore": "Beta Distribuzione",
+        "PrezzoUnitario": 251.11
+    },
+    {
+        "ProdottoID": "PROD-107",
+        "NomeProdotto": "Prodotto G",
+        "Categoria": "Libri",
+        "Fornitore": "Alpha Corp",
+        "PrezzoUnitario": 204.91
+    },
+    {
+        "ProdottoID": "PROD-108",
+        "NomeProdotto": "Prodotto H",
+        "Categoria": "Elettronica",
+        "Fornitore": "Omega Logistics",
+        "PrezzoUnitario": 64.3
+    },
+    {
+        "ProdottoID": "PROD-109",
+        "NomeProdotto": "Prodotto I",
+        "Categoria": "Informatica",
+        "Fornitore": "Global Trade S.r.l.",
+        "PrezzoUnitario": 26.75
+    },
+    {
+        "ProdottoID": "PROD-110",
+        "NomeProdotto": "Prodotto J",
+        "Categoria": "Informatica",
+        "Fornitore": "Alpha Corp",
+        "PrezzoUnitario": 261.05
+    },
+    {
+        "ProdottoID": "PROD-111",
+        "NomeProdotto": "Prodotto K",
+        "Categoria": "Abbigliamento",
+        "Fornitore": "Alpha Corp",
+        "PrezzoUnitario": 48.11
+    },
+    {
+        "ProdottoID": "PROD-112",
+        "NomeProdotto": "Prodotto L",
+        "Categoria": "Sport",
+        "Fornitore": "Global Trade S.r.l.",
+        "PrezzoUnitario": 66.64
+    },
+    {
+        "ProdottoID": "PROD-113",
+        "NomeProdotto": "Prodotto M",
+        "Categoria": "Libri",
+        "Fornitore": "Zeta Tech",
+        "PrezzoUnitario": 19.96
+    },
+    {
+        "ProdottoID": "PROD-114",
+        "NomeProdotto": "Prodotto N",
+        "Categoria": "Casa e Cucina",
+        "Fornitore": "Omega Logistics",
+        "PrezzoUnitario": 258.88
+    },
+    {
+        "ProdottoID": "PROD-115",
+        "NomeProdotto": "Prodotto O",
+        "Categoria": "Informatica",
+        "Fornitore": "Alpha Corp",
+        "PrezzoUnitario": 100.29
+    },
+    {
+        "ProdottoID": "PROD-116",
+        "NomeProdotto": "Prodotto P",
+        "Categoria": "Informatica",
+        "Fornitore": "Beta Distribuzione",
+        "PrezzoUnitario": 81.44
+    },
+    {
+        "ProdottoID": "PROD-117",
+        "NomeProdotto": "Prodotto Q",
+        "Categoria": "Elettronica",
+        "Fornitore": "Beta Distribuzione",
+        "PrezzoUnitario": 187.82
+    },
+    {
+        "ProdottoID": "PROD-118",
+        "NomeProdotto": "Prodotto R",
+        "Categoria": "Sport",
+        "Fornitore": "Alpha Corp",
+        "PrezzoUnitario": 122.54
+    },
+    {
+        "ProdottoID": "PROD-119",
+        "NomeProdotto": "Prodotto S",
+        "Categoria": "Libri",
+        "Fornitore": "Global Trade S.r.l.",
+        "PrezzoUnitario": 138.58
+    },
+    {
+        "ProdottoID": "PROD-120",
+        "NomeProdotto": "Prodotto T",
+        "Categoria": "Sport",
+        "Fornitore": "Alpha Corp",
+        "PrezzoUnitario": 175.52
+    }
+]
